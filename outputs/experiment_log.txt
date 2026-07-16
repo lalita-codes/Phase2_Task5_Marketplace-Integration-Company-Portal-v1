@@ -1,0 +1,17 @@
+Experiment: Student Job Matching System
+
+Baseline: Random Recommendation
+
+Baseline Precision@K: 0.0100
+Baseline Recall@K: 0.0050
+
+Model: TF-IDF + Cosine Similarity + Hybrid Scoring
+
+Precision@K: 0.0000
+Recall@K: 0.0293
+Accuracy: 0.4338
+F1 Score: 0.0306
+False Positive Rate: 0.5690
+
+Observation:
+The recommendation model ranks jobs using TF-IDF skill similarity combined with academic and profile features.

@@ -1,0 +1,6 @@
+student_id,job_id,match_score,eligible,portal
+S0001,J004,42.02,True,Student Marketplace Portal
+S0001,J144,41.75,True,Student Marketplace Portal
+S0001,J074,41.66,True,Student Marketplace Portal
+S0001,J085,41.23,True,Student Marketplace Portal
+S0001,J042,40.65,True,Student Marketplace Portal

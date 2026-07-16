@@ -1,0 +1,6 @@
+student_id,job_id,match_score,eligible,portal
+S0274,J001,36.77,True,Company Marketplace Portal
+S0125,J001,36.76,True,Company Marketplace Portal
+S0523,J001,36.75,True,Company Marketplace Portal
+S0495,J001,36.74,True,Company Marketplace Portal
+S0201,J001,36.72,True,Company Marketplace Portal

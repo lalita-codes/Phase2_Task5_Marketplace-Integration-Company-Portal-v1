@@ -1,0 +1,5 @@
+Precision@K: 0.0000
+Recall@K: 0.0293
+Accuracy: 0.4338
+F1 Score: 0.0306
+False Positive Rate: 0.5690

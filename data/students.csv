@@ -1,0 +1,1001 @@
+student_id,student_name,email,phone,gender,age,college,degree,branch,graduation_year,cgpa,experience_months,python,java,c,cpp,sql,machine_learning,deep_learning,data_analysis,statistics,power_bi,excel,aws,azure,docker,git,communication,problem_solving,aptitude_score,english_score,internships,certifications,preferred_location,current_location,expected_salary_lpa,availability
+S0001,Meera Patel,meera1@gmail.com,9126855092,Female,21,NIT Surathkal,B.E.,ISE,2027,6.4,23,97,74,45,77,67,42,41,45,53,54,72,78,41,75,52,85,81,84,4,6,Hyderabad,Chennai,11.8,Immediate
+S0002,Nisha Reddy,nisha2@gmail.com,9849621470,Female,22,VTU,B.E.,ISE,2025,9.73,10,46,45,64,46,62,94,62,78,56,91,42,86,69,74,47,99,64,45,4,4,Noida,Delhi,12.3,15 Days
+S0003,Lalita Kumar,lalita3@gmail.com,9856528252,Male,20,PES University,B.E.,ISE,2026,9.84,7,95,46,64,57,69,80,93,63,50,63,62,53,82,57,84,99,83,81,0,2,Mumbai,Delhi,6.7,15 Days
+S0004,Sneha Singh,sneha4@gmail.com,9787194506,Male,25,VTU,B.E.,CSE,2025,9.21,10,65,57,44,53,98,100,76,96,85,60,53,81,71,65,96,98,81,69,1,4,Hyderabad,Hyderabad,14.2,30 Days
+S0005,Priya Devagiri,priya5@gmail.com,9560027313,Female,22,NIT Surathkal,B.E.,ISE,2027,7.92,24,43,95,47,49,80,50,90,83,67,78,44,64,64,78,69,73,56,75,0,1,Delhi,Mumbai,14.3,30 Days
+S0006,Rahul Patel,rahul6@gmail.com,9415143362,Female,21,BMSCE,B.E.,CSE,2027,9.42,8,72,88,51,72,98,46,95,80,59,93,80,72,78,52,49,63,88,50,4,8,Bengaluru,Mumbai,7.9,Immediate
+S0007,Vivaan Gupta,vivaan7@gmail.com,9992994062,Female,21,IIT Delhi,B.E.,ISE,2027,9.69,2,86,71,92,44,88,74,89,48,48,82,70,100,75,50,56,73,95,78,3,3,Mumbai,Noida,13.9,Immediate
+S0008,Arjun Singh,arjun8@gmail.com,9528414718,Female,23,RVCE,B.E.,ECE,2025,6.97,2,61,41,77,75,54,77,54,40,44,85,80,43,54,44,97,42,95,61,0,8,Hyderabad,Pune,13.0,Immediate
+S0009,Rohit Reddy,rohit9@gmail.com,9876693898,Female,21,MSRIT,B.E.,ECE,2026,6.74,3,82,67,62,67,66,69,95,86,43,83,81,81,46,43,65,86,61,91,0,3,Hyderabad,Hyderabad,11.0,Immediate
+S0010,Sneha Reddy,sneha10@gmail.com,9399085574,Female,21,MSRIT,B.E.,CSE,2026,9.15,17,46,43,81,74,93,40,45,99,88,94,55,50,66,71,70,53,95,65,0,2,Chennai,Bengaluru,17.8,15 Days
+S0011,Aisha Joshi,aisha11@gmail.com,9406284028,Female,25,PES University,B.E.,ECE,2025,6.74,6,43,77,87,74,43,87,60,43,43,77,70,72,98,94,73,50,43,72,0,2,Bengaluru,Mumbai,4.0,Immediate
+S0012,Sneha Patel,sneha12@gmail.com,9711684318,Male,24,RVCE,B.E.,CSE,2027,6.32,21,77,76,73,60,99,56,53,82,85,60,55,56,65,48,82,81,59,69,2,1,Bengaluru,Chennai,12.3,30 Days
+S0013,Vivaan Patel,vivaan13@gmail.com,9677280546,Male,24,VTU,B.E.,ISE,2026,9.44,7,63,58,50,68,93,74,85,59,79,91,81,73,40,82,92,75,59,99,5,1,Hyderabad,Pune,4.7,Immediate
+S0014,Arjun Verma,arjun14@gmail.com,9266910922,Female,22,RVCE,B.E.,ISE,2027,7.34,21,80,94,56,72,71,56,97,98,94,43,45,80,67,93,57,42,40,61,1,4,Hyderabad,Delhi,9.6,30 Days
+S0015,Sneha Verma,sneha15@gmail.com,9110382761,Male,20,PES University,B.E.,ISE,2027,6.14,11,77,75,49,67,48,42,59,63,97,99,90,95,42,97,62,53,83,55,5,1,Pune,Noida,11.4,15 Days
+S0016,Lalita Reddy,lalita16@gmail.com,9354194771,Male,26,MSRIT,B.E.,ISE,2026,6.1,23,99,61,90,99,66,91,82,95,87,91,55,57,50,90,84,46,64,95,0,7,Hyderabad,Hyderabad,15.2,15 Days
+S0017,Rahul Singh,rahul17@gmail.com,9981044229,Male,21,IIT Delhi,B.E.,ISE,2026,7.28,2,89,57,62,81,72,65,83,93,74,61,100,41,47,96,56,51,77,56,0,1,Mumbai,Chennai,8.2,15 Days
+S0018,Sneha Devagiri,sneha18@gmail.com,9649136331,Male,23,RVCE,B.E.,ISE,2026,6.17,13,40,73,99,91,74,83,86,100,87,87,82,52,63,67,44,100,82,98,2,5,Delhi,Noida,4.9,15 Days
+S0019,Rohit Singh,rohit19@gmail.com,9816070802,Female,22,BMSCE,B.E.,AI&ML,2027,6.5,13,82,100,64,83,87,97,51,79,76,59,65,75,93,40,59,58,53,67,4,5,Chennai,Chennai,9.6,Immediate
+S0020,Rohit Joshi,rohit20@gmail.com,9952266893,Male,25,IIT Delhi,B.E.,AI&ML,2027,8.59,19,61,45,92,100,88,55,83,59,54,91,52,49,41,42,55,70,79,94,0,7,Chennai,Delhi,11.6,30 Days
+S0021,Arjun Naik,arjun21@gmail.com,9630833445,Female,21,NIT Surathkal,B.E.,CSE,2025,9.04,7,51,91,84,73,69,43,75,55,98,94,47,69,48,91,69,82,73,75,4,5,Noida,Chennai,12.2,30 Days
+S0022,Aisha Verma,aisha22@gmail.com,9558209399,Female,21,PES University,B.E.,ECE,2026,7.01,7,93,80,57,89,89,73,71,80,55,57,68,44,85,58,55,57,61,60,4,1,Hyderabad,Hyderabad,6.5,30 Days
+S0023,Aditya Kumar,aditya23@gmail.com,9168965204,Female,23,VTU,B.E.,ECE,2026,6.24,13,64,97,89,77,100,84,41,94,96,88,76,64,70,40,100,62,59,88,3,6,Mumbai,Delhi,14.0,30 Days
+S0024,Aisha Kumar,aisha24@gmail.com,9624232414,Male,22,BMSCE,B.E.,ECE,2025,7.52,21,83,91,65,86,50,93,69,98,48,79,74,41,98,65,77,76,82,41,0,6,Hyderabad,Noida,9.9,Immediate
+S0025,Priya Naik,priya25@gmail.com,9451492250,Male,23,VTU,B.E.,AI&ML,2026,7.09,13,56,93,45,70,41,87,74,43,100,62,54,81,44,89,81,42,88,41,1,3,Noida,Bengaluru,12.3,Immediate
+S0026,Aditya Joshi,aditya26@gmail.com,9818825964,Male,24,NIT Surathkal,B.E.,ECE,2027,7.0,11,50,78,78,87,85,47,89,92,50,59,46,77,41,99,59,76,83,98,3,6,Delhi,Hyderabad,4.1,30 Days
+S0027,Pooja Kumar,pooja27@gmail.com,9209415691,Female,26,PES University,B.E.,CSE,2027,9.05,11,74,67,82,63,44,72,81,61,40,94,66,92,71,46,67,63,80,97,3,2,Chennai,Hyderabad,14.0,30 Days
+S0028,Priya Devagiri,priya28@gmail.com,9967797300,Female,23,BMSCE,B.E.,AI&ML,2026,9.32,2,57,96,68,55,88,69,76,79,82,64,61,41,71,94,60,51,71,53,2,4,Pune,Pune,16.2,30 Days
+S0029,Aisha Singh,aisha29@gmail.com,9696776072,Male,24,NIT Surathkal,B.E.,CSE,2025,8.81,15,75,88,55,84,70,81,85,71,68,90,41,45,58,54,65,84,55,59,5,5,Chennai,Mumbai,11.0,15 Days
+S0030,Arjun Verma,arjun30@gmail.com,9455184454,Female,25,BMSCE,B.E.,AI&ML,2026,6.98,3,86,52,60,47,87,74,100,88,84,51,52,53,87,70,57,86,77,88,4,4,Bengaluru,Noida,5.9,Immediate
+S0031,Rahul Reddy,rahul31@gmail.com,9424557359,Male,25,RVCE,B.E.,ISE,2026,6.18,1,75,58,84,100,48,80,95,88,71,46,95,40,76,58,70,70,68,61,1,0,Pune,Noida,10.2,Immediate
+S0032,Sneha Joshi,sneha32@gmail.com,9179545125,Male,21,NIT Surathkal,B.E.,AI&ML,2025,9.88,3,75,88,66,78,78,90,79,54,89,73,64,68,98,68,59,95,77,67,2,0,Mumbai,Delhi,4.5,Immediate
+S0033,Meera Kumar,meera33@gmail.com,9384161612,Male,21,NIT Surathkal,B.E.,ISE,2027,6.29,0,66,68,84,78,70,58,42,54,58,85,58,84,95,69,44,83,54,99,2,3,Chennai,Bengaluru,11.2,30 Days
+S0034,Aditya Singh,aditya34@gmail.com,9987588450,Male,20,IIT Delhi,B.E.,ISE,2026,8.32,18,98,58,68,47,69,84,59,84,65,100,57,72,74,71,68,45,78,42,3,5,Mumbai,Pune,3.4,Immediate
+S0035,Meera Devagiri,meera35@gmail.com,9730418447,Male,26,PES University,B.E.,AI&ML,2027,6.16,24,51,70,73,81,68,98,57,51,77,67,80,92,71,45,70,62,66,61,2,1,Noida,Hyderabad,7.9,30 Days
+S0036,Kiran Singh,kiran36@gmail.com,9811443654,Female,26,MSRIT,B.E.,CSE,2026,6.34,8,60,47,89,65,95,72,92,40,82,95,74,69,66,43,52,73,63,79,3,7,Noida,Bengaluru,6.1,30 Days
+S0037,Aditya Singh,aditya37@gmail.com,9570423569,Female,20,IIT Delhi,B.E.,ISE,2027,6.62,17,40,75,66,45,54,93,98,47,69,100,47,81,93,49,71,99,85,58,4,4,Chennai,Noida,10.2,15 Days
+S0038,Ananya Joshi,ananya38@gmail.com,9691916368,Male,23,NIT Surathkal,B.E.,ISE,2025,7.08,13,61,99,90,72,57,92,40,58,86,59,93,77,77,82,71,95,49,68,4,7,Pune,Pune,11.3,30 Days
+S0039,Sneha Joshi,sneha39@gmail.com,9445505799,Male,25,NIT Surathkal,B.E.,ECE,2025,9.34,13,42,60,87,70,85,98,91,64,64,82,90,92,81,49,71,42,48,72,4,5,Noida,Bengaluru,16.1,15 Days
+S0040,Vivaan Verma,vivaan40@gmail.com,9590622789,Male,25,NIT Surathkal,B.E.,ECE,2027,9.78,2,70,90,56,61,79,84,65,81,45,94,61,94,83,94,74,64,60,80,5,7,Noida,Mumbai,3.5,Immediate
+S0041,Ananya Singh,ananya41@gmail.com,9344261532,Male,23,IIT Delhi,B.E.,CSE,2026,6.65,9,97,41,42,60,90,43,58,62,63,67,49,55,73,66,76,83,90,51,1,2,Bengaluru,Mumbai,16.1,30 Days
+S0042,Meera Kumar,meera42@gmail.com,9634366139,Male,21,BMSCE,B.E.,AI&ML,2026,7.0,0,97,91,69,97,58,83,74,50,44,68,100,62,77,59,80,67,84,56,3,4,Hyderabad,Chennai,15.8,Immediate
+S0043,Ananya Naik,ananya43@gmail.com,9714097318,Female,24,VTU,B.E.,AI&ML,2025,9.81,21,65,57,40,76,95,83,89,87,43,98,78,87,71,93,97,97,58,89,1,5,Hyderabad,Delhi,5.9,15 Days
+S0044,Meera Reddy,meera44@gmail.com,9774576271,Male,25,PES University,B.E.,CSE,2026,9.08,1,77,63,86,48,45,98,58,60,87,66,51,52,48,90,74,96,63,73,4,4,Noida,Hyderabad,6.9,15 Days
+S0045,Nisha Singh,nisha45@gmail.com,9901611993,Female,26,IIT Delhi,B.E.,ECE,2025,6.55,7,95,83,86,83,65,94,91,75,63,45,90,65,40,56,74,47,69,63,5,4,Mumbai,Chennai,15.3,15 Days
+S0046,Vivaan Kumar,vivaan46@gmail.com,9606244434,Male,24,RVCE,B.E.,AI&ML,2027,6.86,2,80,92,69,98,84,59,81,66,47,48,42,100,42,59,71,47,46,55,4,2,Chennai,Chennai,8.6,30 Days
+S0047,Arjun Verma,arjun47@gmail.com,9550033924,Male,23,PES University,B.E.,CSE,2026,8.4,8,42,84,63,53,68,68,100,55,94,63,46,83,63,74,97,81,62,43,3,4,Hyderabad,Bengaluru,17.2,15 Days
+S0048,Vivaan Kumar,vivaan48@gmail.com,9789024924,Male,20,MSRIT,B.E.,AI&ML,2025,9.86,18,53,44,93,88,75,53,77,53,92,95,54,61,89,49,90,97,78,40,2,2,Hyderabad,Mumbai,6.8,Immediate
+S0049,Vivaan Sharma,vivaan49@gmail.com,9241522640,Male,22,MSRIT,B.E.,ISE,2027,7.26,5,56,43,48,87,66,73,47,87,44,70,68,89,63,72,77,46,68,72,1,0,Delhi,Noida,16.6,30 Days
+S0050,Rohit Singh,rohit50@gmail.com,9591819409,Male,20,BMSCE,B.E.,ECE,2026,8.68,15,85,98,68,44,97,45,60,78,49,44,48,57,79,80,77,75,85,60,3,8,Pune,Chennai,10.6,15 Days
+S0051,Vivaan Patel,vivaan51@gmail.com,9802992685,Male,23,BMSCE,B.E.,ISE,2026,7.32,14,65,66,86,46,60,67,60,82,56,63,49,83,99,70,44,45,93,45,0,6,Bengaluru,Delhi,14.1,Immediate
+S0052,Rohit Sharma,rohit52@gmail.com,9729712082,Female,25,IIT Delhi,B.E.,ECE,2026,9.41,24,67,95,98,86,43,58,78,59,62,46,76,72,53,49,82,70,54,94,0,5,Noida,Mumbai,8.5,15 Days
+S0053,Lalita Kumar,lalita53@gmail.com,9966747347,Female,26,RVCE,B.E.,CSE,2027,9.62,22,57,41,51,57,84,88,59,98,61,62,40,51,95,49,76,82,65,44,1,0,Bengaluru,Delhi,11.0,15 Days
+S0054,Sneha Joshi,sneha54@gmail.com,9466034277,Male,22,VTU,B.E.,AI&ML,2027,8.33,1,49,50,88,79,43,83,45,57,68,82,67,71,78,68,66,57,53,88,4,1,Pune,Chennai,4.7,30 Days
+S0055,Meera Devagiri,meera55@gmail.com,9622517939,Female,20,NIT Surathkal,B.E.,ECE,2027,6.21,6,59,100,53,89,48,88,56,58,60,47,40,71,87,67,51,48,64,74,5,3,Mumbai,Mumbai,15.5,15 Days
+S0056,Vivaan Naik,vivaan56@gmail.com,9896760809,Male,23,IIT Delhi,B.E.,ECE,2025,9.36,18,67,76,65,85,80,66,58,47,65,41,60,50,91,100,79,69,93,84,2,1,Chennai,Noida,4.6,15 Days
+S0057,Lalita Naik,lalita57@gmail.com,9662600500,Male,23,MSRIT,B.E.,AI&ML,2027,7.32,10,89,50,44,72,80,47,73,72,52,97,89,62,62,86,92,81,92,49,1,1,Hyderabad,Pune,6.0,30 Days
+S0058,Aditya Patel,aditya58@gmail.com,9290209201,Female,23,MSRIT,B.E.,ECE,2027,9.6,18,81,80,79,60,95,80,60,49,68,44,70,68,80,59,90,57,77,43,2,8,Bengaluru,Pune,9.9,Immediate
+S0059,Aarav Gupta,aarav59@gmail.com,9993027458,Female,20,PES University,B.E.,CSE,2027,8.32,12,69,77,75,90,87,97,42,68,98,91,76,81,52,60,78,70,72,49,0,7,Bengaluru,Noida,16.5,15 Days
+S0060,Arjun Patel,arjun60@gmail.com,9641755366,Male,20,NIT Surathkal,B.E.,ECE,2026,8.04,19,50,63,63,98,58,64,66,89,61,83,78,43,90,80,81,61,44,61,0,8,Delhi,Chennai,7.3,30 Days
+S0061,Pooja Devagiri,pooja61@gmail.com,9261462131,Female,20,RVCE,B.E.,ISE,2026,7.21,20,84,82,65,48,78,85,100,45,59,75,64,81,90,61,92,48,82,84,5,8,Bengaluru,Delhi,13.1,30 Days
+S0062,Rahul Sharma,rahul62@gmail.com,9489336282,Female,21,NIT Surathkal,B.E.,AI&ML,2026,6.75,4,49,44,58,94,90,46,72,89,74,93,87,96,73,42,82,61,96,89,4,2,Mumbai,Chennai,5.3,Immediate
+S0063,Pooja Devagiri,pooja63@gmail.com,9968704078,Male,25,BMSCE,B.E.,CSE,2026,7.42,23,55,68,79,58,88,87,90,68,54,74,55,59,91,90,70,97,93,52,2,7,Chennai,Noida,7.2,15 Days
+S0064,Rohit Verma,rohit64@gmail.com,9549533634,Male,26,NIT Surathkal,B.E.,ISE,2026,6.2,15,95,63,75,99,46,85,94,73,94,47,58,45,88,50,57,68,97,72,1,6,Bengaluru,Hyderabad,15.3,15 Days
+S0065,Aisha Sharma,aisha65@gmail.com,9545492166,Male,23,RVCE,B.E.,AI&ML,2025,7.51,2,63,54,41,60,99,46,93,85,81,61,90,49,48,42,58,98,93,70,5,2,Noida,Delhi,10.0,30 Days
+S0066,Aarav Patel,aarav66@gmail.com,9120405269,Female,21,MSRIT,B.E.,ISE,2027,9.67,19,73,67,47,89,58,55,59,47,43,55,66,80,90,79,69,44,47,93,3,8,Bengaluru,Delhi,10.7,Immediate
+S0067,Arjun Reddy,arjun67@gmail.com,9412750915,Female,20,RVCE,B.E.,AI&ML,2025,8.23,5,82,82,45,73,63,44,73,74,72,90,72,75,41,64,95,70,42,80,3,5,Pune,Delhi,3.2,Immediate
+S0068,Rahul Kumar,rahul68@gmail.com,9886989426,Male,26,RVCE,B.E.,AI&ML,2025,6.17,17,61,92,81,51,93,89,83,69,84,70,80,51,91,48,44,85,89,100,3,0,Pune,Hyderabad,3.7,Immediate
+S0069,Aisha Sharma,aisha69@gmail.com,9438868427,Female,24,BMSCE,B.E.,ECE,2026,6.14,20,52,58,62,95,89,43,95,81,61,57,47,91,63,67,96,65,87,68,3,5,Hyderabad,Chennai,13.4,15 Days
+S0070,Aisha Verma,aisha70@gmail.com,9386389162,Male,25,BMSCE,B.E.,CSE,2026,8.35,5,74,58,60,46,45,60,82,58,59,68,78,85,67,50,84,68,62,68,0,5,Mumbai,Chennai,7.1,Immediate
+S0071,Vivaan Naik,vivaan71@gmail.com,9490102359,Male,20,NIT Surathkal,B.E.,ECE,2025,6.49,7,89,81,63,63,64,100,76,42,78,49,83,68,100,63,63,68,88,44,4,2,Mumbai,Pune,9.0,30 Days
+S0072,Priya Kumar,priya72@gmail.com,9221814525,Male,25,NIT Surathkal,B.E.,ECE,2027,7.51,17,47,56,89,56,85,68,53,79,58,84,98,71,52,47,48,94,44,68,1,7,Bengaluru,Noida,13.2,15 Days
+S0073,Meera Gupta,meera73@gmail.com,9861863296,Male,24,RVCE,B.E.,AI&ML,2026,9.32,22,85,99,84,80,51,90,63,72,54,47,52,90,48,55,90,71,41,63,4,5,Chennai,Noida,17.7,Immediate
+S0074,Lalita Patel,lalita74@gmail.com,9170596494,Female,23,PES University,B.E.,ECE,2027,7.6,13,92,76,44,48,60,81,44,68,69,83,73,62,48,96,93,89,75,80,4,2,Noida,Hyderabad,9.5,Immediate
+S0075,Pooja Patel,pooja75@gmail.com,9656307931,Male,22,NIT Surathkal,B.E.,ISE,2026,9.65,7,62,100,100,73,97,58,94,45,56,52,80,75,57,48,80,59,79,74,0,8,Delhi,Hyderabad,11.9,30 Days
+S0076,Aditya Reddy,aditya76@gmail.com,9807309035,Female,26,RVCE,B.E.,CSE,2025,6.32,20,89,76,56,81,53,89,76,66,79,80,41,71,96,80,74,58,81,59,3,3,Noida,Noida,13.3,15 Days
+S0077,Kiran Patel,kiran77@gmail.com,9839393192,Male,21,BMSCE,B.E.,ECE,2026,7.81,10,78,49,60,95,85,60,86,95,62,65,48,88,63,72,75,46,60,55,3,1,Pune,Chennai,6.7,Immediate
+S0078,Aarav Singh,aarav78@gmail.com,9512477736,Female,21,MSRIT,B.E.,ISE,2026,9.64,23,60,52,88,50,71,72,69,71,96,59,71,41,45,100,65,72,69,55,1,5,Bengaluru,Bengaluru,7.2,30 Days
+S0079,Aisha Joshi,aisha79@gmail.com,9406819991,Male,26,IIT Delhi,B.E.,ECE,2025,9.44,23,63,88,65,63,42,65,43,76,75,52,63,75,58,44,64,72,68,88,4,4,Noida,Mumbai,13.2,Immediate
+S0080,Aditya Patel,aditya80@gmail.com,9522950895,Female,26,VTU,B.E.,AI&ML,2025,6.78,16,65,72,42,42,42,48,85,61,91,70,73,69,49,78,97,72,48,60,4,5,Hyderabad,Chennai,17.9,30 Days
+S0081,Pooja Singh,pooja81@gmail.com,9737506993,Female,24,MSRIT,B.E.,ECE,2027,8.2,15,92,41,63,61,83,47,66,77,59,90,97,86,95,84,80,41,78,70,2,3,Delhi,Bengaluru,11.8,Immediate
+S0082,Rohit Devagiri,rohit82@gmail.com,9931726993,Female,21,MSRIT,B.E.,ISE,2025,8.23,22,47,52,41,68,60,66,49,66,84,53,66,72,89,79,98,70,95,94,5,0,Delhi,Hyderabad,10.8,30 Days
+S0083,Rahul Joshi,rahul83@gmail.com,9664226794,Female,22,NIT Surathkal,B.E.,ECE,2027,7.34,11,83,89,95,86,83,81,91,84,56,79,70,52,55,57,75,59,54,100,2,4,Delhi,Hyderabad,13.4,15 Days
+S0084,Rahul Joshi,rahul84@gmail.com,9474524558,Female,22,IIT Delhi,B.E.,ECE,2026,9.19,24,91,49,58,42,58,85,45,62,99,68,81,56,87,70,53,52,92,74,2,8,Delhi,Pune,5.1,30 Days
+S0085,Arjun Devagiri,arjun85@gmail.com,9356927167,Male,20,PES University,B.E.,ISE,2027,6.91,3,66,61,85,70,46,83,89,48,40,75,99,50,66,81,99,96,96,70,3,3,Noida,Pune,7.8,30 Days
+S0086,Aarav Patel,aarav86@gmail.com,9800400428,Male,24,PES University,B.E.,CSE,2025,7.63,5,99,98,42,93,65,90,71,51,99,87,95,99,58,96,42,40,59,76,4,1,Pune,Pune,9.8,30 Days
+S0087,Rohit Verma,rohit87@gmail.com,9630334421,Male,26,RVCE,B.E.,ECE,2026,6.75,3,61,50,86,69,81,56,85,51,40,87,61,90,58,76,83,88,52,51,4,6,Noida,Chennai,10.7,Immediate
+S0088,Sneha Patel,sneha88@gmail.com,9298407302,Male,23,VTU,B.E.,ISE,2025,7.02,7,68,88,57,61,59,77,86,76,40,56,81,63,84,55,43,82,47,69,2,2,Chennai,Delhi,10.5,30 Days
+S0089,Nisha Singh,nisha89@gmail.com,9841193655,Male,25,VTU,B.E.,AI&ML,2027,6.86,4,70,49,69,87,78,63,66,84,75,98,70,88,74,91,82,92,53,88,1,1,Mumbai,Chennai,10.9,15 Days
+S0090,Vivaan Devagiri,vivaan90@gmail.com,9220483278,Male,26,RVCE,B.E.,ISE,2027,8.09,5,60,94,73,68,47,83,53,85,77,71,45,97,72,68,91,43,69,48,4,6,Chennai,Mumbai,3.9,15 Days
+S0091,Meera Singh,meera91@gmail.com,9876616079,Male,23,VTU,B.E.,CSE,2027,6.85,2,42,67,62,84,44,74,43,99,97,44,99,70,42,58,66,51,89,48,5,6,Pune,Chennai,9.7,15 Days
+S0092,Sneha Patel,sneha92@gmail.com,9833076128,Male,25,MSRIT,B.E.,AI&ML,2025,6.7,17,65,73,48,86,54,93,40,88,41,59,69,83,86,74,67,74,64,92,1,3,Chennai,Pune,5.3,Immediate
+S0093,Aisha Patel,aisha93@gmail.com,9134593072,Female,24,MSRIT,B.E.,CSE,2025,6.8,3,78,42,68,78,83,85,95,43,55,87,42,65,68,54,74,53,88,95,0,2,Mumbai,Pune,6.5,30 Days
+S0094,Lalita Gupta,lalita94@gmail.com,9720058859,Female,21,VTU,B.E.,ISE,2027,8.03,13,59,57,43,75,100,77,96,87,98,51,80,83,67,75,71,43,62,100,5,6,Noida,Mumbai,7.8,15 Days
+S0095,Sneha Reddy,sneha95@gmail.com,9422002819,Female,21,MSRIT,B.E.,ECE,2025,9.31,9,94,85,49,91,69,98,43,75,66,66,75,73,48,64,55,56,53,61,5,1,Chennai,Noida,8.6,30 Days
+S0096,Arjun Kumar,arjun96@gmail.com,9155337035,Female,23,PES University,B.E.,CSE,2025,6.73,24,77,86,82,75,53,70,53,95,98,61,59,98,40,53,99,52,87,47,5,7,Hyderabad,Delhi,12.1,Immediate
+S0097,Sneha Kumar,sneha97@gmail.com,9692790631,Female,26,VTU,B.E.,ECE,2026,8.08,11,59,56,63,72,96,71,69,46,91,86,70,88,93,60,98,53,63,60,3,0,Mumbai,Noida,6.3,Immediate
+S0098,Aarav Singh,aarav98@gmail.com,9694113766,Female,22,NIT Surathkal,B.E.,ISE,2026,6.9,18,93,55,71,75,81,100,83,61,56,88,92,71,86,81,87,71,69,50,5,5,Hyderabad,Hyderabad,13.8,15 Days
+S0099,Aditya Verma,aditya99@gmail.com,9789137659,Male,24,IIT Delhi,B.E.,CSE,2027,6.19,0,66,48,93,80,54,44,85,49,40,53,72,69,63,43,79,80,82,99,4,7,Delhi,Chennai,3.2,30 Days
+S0100,Rohit Naik,rohit100@gmail.com,9112724887,Male,24,PES University,B.E.,AI&ML,2027,9.81,0,72,92,84,83,67,91,100,98,51,46,98,46,73,49,55,52,79,73,2,5,Pune,Noida,9.0,15 Days
+S0101,Sneha Joshi,sneha101@gmail.com,9706666479,Male,25,NIT Surathkal,B.E.,AI&ML,2027,9.23,2,81,94,81,88,42,45,65,64,64,75,70,43,80,40,84,50,45,71,3,5,Mumbai,Noida,17.6,30 Days
+S0102,Aisha Sharma,aisha102@gmail.com,9346709900,Male,26,PES University,B.E.,ECE,2026,6.18,2,83,99,57,97,74,76,82,42,51,99,94,60,41,53,77,49,88,92,5,6,Bengaluru,Pune,5.4,Immediate
+S0103,Lalita Naik,lalita103@gmail.com,9826960759,Female,23,MSRIT,B.E.,ISE,2027,8.82,16,87,62,43,46,67,54,93,44,61,78,89,79,78,65,89,60,41,80,2,7,Chennai,Hyderabad,8.3,15 Days
+S0104,Sneha Reddy,sneha104@gmail.com,9829816799,Female,20,MSRIT,B.E.,AI&ML,2025,8.78,2,57,49,64,85,90,80,49,87,64,60,63,46,45,40,100,59,68,63,2,1,Hyderabad,Bengaluru,5.8,15 Days
+S0105,Rohit Verma,rohit105@gmail.com,9650229169,Female,20,IIT Delhi,B.E.,CSE,2026,8.16,19,78,90,60,95,64,40,58,66,64,89,45,86,97,75,97,55,76,73,1,6,Hyderabad,Hyderabad,7.0,15 Days
+S0106,Kiran Reddy,kiran106@gmail.com,9167932588,Male,23,VTU,B.E.,ECE,2026,7.89,2,63,56,100,55,86,80,71,78,79,52,69,46,48,59,40,100,65,61,4,6,Noida,Noida,7.9,15 Days
+S0107,Sneha Devagiri,sneha107@gmail.com,9246162540,Female,22,RVCE,B.E.,ISE,2026,7.23,12,60,58,87,84,80,71,76,90,55,60,64,57,92,90,65,63,47,99,4,3,Mumbai,Mumbai,5.7,30 Days
+S0108,Aarav Joshi,aarav108@gmail.com,9860603328,Male,23,MSRIT,B.E.,AI&ML,2027,6.27,13,83,71,48,80,59,55,56,82,49,85,67,90,64,44,68,78,70,77,3,8,Mumbai,Noida,13.4,30 Days
+S0109,Aarav Gupta,aarav109@gmail.com,9853374076,Male,20,MSRIT,B.E.,ISE,2027,8.59,5,81,79,42,76,81,83,81,65,88,61,90,67,46,40,46,56,54,72,5,8,Mumbai,Mumbai,13.3,Immediate
+S0110,Kiran Gupta,kiran110@gmail.com,9519977113,Female,26,PES University,B.E.,ISE,2026,9.89,15,46,58,66,98,45,47,93,100,86,49,62,59,61,69,90,53,73,70,2,7,Bengaluru,Chennai,13.8,15 Days
+S0111,Rahul Patel,rahul111@gmail.com,9422406106,Male,26,PES University,B.E.,CSE,2025,9.31,20,46,83,91,50,99,87,55,73,51,75,50,61,75,67,69,54,91,65,5,2,Hyderabad,Delhi,12.9,15 Days
+S0112,Aarav Devagiri,aarav112@gmail.com,9311875497,Female,24,BMSCE,B.E.,ECE,2025,8.75,6,57,88,85,91,90,44,76,46,91,95,74,51,63,60,52,69,47,56,5,7,Mumbai,Delhi,7.7,15 Days
+S0113,Lalita Naik,lalita113@gmail.com,9730291513,Male,22,VTU,B.E.,ECE,2027,6.67,21,85,91,59,98,79,77,45,83,48,60,47,55,59,47,51,63,84,49,4,6,Chennai,Mumbai,5.1,15 Days
+S0114,Sneha Reddy,sneha114@gmail.com,9622558165,Male,24,NIT Surathkal,B.E.,ECE,2026,6.55,10,93,68,79,43,95,62,100,40,71,48,52,92,64,75,72,81,71,66,5,7,Chennai,Delhi,15.6,15 Days
+S0115,Aditya Patel,aditya115@gmail.com,9707091264,Male,26,MSRIT,B.E.,ISE,2026,6.13,7,74,58,50,89,69,76,87,89,89,71,75,72,47,76,47,57,89,74,2,8,Noida,Noida,3.6,30 Days
+S0116,Kiran Verma,kiran116@gmail.com,9334657613,Female,20,PES University,B.E.,ISE,2026,9.41,1,68,56,62,95,92,45,68,95,47,89,91,55,53,91,87,77,84,62,5,6,Hyderabad,Mumbai,5.1,Immediate
+S0117,Pooja Kumar,pooja117@gmail.com,9964835149,Male,24,VTU,B.E.,AI&ML,2027,8.1,10,85,58,58,76,57,100,94,72,97,83,92,46,48,88,90,66,98,43,2,2,Delhi,Noida,5.0,Immediate
+S0118,Arjun Gupta,arjun118@gmail.com,9989575564,Male,26,MSRIT,B.E.,ECE,2026,6.55,20,57,80,66,64,68,44,80,90,96,89,45,65,72,87,57,84,99,96,2,7,Chennai,Pune,11.7,30 Days
+S0119,Vivaan Joshi,vivaan119@gmail.com,9781654847,Female,26,IIT Delhi,B.E.,ECE,2025,9.78,6,71,57,60,93,58,61,75,76,48,76,94,71,90,61,97,83,88,43,0,1,Delhi,Noida,15.6,Immediate
+S0120,Vivaan Reddy,vivaan120@gmail.com,9573827182,Female,20,BMSCE,B.E.,ISE,2027,9.55,20,59,50,95,99,96,57,45,81,63,56,45,63,82,97,81,50,43,65,5,4,Delhi,Delhi,14.3,15 Days
+S0121,Meera Patel,meera121@gmail.com,9855590022,Male,20,NIT Surathkal,B.E.,ECE,2025,6.52,7,73,83,68,40,40,84,61,92,47,95,67,84,48,70,44,54,64,45,5,1,Bengaluru,Pune,8.5,15 Days
+S0122,Aditya Naik,aditya122@gmail.com,9930496866,Male,25,PES University,B.E.,ISE,2025,8.07,0,79,81,50,68,62,86,53,80,87,49,98,66,79,83,68,95,53,45,0,2,Noida,Bengaluru,11.8,15 Days
+S0123,Rahul Naik,rahul123@gmail.com,9437695739,Male,21,VTU,B.E.,CSE,2025,8.16,19,86,78,58,89,100,84,41,94,94,82,96,59,53,73,78,72,52,87,3,4,Delhi,Bengaluru,14.8,Immediate
+S0124,Kiran Naik,kiran124@gmail.com,9221057584,Male,23,PES University,B.E.,CSE,2027,9.47,0,63,99,60,48,64,95,93,76,66,63,74,83,51,88,70,89,44,41,4,1,Bengaluru,Pune,6.2,Immediate
+S0125,Nisha Naik,nisha125@gmail.com,9643968992,Female,25,PES University,B.E.,ECE,2026,8.74,2,80,74,74,79,49,57,45,59,45,72,98,53,91,49,74,60,65,77,5,1,Pune,Delhi,9.6,Immediate
+S0126,Aarav Kumar,aarav126@gmail.com,9192570281,Female,20,BMSCE,B.E.,CSE,2026,8.6,21,87,51,47,40,85,48,84,40,50,71,100,62,73,73,90,92,86,56,1,5,Hyderabad,Delhi,14.7,15 Days
+S0127,Arjun Patel,arjun127@gmail.com,9928316966,Male,22,MSRIT,B.E.,ECE,2026,8.04,8,85,76,80,44,71,69,72,63,43,71,94,76,50,63,50,56,89,46,4,1,Hyderabad,Delhi,10.6,Immediate
+S0128,Pooja Sharma,pooja128@gmail.com,9362585121,Male,23,VTU,B.E.,ECE,2025,6.7,1,75,91,98,85,87,81,66,54,60,55,66,98,86,60,57,92,44,76,2,1,Mumbai,Delhi,16.5,Immediate
+S0129,Ananya Verma,ananya129@gmail.com,9149315449,Female,20,BMSCE,B.E.,AI&ML,2026,7.28,17,69,40,63,52,58,76,90,59,87,79,55,69,63,77,71,89,89,52,5,8,Noida,Noida,6.7,Immediate
+S0130,Aisha Naik,aisha130@gmail.com,9125673445,Male,24,VTU,B.E.,CSE,2026,6.01,21,64,94,87,86,59,46,53,73,55,66,71,43,49,85,57,45,42,98,1,8,Chennai,Delhi,16.4,15 Days
+S0131,Arjun Patel,arjun131@gmail.com,9723597716,Male,24,NIT Surathkal,B.E.,ECE,2025,8.31,1,67,82,48,55,58,56,94,60,99,91,65,84,93,87,60,60,68,57,1,1,Hyderabad,Hyderabad,14.7,30 Days
+S0132,Vivaan Reddy,vivaan132@gmail.com,9213449146,Male,23,BMSCE,B.E.,AI&ML,2026,6.47,11,89,53,68,59,69,56,94,47,45,50,91,83,59,92,85,84,78,42,1,5,Hyderabad,Bengaluru,13.7,15 Days
+S0133,Sneha Verma,sneha133@gmail.com,9152560325,Female,22,MSRIT,B.E.,ISE,2025,9.71,14,75,87,75,55,46,69,46,91,90,48,47,40,43,93,89,54,48,52,3,5,Delhi,Delhi,17.1,Immediate
+S0134,Lalita Devagiri,lalita134@gmail.com,9377906552,Male,20,IIT Delhi,B.E.,ISE,2027,7.73,4,45,97,94,93,91,61,47,42,100,69,43,50,99,76,67,92,86,65,3,0,Chennai,Delhi,9.4,15 Days
+S0135,Ananya Reddy,ananya135@gmail.com,9395259429,Female,23,NIT Surathkal,B.E.,CSE,2027,8.41,7,81,58,71,66,96,75,70,43,45,57,64,48,66,52,81,96,91,73,1,8,Noida,Bengaluru,17.8,30 Days
+S0136,Rahul Joshi,rahul136@gmail.com,9684671539,Female,22,RVCE,B.E.,AI&ML,2026,7.05,0,60,78,54,41,97,91,89,57,43,91,70,73,62,89,77,54,50,46,1,3,Pune,Mumbai,15.2,30 Days
+S0137,Aarav Kumar,aarav137@gmail.com,9718144695,Female,22,MSRIT,B.E.,ISE,2025,6.92,10,91,87,84,62,98,77,41,85,84,62,100,76,76,49,76,100,52,93,3,8,Pune,Hyderabad,10.4,Immediate
+S0138,Aarav Kumar,aarav138@gmail.com,9746030501,Male,20,RVCE,B.E.,ECE,2025,7.29,19,52,91,48,61,85,51,98,91,94,95,60,43,41,49,77,85,98,49,0,8,Noida,Pune,17.4,15 Days
+S0139,Arjun Naik,arjun139@gmail.com,9729230605,Male,22,VTU,B.E.,AI&ML,2025,9.81,23,100,67,90,80,71,81,60,51,85,75,84,96,99,79,90,62,54,82,4,2,Chennai,Pune,14.0,15 Days
+S0140,Aditya Reddy,aditya140@gmail.com,9882576281,Male,25,RVCE,B.E.,ECE,2027,6.13,19,60,98,91,79,54,80,76,46,99,71,49,61,87,44,55,62,60,50,5,1,Noida,Delhi,13.1,30 Days
+S0141,Aisha Gupta,aisha141@gmail.com,9579565240,Male,22,NIT Surathkal,B.E.,ISE,2027,6.26,8,90,46,86,40,43,64,68,86,66,50,96,66,71,96,64,62,74,64,0,7,Noida,Noida,11.7,30 Days
+S0142,Ananya Reddy,ananya142@gmail.com,9584566178,Male,26,MSRIT,B.E.,CSE,2026,6.08,8,100,46,44,61,50,96,64,50,86,44,75,100,97,45,61,78,79,97,3,0,Chennai,Delhi,5.5,15 Days
+S0143,Aditya Sharma,aditya143@gmail.com,9208724746,Female,21,NIT Surathkal,B.E.,ECE,2027,8.16,23,74,56,82,58,59,55,46,43,65,76,75,93,71,49,43,63,40,67,0,4,Noida,Delhi,12.4,15 Days
+S0144,Ananya Patel,ananya144@gmail.com,9127633490,Male,21,PES University,B.E.,AI&ML,2025,7.85,3,59,90,65,70,71,97,82,56,45,81,74,64,51,63,96,64,63,51,3,0,Pune,Chennai,10.0,Immediate
+S0145,Pooja Singh,pooja145@gmail.com,9705855162,Male,21,MSRIT,B.E.,CSE,2025,8.61,17,66,88,77,54,75,43,93,64,92,73,66,74,83,95,99,70,76,96,1,7,Pune,Bengaluru,8.9,30 Days
+S0146,Aarav Verma,aarav146@gmail.com,9713342728,Male,20,MSRIT,B.E.,ECE,2025,9.7,5,53,91,52,48,42,67,45,83,67,52,92,80,49,93,78,56,60,98,5,1,Bengaluru,Chennai,11.3,30 Days
+S0147,Rahul Singh,rahul147@gmail.com,9658010933,Female,26,IIT Delhi,B.E.,ECE,2025,7.62,4,76,77,77,88,100,46,99,46,76,89,46,90,58,95,74,96,62,96,3,4,Chennai,Delhi,10.3,30 Days
+S0148,Kiran Sharma,kiran148@gmail.com,9284898049,Female,23,NIT Surathkal,B.E.,ECE,2025,7.54,10,84,55,43,87,70,98,57,97,63,41,61,92,90,59,59,57,93,71,5,1,Noida,Hyderabad,5.0,30 Days
+S0149,Kiran Gupta,kiran149@gmail.com,9389287503,Female,24,PES University,B.E.,CSE,2025,7.72,13,87,71,88,73,95,63,92,43,72,90,50,44,59,85,72,65,48,89,4,0,Hyderabad,Hyderabad,16.1,Immediate
+S0150,Pooja Sharma,pooja150@gmail.com,9367888133,Male,23,IIT Delhi,B.E.,AI&ML,2027,6.78,11,92,69,72,65,80,99,47,83,41,55,63,71,78,68,51,95,70,77,4,5,Pune,Hyderabad,15.6,15 Days
+S0151,Arjun Patel,arjun151@gmail.com,9406090918,Male,23,IIT Delhi,B.E.,ISE,2027,9.04,6,94,54,81,54,83,53,57,81,66,72,41,95,89,89,83,40,70,98,1,2,Mumbai,Noida,3.1,15 Days
+S0152,Lalita Singh,lalita152@gmail.com,9865299271,Female,23,BMSCE,B.E.,AI&ML,2026,6.98,14,59,83,73,92,79,65,77,46,40,72,82,93,93,63,75,81,78,78,2,4,Delhi,Bengaluru,10.2,15 Days
+S0153,Priya Gupta,priya153@gmail.com,9397302928,Female,25,PES University,B.E.,AI&ML,2025,6.58,24,55,97,43,91,94,91,91,78,65,82,60,83,48,86,41,81,71,58,2,6,Chennai,Chennai,14.1,30 Days
+S0154,Arjun Devagiri,arjun154@gmail.com,9976189113,Male,22,PES University,B.E.,ISE,2027,8.09,15,98,100,82,62,72,59,94,50,93,82,96,75,51,58,46,70,48,87,2,8,Noida,Hyderabad,17.2,15 Days
+S0155,Meera Patel,meera155@gmail.com,9338642889,Female,21,PES University,B.E.,AI&ML,2026,9.07,10,63,56,77,58,69,94,47,70,43,95,80,77,77,100,79,44,70,96,1,8,Bengaluru,Noida,13.2,30 Days
+S0156,Priya Naik,priya156@gmail.com,9158048598,Male,21,NIT Surathkal,B.E.,AI&ML,2026,9.85,14,49,60,95,85,51,89,45,71,61,80,51,60,80,43,40,68,57,53,1,2,Chennai,Noida,14.5,Immediate
+S0157,Aditya Devagiri,aditya157@gmail.com,9565694083,Female,23,BMSCE,B.E.,ECE,2026,6.02,17,52,86,63,100,40,97,60,88,93,73,52,41,83,40,80,86,55,54,5,5,Pune,Hyderabad,4.5,30 Days
+S0158,Lalita Singh,lalita158@gmail.com,9279336562,Male,26,IIT Delhi,B.E.,AI&ML,2026,7.78,16,78,73,61,67,96,83,48,61,97,71,62,88,52,50,100,98,98,91,3,0,Hyderabad,Hyderabad,13.9,Immediate
+S0159,Ananya Sharma,ananya159@gmail.com,9733177858,Male,20,VTU,B.E.,CSE,2026,9.42,8,89,74,79,43,78,43,82,46,81,93,41,43,84,47,66,68,64,47,4,4,Chennai,Delhi,5.3,30 Days
+S0160,Meera Sharma,meera160@gmail.com,9423321334,Female,25,IIT Delhi,B.E.,AI&ML,2027,8.36,4,66,93,97,46,72,86,79,47,58,47,90,46,71,52,78,52,89,56,4,3,Pune,Delhi,9.1,Immediate
+S0161,Aarav Verma,aarav161@gmail.com,9632956813,Male,25,BMSCE,B.E.,AI&ML,2025,6.01,21,45,98,47,93,76,82,71,49,100,45,89,72,44,86,86,46,97,56,5,3,Chennai,Pune,7.0,Immediate
+S0162,Vivaan Reddy,vivaan162@gmail.com,9142353230,Female,22,MSRIT,B.E.,AI&ML,2026,8.88,3,94,88,96,42,40,94,48,82,81,50,61,62,97,68,79,57,96,86,0,5,Noida,Pune,5.7,15 Days
+S0163,Sneha Joshi,sneha163@gmail.com,9391878557,Female,25,MSRIT,B.E.,ECE,2026,8.53,5,47,48,84,86,43,100,94,50,46,66,98,77,70,91,76,83,68,51,4,6,Noida,Pune,12.2,30 Days
+S0164,Aisha Reddy,aisha164@gmail.com,9618702826,Female,20,BMSCE,B.E.,ECE,2025,6.25,20,60,40,85,95,83,73,89,87,76,86,76,54,82,95,61,73,73,84,5,1,Chennai,Delhi,13.9,15 Days
+S0165,Rahul Naik,rahul165@gmail.com,9259616499,Male,20,PES University,B.E.,ISE,2027,9.31,15,95,50,44,88,71,60,55,61,57,43,72,54,75,81,64,65,92,55,0,7,Chennai,Noida,11.6,Immediate
+S0166,Pooja Joshi,pooja166@gmail.com,9580035742,Female,20,BMSCE,B.E.,CSE,2025,7.57,1,75,75,40,92,45,90,78,79,80,59,96,72,75,53,81,82,69,100,2,5,Noida,Bengaluru,15.2,15 Days
+S0167,Rahul Verma,rahul167@gmail.com,9924007087,Female,25,PES University,B.E.,AI&ML,2027,7.76,3,88,82,54,40,61,62,93,80,91,58,75,73,63,84,46,42,97,50,3,2,Noida,Delhi,14.1,15 Days
+S0168,Vivaan Singh,vivaan168@gmail.com,9755897094,Male,21,IIT Delhi,B.E.,ECE,2025,7.78,6,85,61,46,88,66,42,99,80,93,83,77,47,89,97,68,69,82,77,4,2,Chennai,Bengaluru,11.0,Immediate
+S0169,Rohit Naik,rohit169@gmail.com,9728268579,Female,24,MSRIT,B.E.,ISE,2027,8.26,23,92,48,46,64,82,78,78,96,60,72,96,64,66,78,98,84,88,55,2,6,Pune,Pune,9.8,Immediate
+S0170,Aditya Naik,aditya170@gmail.com,9746955700,Female,26,PES University,B.E.,AI&ML,2027,8.87,17,80,53,52,53,79,85,58,83,62,98,83,48,85,81,51,72,74,84,5,5,Delhi,Bengaluru,14.4,30 Days
+S0171,Kiran Devagiri,kiran171@gmail.com,9712718094,Female,25,PES University,B.E.,AI&ML,2026,9.15,16,46,41,64,49,43,82,43,52,57,88,90,50,58,83,56,49,93,43,5,4,Hyderabad,Noida,11.1,15 Days
+S0172,Pooja Joshi,pooja172@gmail.com,9210037068,Male,25,PES University,B.E.,ECE,2025,7.99,22,58,84,82,43,99,64,64,66,90,83,60,75,43,40,87,56,52,79,3,3,Delhi,Delhi,13.6,15 Days
+S0173,Nisha Devagiri,nisha173@gmail.com,9686923535,Male,26,PES University,B.E.,ISE,2026,7.75,21,44,51,51,87,72,47,64,42,67,57,75,56,48,50,77,94,56,40,2,7,Delhi,Hyderabad,3.6,15 Days
+S0174,Lalita Sharma,lalita174@gmail.com,9930712117,Female,23,MSRIT,B.E.,AI&ML,2025,9.06,10,73,54,51,73,44,90,72,50,66,74,74,65,45,62,54,96,53,82,2,5,Pune,Pune,6.3,30 Days
+S0175,Rohit Joshi,rohit175@gmail.com,9702728525,Male,20,PES University,B.E.,AI&ML,2026,6.94,20,79,98,79,55,42,83,96,60,64,98,90,100,47,64,56,74,86,58,0,8,Noida,Noida,8.6,30 Days
+S0176,Kiran Joshi,kiran176@gmail.com,9147085363,Female,25,NIT Surathkal,B.E.,AI&ML,2027,6.32,3,50,89,74,74,40,80,44,53,82,80,89,53,95,83,67,93,46,53,4,6,Delhi,Noida,17.1,30 Days
+S0177,Meera Reddy,meera177@gmail.com,9125504528,Female,25,VTU,B.E.,CSE,2025,6.29,5,90,56,75,44,76,92,54,98,56,66,64,68,80,65,67,60,41,64,5,1,Mumbai,Bengaluru,12.6,30 Days
+S0178,Vivaan Devagiri,vivaan178@gmail.com,9148873346,Male,22,RVCE,B.E.,CSE,2026,9.07,9,78,45,58,88,99,68,64,65,92,82,41,70,50,74,54,48,87,65,4,4,Delhi,Hyderabad,7.5,30 Days
+S0179,Meera Gupta,meera179@gmail.com,9111972445,Male,20,IIT Delhi,B.E.,CSE,2027,8.33,17,75,100,45,59,53,87,87,97,86,62,53,66,97,81,94,72,49,50,1,3,Mumbai,Noida,6.8,Immediate
+S0180,Aditya Devagiri,aditya180@gmail.com,9158398995,Female,25,RVCE,B.E.,CSE,2026,8.62,8,46,52,86,77,71,100,61,62,48,82,81,55,46,58,79,44,97,52,2,7,Chennai,Pune,12.2,15 Days
+S0181,Arjun Devagiri,arjun181@gmail.com,9263632841,Female,26,VTU,B.E.,ECE,2025,6.02,7,90,54,85,87,81,67,57,93,63,48,83,86,61,96,70,69,68,62,2,7,Mumbai,Bengaluru,5.6,30 Days
+S0182,Vivaan Singh,vivaan182@gmail.com,9987387141,Male,24,NIT Surathkal,B.E.,AI&ML,2027,9.46,2,86,44,97,41,94,72,80,41,92,77,77,65,89,77,53,98,42,75,2,8,Mumbai,Chennai,12.8,Immediate
+S0183,Rahul Naik,rahul183@gmail.com,9339773681,Female,21,BMSCE,B.E.,CSE,2026,7.42,0,82,55,94,91,79,83,50,88,72,48,68,50,51,76,100,76,82,95,1,7,Pune,Bengaluru,6.3,15 Days
+S0184,Ananya Patel,ananya184@gmail.com,9383851293,Female,21,IIT Delhi,B.E.,ISE,2027,9.54,11,64,70,98,69,96,42,42,81,60,46,85,73,80,93,57,93,87,56,4,8,Mumbai,Hyderabad,8.6,15 Days
+S0185,Rahul Devagiri,rahul185@gmail.com,9801514770,Male,24,VTU,B.E.,ECE,2025,8.01,11,92,95,62,71,90,70,96,78,40,72,96,48,68,50,54,44,72,81,2,3,Hyderabad,Hyderabad,5.4,30 Days
+S0186,Arjun Patel,arjun186@gmail.com,9809861078,Male,23,MSRIT,B.E.,AI&ML,2027,6.44,21,70,70,53,77,50,81,93,66,41,55,42,48,76,77,50,48,80,72,0,2,Bengaluru,Hyderabad,6.9,Immediate
+S0187,Rohit Naik,rohit187@gmail.com,9743555234,Male,25,PES University,B.E.,AI&ML,2025,6.84,19,70,95,70,50,54,93,66,78,49,90,77,92,89,51,79,82,72,56,1,5,Chennai,Mumbai,11.9,Immediate
+S0188,Sneha Naik,sneha188@gmail.com,9241962842,Male,20,NIT Surathkal,B.E.,ECE,2025,8.36,5,70,97,79,78,42,96,90,74,72,88,47,45,70,82,48,97,78,74,0,6,Mumbai,Chennai,8.6,Immediate
+S0189,Arjun Verma,arjun189@gmail.com,9560588284,Male,26,BMSCE,B.E.,ECE,2026,8.3,23,98,88,93,84,76,46,67,48,56,70,89,54,98,94,45,58,78,96,4,6,Pune,Hyderabad,3.1,30 Days
+S0190,Nisha Sharma,nisha190@gmail.com,9720608968,Male,24,IIT Delhi,B.E.,ECE,2027,6.8,10,66,63,46,49,67,81,77,56,56,94,74,67,76,63,79,57,83,65,1,6,Mumbai,Noida,11.4,Immediate
+S0191,Rahul Verma,rahul191@gmail.com,9695831533,Female,22,VTU,B.E.,AI&ML,2027,7.55,4,94,95,82,47,87,54,68,90,84,100,50,46,53,72,65,90,61,91,4,0,Hyderabad,Chennai,17.5,Immediate
+S0192,Nisha Patel,nisha192@gmail.com,9983963824,Male,23,RVCE,B.E.,ECE,2025,6.25,7,63,45,78,42,86,64,99,65,79,81,73,58,85,78,43,100,89,92,1,7,Chennai,Bengaluru,6.0,30 Days
+S0193,Aisha Verma,aisha193@gmail.com,9407097155,Male,20,MSRIT,B.E.,ISE,2027,6.66,1,63,55,81,40,50,45,57,89,65,62,82,65,65,77,52,73,40,87,5,1,Bengaluru,Mumbai,7.3,30 Days
+S0194,Aisha Devagiri,aisha194@gmail.com,9473764425,Female,26,VTU,B.E.,ISE,2027,9.76,14,99,65,76,40,56,51,66,72,46,75,44,72,58,61,100,47,91,72,2,8,Noida,Noida,11.6,30 Days
+S0195,Kiran Naik,kiran195@gmail.com,9704697685,Female,26,NIT Surathkal,B.E.,AI&ML,2026,8.66,18,95,41,70,47,56,44,64,80,90,54,83,84,54,91,60,66,62,73,4,0,Delhi,Noida,7.0,15 Days
+S0196,Vivaan Naik,vivaan196@gmail.com,9823377624,Female,20,RVCE,B.E.,ISE,2026,7.22,6,97,76,57,51,100,87,83,99,98,52,71,87,52,55,87,55,95,56,1,3,Hyderabad,Noida,6.7,30 Days
+S0197,Rahul Reddy,rahul197@gmail.com,9936378830,Male,20,IIT Delhi,B.E.,ECE,2027,6.03,17,42,94,70,63,79,60,71,97,96,97,76,95,57,71,51,88,98,72,2,6,Hyderabad,Noida,11.6,Immediate
+S0198,Rohit Naik,rohit198@gmail.com,9613592269,Male,24,VTU,B.E.,ECE,2027,9.03,14,47,84,73,69,60,84,40,40,83,53,64,77,46,60,63,79,95,56,1,8,Pune,Hyderabad,7.0,30 Days
+S0199,Rahul Gupta,rahul199@gmail.com,9297475805,Female,23,NIT Surathkal,B.E.,ECE,2027,8.93,11,94,65,57,68,51,76,48,76,83,54,92,46,86,57,91,55,75,67,3,3,Hyderabad,Noida,17.4,Immediate
+S0200,Kiran Sharma,kiran200@gmail.com,9289630619,Female,23,NIT Surathkal,B.E.,AI&ML,2026,7.17,17,94,76,43,65,46,84,50,43,53,92,56,70,93,80,46,68,87,61,2,5,Pune,Mumbai,11.4,15 Days
+S0201,Rahul Sharma,rahul201@gmail.com,9542124908,Male,22,MSRIT,B.E.,ISE,2027,8.25,20,74,51,89,58,62,60,83,72,71,89,87,68,96,45,64,79,58,69,5,2,Noida,Hyderabad,12.6,15 Days
+S0202,Sneha Devagiri,sneha202@gmail.com,9713791169,Female,26,IIT Delhi,B.E.,CSE,2025,7.34,10,60,81,58,85,57,78,81,65,57,96,68,89,95,100,63,87,77,73,3,6,Hyderabad,Hyderabad,15.8,Immediate
+S0203,Arjun Kumar,arjun203@gmail.com,9810841299,Female,25,PES University,B.E.,CSE,2025,6.65,3,46,44,99,96,70,75,43,41,89,65,73,88,45,46,56,79,49,45,5,6,Pune,Hyderabad,6.7,15 Days
+S0204,Kiran Reddy,kiran204@gmail.com,9240957723,Male,20,IIT Delhi,B.E.,AI&ML,2026,9.37,14,95,74,99,57,75,68,48,100,84,74,51,77,78,69,80,87,80,96,4,6,Mumbai,Delhi,12.6,15 Days
+S0205,Aisha Gupta,aisha205@gmail.com,9617169553,Male,26,IIT Delhi,B.E.,ECE,2026,7.43,8,49,59,40,40,73,92,88,94,48,62,58,70,74,40,84,99,71,100,3,4,Bengaluru,Noida,9.5,15 Days
+S0206,Lalita Kumar,lalita206@gmail.com,9955522471,Male,24,VTU,B.E.,ISE,2026,9.44,13,65,55,50,85,87,81,64,93,64,54,56,45,67,80,55,73,88,91,4,4,Pune,Delhi,14.1,15 Days
+S0207,Sneha Kumar,sneha207@gmail.com,9173512612,Male,21,VTU,B.E.,CSE,2027,7.78,14,57,84,79,71,52,60,41,49,43,74,41,51,46,58,57,48,85,68,5,0,Hyderabad,Bengaluru,5.3,15 Days
+S0208,Ananya Gupta,ananya208@gmail.com,9551232519,Female,26,MSRIT,B.E.,ECE,2026,7.81,1,61,45,93,88,100,49,43,57,89,65,44,74,70,51,52,97,93,56,3,0,Bengaluru,Noida,13.7,15 Days
+S0209,Nisha Joshi,nisha209@gmail.com,9365388382,Male,21,BMSCE,B.E.,CSE,2027,8.6,6,70,64,83,59,99,60,50,80,86,42,87,99,75,73,47,56,70,80,2,3,Pune,Bengaluru,16.0,Immediate
+S0210,Vivaan Kumar,vivaan210@gmail.com,9779580831,Female,22,IIT Delhi,B.E.,ISE,2026,8.28,12,90,55,40,42,77,90,84,70,84,78,49,63,89,45,55,50,71,45,5,5,Noida,Delhi,3.9,15 Days
+S0211,Meera Reddy,meera211@gmail.com,9853045356,Male,21,BMSCE,B.E.,ISE,2026,9.83,20,88,62,91,97,68,86,52,41,84,64,62,86,48,56,97,42,71,85,3,8,Pune,Mumbai,13.5,Immediate
+S0212,Lalita Reddy,lalita212@gmail.com,9683708118,Female,22,PES University,B.E.,ECE,2026,9.38,19,98,95,75,50,44,73,49,68,58,92,56,74,63,69,40,89,80,72,3,2,Bengaluru,Mumbai,15.9,30 Days
+S0213,Ananya Gupta,ananya213@gmail.com,9874171682,Male,25,RVCE,B.E.,ECE,2025,8.04,15,89,75,49,79,58,60,66,81,60,47,46,73,82,44,42,93,100,48,1,0,Hyderabad,Bengaluru,10.3,Immediate
+S0214,Aarav Devagiri,aarav214@gmail.com,9789075603,Female,25,BMSCE,B.E.,AI&ML,2025,7.43,19,85,44,40,99,98,53,81,71,99,96,93,45,69,91,80,43,63,75,5,6,Noida,Pune,14.9,Immediate
+S0215,Pooja Devagiri,pooja215@gmail.com,9385417366,Male,25,IIT Delhi,B.E.,AI&ML,2025,9.68,16,46,46,86,54,74,64,52,52,73,82,55,76,80,100,51,75,87,75,3,1,Noida,Delhi,11.6,30 Days
+S0216,Kiran Naik,kiran216@gmail.com,9211779101,Male,26,NIT Surathkal,B.E.,ECE,2027,7.32,5,74,78,68,99,62,97,60,75,60,94,63,66,88,80,67,92,86,60,4,3,Mumbai,Mumbai,6.2,30 Days
+S0217,Aisha Singh,aisha217@gmail.com,9486556226,Female,23,BMSCE,B.E.,CSE,2027,6.14,9,78,41,73,48,96,59,40,59,54,53,94,60,41,89,92,100,84,92,2,8,Mumbai,Mumbai,11.6,30 Days
+S0218,Aditya Patel,aditya218@gmail.com,9140519046,Female,22,NIT Surathkal,B.E.,ISE,2026,7.43,18,55,54,56,91,59,45,76,65,76,98,53,86,44,86,60,90,70,51,3,1,Mumbai,Delhi,7.5,30 Days
+S0219,Nisha Devagiri,nisha219@gmail.com,9509682018,Male,26,IIT Delhi,B.E.,AI&ML,2026,9.43,13,66,99,95,47,95,89,54,87,81,94,78,99,40,80,89,80,64,43,2,8,Bengaluru,Pune,11.1,Immediate
+S0220,Rahul Verma,rahul220@gmail.com,9849223390,Male,21,IIT Delhi,B.E.,ECE,2026,8.94,18,72,45,54,67,58,90,65,49,48,61,45,70,76,87,43,75,65,56,0,6,Mumbai,Chennai,14.6,Immediate
+S0221,Nisha Reddy,nisha221@gmail.com,9616386600,Male,23,BMSCE,B.E.,ISE,2027,8.4,23,73,55,55,44,57,89,67,60,83,99,76,45,47,82,66,67,63,62,1,5,Pune,Mumbai,12.8,15 Days
+S0222,Aditya Gupta,aditya222@gmail.com,9761662253,Female,24,NIT Surathkal,B.E.,ECE,2025,9.6,7,52,83,63,49,88,86,94,45,47,87,43,55,100,79,99,49,95,93,2,0,Pune,Delhi,15.1,15 Days
+S0223,Kiran Joshi,kiran223@gmail.com,9124425601,Female,21,PES University,B.E.,ISE,2025,8.13,24,56,75,70,79,86,49,84,84,82,41,64,77,97,82,73,42,56,50,0,4,Hyderabad,Noida,13.4,15 Days
+S0224,Aarav Joshi,aarav224@gmail.com,9803040905,Male,20,BMSCE,B.E.,AI&ML,2027,9.32,21,63,95,46,41,58,95,96,81,64,54,64,72,85,46,97,60,71,95,4,8,Bengaluru,Hyderabad,6.0,15 Days
+S0225,Rohit Sharma,rohit225@gmail.com,9142683817,Male,24,VTU,B.E.,AI&ML,2026,7.53,5,41,62,83,62,62,80,59,55,72,57,91,43,80,56,96,64,96,92,0,8,Pune,Hyderabad,5.3,15 Days
+S0226,Meera Reddy,meera226@gmail.com,9194269176,Female,24,PES University,B.E.,ISE,2026,6.94,4,67,59,98,78,61,68,74,48,53,81,48,77,74,83,91,52,95,48,2,8,Hyderabad,Chennai,17.9,Immediate
+S0227,Meera Devagiri,meera227@gmail.com,9269702658,Female,20,RVCE,B.E.,CSE,2025,7.24,4,86,41,88,60,96,66,66,59,68,87,99,92,97,80,99,87,57,49,1,1,Hyderabad,Hyderabad,3.4,30 Days
+S0228,Lalita Singh,lalita228@gmail.com,9750262890,Male,24,NIT Surathkal,B.E.,ISE,2027,6.1,2,84,89,70,48,72,94,78,70,85,81,63,51,94,64,71,70,48,50,1,3,Bengaluru,Chennai,14.5,Immediate
+S0229,Aisha Singh,aisha229@gmail.com,9543502646,Male,25,PES University,B.E.,ISE,2025,6.26,14,95,79,71,84,60,95,69,96,55,67,65,89,42,78,87,92,64,86,2,6,Mumbai,Delhi,11.6,30 Days
+S0230,Rohit Sharma,rohit230@gmail.com,9659042709,Male,23,BMSCE,B.E.,CSE,2025,8.02,12,87,42,75,64,73,88,80,43,52,58,68,65,96,59,89,92,58,69,1,6,Pune,Mumbai,16.8,30 Days
+S0231,Rohit Reddy,rohit231@gmail.com,9597764108,Female,20,PES University,B.E.,CSE,2025,9.04,22,74,48,65,66,60,68,41,51,69,77,97,85,97,52,96,69,45,56,2,2,Delhi,Delhi,4.9,Immediate
+S0232,Arjun Joshi,arjun232@gmail.com,9780830076,Female,20,RVCE,B.E.,ECE,2027,9.09,16,79,100,50,64,75,64,42,89,50,98,61,76,95,82,95,49,50,95,1,2,Noida,Delhi,3.8,15 Days
+S0233,Priya Joshi,priya233@gmail.com,9410075739,Male,20,NIT Surathkal,B.E.,ISE,2025,8.43,8,40,69,71,94,71,74,91,40,78,96,71,55,53,77,82,70,69,66,3,1,Mumbai,Mumbai,3.1,30 Days
+S0234,Priya Devagiri,priya234@gmail.com,9774992147,Male,20,NIT Surathkal,B.E.,ISE,2025,8.55,1,49,94,42,82,76,93,78,59,61,98,45,43,46,66,51,50,83,58,4,8,Hyderabad,Chennai,14.2,15 Days
+S0235,Aisha Sharma,aisha235@gmail.com,9199993584,Female,22,VTU,B.E.,ECE,2025,8.96,17,44,58,70,48,47,84,95,57,61,73,66,73,53,84,53,79,43,46,4,8,Bengaluru,Chennai,13.9,30 Days
+S0236,Aisha Singh,aisha236@gmail.com,9558545314,Female,22,RVCE,B.E.,AI&ML,2025,8.4,15,73,86,80,71,71,91,51,96,79,54,85,58,52,40,47,41,69,80,0,3,Noida,Mumbai,18.0,15 Days
+S0237,Aarav Gupta,aarav237@gmail.com,9475433873,Male,20,PES University,B.E.,ISE,2027,7.1,2,59,59,72,75,60,89,40,47,83,61,61,65,86,76,79,41,93,51,1,5,Noida,Pune,16.8,15 Days
+S0238,Aisha Joshi,aisha238@gmail.com,9956045379,Male,25,NIT Surathkal,B.E.,ECE,2025,8.45,17,97,61,69,90,92,66,99,87,43,93,73,59,76,86,83,60,75,74,0,3,Mumbai,Delhi,8.0,15 Days
+S0239,Vivaan Reddy,vivaan239@gmail.com,9401141657,Male,22,BMSCE,B.E.,ISE,2027,8.36,5,78,47,95,90,88,59,85,94,60,85,42,57,66,45,71,96,55,63,3,4,Hyderabad,Mumbai,7.5,Immediate
+S0240,Rahul Sharma,rahul240@gmail.com,9935146073,Male,20,BMSCE,B.E.,CSE,2026,9.53,4,52,61,99,70,86,95,73,59,89,60,49,89,95,46,92,100,73,83,1,3,Delhi,Bengaluru,9.9,30 Days
+S0241,Pooja Verma,pooja241@gmail.com,9224377946,Male,22,IIT Delhi,B.E.,CSE,2026,7.82,1,46,73,89,82,87,59,41,76,88,59,80,97,53,60,52,52,58,57,4,5,Noida,Chennai,13.1,15 Days
+S0242,Aditya Reddy,aditya242@gmail.com,9393815375,Male,20,RVCE,B.E.,CSE,2025,8.12,17,60,57,49,100,85,91,58,76,55,50,44,59,79,97,61,74,68,43,1,0,Chennai,Delhi,3.8,15 Days
+S0243,Aarav Patel,aarav243@gmail.com,9557914110,Female,21,PES University,B.E.,ECE,2027,7.39,10,92,52,85,88,82,91,74,45,99,88,88,69,76,48,45,92,91,98,5,7,Bengaluru,Chennai,7.7,30 Days
+S0244,Arjun Joshi,arjun244@gmail.com,9605244785,Male,21,NIT Surathkal,B.E.,AI&ML,2026,7.53,22,98,82,61,90,95,96,60,69,71,41,44,70,47,62,70,69,94,50,2,5,Mumbai,Mumbai,4.9,Immediate
+S0245,Sneha Patel,sneha245@gmail.com,9449899956,Male,26,VTU,B.E.,ECE,2026,8.3,7,79,55,75,50,70,64,44,61,53,92,84,77,67,90,67,76,90,61,4,3,Hyderabad,Delhi,13.0,30 Days
+S0246,Aisha Devagiri,aisha246@gmail.com,9998451531,Female,20,RVCE,B.E.,ECE,2026,8.16,14,51,59,65,44,78,46,83,92,78,89,92,64,60,71,81,82,43,45,1,2,Mumbai,Noida,12.5,Immediate
+S0247,Nisha Reddy,nisha247@gmail.com,9809615999,Male,23,RVCE,B.E.,AI&ML,2026,8.4,14,52,53,83,96,60,59,76,90,98,83,59,98,100,99,67,85,98,62,0,0,Mumbai,Mumbai,9.1,Immediate
+S0248,Pooja Singh,pooja248@gmail.com,9167012825,Female,24,IIT Delhi,B.E.,CSE,2027,8.18,11,47,95,58,95,41,55,67,84,77,65,80,60,85,64,65,64,67,74,1,2,Chennai,Hyderabad,5.8,15 Days
+S0249,Pooja Gupta,pooja249@gmail.com,9548003203,Male,22,MSRIT,B.E.,ISE,2025,6.05,20,41,49,86,96,71,82,67,48,45,48,81,91,66,95,69,97,90,84,4,6,Mumbai,Hyderabad,9.8,15 Days
+S0250,Rohit Joshi,rohit250@gmail.com,9513084285,Female,21,NIT Surathkal,B.E.,ECE,2027,6.03,15,94,86,55,85,72,57,66,99,74,76,63,42,42,76,70,85,63,47,4,7,Delhi,Bengaluru,5.1,30 Days
+S0251,Rohit Singh,rohit251@gmail.com,9599221581,Male,24,RVCE,B.E.,CSE,2025,7.84,23,82,82,44,83,80,74,91,77,59,79,43,97,61,74,89,40,70,69,4,7,Mumbai,Delhi,8.0,15 Days
+S0252,Nisha Singh,nisha252@gmail.com,9410535202,Male,20,PES University,B.E.,AI&ML,2027,9.06,8,43,80,70,77,50,76,43,82,58,91,87,79,41,58,71,45,48,72,0,4,Pune,Hyderabad,12.2,15 Days
+S0253,Pooja Singh,pooja253@gmail.com,9115250362,Male,24,NIT Surathkal,B.E.,ISE,2027,7.74,5,56,90,84,55,71,51,91,73,95,42,61,45,49,78,99,92,49,93,3,6,Noida,Chennai,6.6,15 Days
+S0254,Arjun Reddy,arjun254@gmail.com,9326405706,Female,20,PES University,B.E.,AI&ML,2025,6.2,14,65,70,59,70,87,100,88,99,74,54,64,83,85,64,70,56,49,73,3,0,Pune,Noida,9.7,30 Days
+S0255,Rahul Verma,rahul255@gmail.com,9833232853,Male,20,RVCE,B.E.,AI&ML,2026,8.38,20,94,57,61,57,57,91,46,56,81,77,65,69,89,83,87,55,86,83,4,3,Mumbai,Pune,13.2,Immediate
+S0256,Rahul Verma,rahul256@gmail.com,9111358031,Male,26,IIT Delhi,B.E.,CSE,2026,6.38,3,83,68,62,54,86,58,56,52,42,41,79,45,43,100,78,82,97,93,1,1,Delhi,Bengaluru,4.3,30 Days
+S0257,Aditya Naik,aditya257@gmail.com,9804798365,Male,20,PES University,B.E.,ISE,2026,7.15,21,99,44,80,69,99,57,89,67,84,97,82,89,89,60,56,50,89,44,2,0,Chennai,Chennai,8.0,Immediate
+S0258,Priya Singh,priya258@gmail.com,9291050332,Female,20,BMSCE,B.E.,ISE,2027,7.53,20,71,46,49,74,89,67,53,79,81,46,98,68,85,56,46,42,44,44,4,4,Noida,Chennai,3.3,15 Days
+S0259,Aditya Sharma,aditya259@gmail.com,9140625696,Female,22,NIT Surathkal,B.E.,AI&ML,2026,8.24,16,85,100,89,71,70,67,65,94,86,89,91,90,44,74,54,40,64,84,3,1,Mumbai,Mumbai,17.0,15 Days
+S0260,Rahul Singh,rahul260@gmail.com,9530156867,Male,25,PES University,B.E.,CSE,2026,8.09,10,45,93,69,88,89,58,81,52,51,75,42,64,82,52,59,84,64,97,0,5,Chennai,Bengaluru,16.3,15 Days
+S0261,Arjun Kumar,arjun261@gmail.com,9250262600,Male,21,IIT Delhi,B.E.,ISE,2026,7.52,17,81,59,71,74,93,91,68,41,42,61,43,61,90,86,42,65,47,53,5,8,Chennai,Delhi,16.1,30 Days
+S0262,Aditya Devagiri,aditya262@gmail.com,9350166446,Male,20,PES University,B.E.,ISE,2026,8.55,15,98,98,79,42,55,84,81,48,40,51,80,43,97,59,92,90,46,69,4,2,Noida,Mumbai,4.0,Immediate
+S0263,Vivaan Joshi,vivaan263@gmail.com,9738852124,Male,20,MSRIT,B.E.,ISE,2026,7.32,23,83,65,60,47,83,76,74,48,60,93,90,53,88,42,77,51,61,44,0,4,Hyderabad,Noida,9.2,30 Days
+S0264,Rahul Verma,rahul264@gmail.com,9277173978,Female,21,RVCE,B.E.,CSE,2025,6.39,20,79,64,89,50,41,96,71,45,40,40,51,99,45,85,81,77,96,58,3,7,Delhi,Hyderabad,6.1,30 Days
+S0265,Priya Verma,priya265@gmail.com,9583633860,Female,21,NIT Surathkal,B.E.,CSE,2027,6.7,15,79,100,45,80,92,90,59,62,66,40,75,55,52,47,73,46,79,63,4,8,Hyderabad,Chennai,14.6,30 Days
+S0266,Ananya Singh,ananya266@gmail.com,9156982428,Male,20,MSRIT,B.E.,ISE,2027,9.29,15,71,51,50,82,99,42,43,81,63,58,53,67,56,61,79,91,96,88,3,0,Bengaluru,Delhi,3.8,30 Days
+S0267,Aditya Reddy,aditya267@gmail.com,9943415633,Male,23,RVCE,B.E.,CSE,2025,9.49,23,68,77,77,60,66,52,87,83,97,60,54,89,47,60,54,46,55,87,3,3,Chennai,Hyderabad,4.1,30 Days
+S0268,Kiran Sharma,kiran268@gmail.com,9568006548,Male,21,RVCE,B.E.,ECE,2025,7.51,4,69,86,52,80,62,57,52,61,48,42,84,76,43,57,48,47,94,69,3,6,Hyderabad,Noida,8.2,15 Days
+S0269,Lalita Reddy,lalita269@gmail.com,9947769596,Male,24,RVCE,B.E.,ISE,2025,7.61,16,71,95,53,77,70,93,69,57,40,86,67,87,95,55,55,60,67,77,1,2,Mumbai,Bengaluru,9.3,Immediate
+S0270,Aarav Joshi,aarav270@gmail.com,9887564180,Male,23,RVCE,B.E.,ECE,2026,9.16,22,92,46,68,71,55,45,75,88,40,84,86,66,100,53,48,62,58,55,5,1,Bengaluru,Chennai,13.0,Immediate
+S0271,Arjun Joshi,arjun271@gmail.com,9712441715,Male,23,BMSCE,B.E.,ISE,2027,7.58,11,80,69,85,80,40,95,80,44,64,97,84,61,73,42,58,67,88,57,5,8,Mumbai,Noida,6.1,30 Days
+S0272,Vivaan Devagiri,vivaan272@gmail.com,9460449408,Male,24,PES University,B.E.,AI&ML,2025,6.43,11,69,79,42,63,63,51,81,75,85,44,75,85,89,53,48,61,55,74,0,7,Delhi,Noida,11.7,30 Days
+S0273,Ananya Kumar,ananya273@gmail.com,9444095402,Female,22,RVCE,B.E.,ECE,2026,6.21,11,62,68,71,72,73,93,47,70,85,74,83,92,74,97,58,68,79,63,5,1,Hyderabad,Chennai,4.3,15 Days
+S0274,Aisha Reddy,aisha274@gmail.com,9409637808,Male,20,NIT Surathkal,B.E.,AI&ML,2025,8.72,15,49,95,53,73,100,80,41,58,66,83,74,99,48,70,62,66,68,87,5,0,Pune,Hyderabad,3.9,Immediate
+S0275,Pooja Verma,pooja275@gmail.com,9792211324,Female,23,RVCE,B.E.,AI&ML,2027,8.52,10,71,77,82,84,73,93,75,68,69,59,76,48,97,90,59,50,90,56,1,7,Pune,Pune,14.5,Immediate
+S0276,Aditya Gupta,aditya276@gmail.com,9405352880,Female,21,RVCE,B.E.,ISE,2027,8.09,5,51,93,85,84,97,82,90,49,50,55,47,42,60,76,48,68,56,63,1,3,Mumbai,Delhi,3.5,15 Days
+S0277,Rahul Reddy,rahul277@gmail.com,9500414366,Female,24,NIT Surathkal,B.E.,AI&ML,2025,9.59,12,99,71,89,49,100,69,99,60,49,40,87,74,72,61,81,85,58,70,2,2,Noida,Mumbai,13.9,15 Days
+S0278,Rahul Patel,rahul278@gmail.com,9885593029,Female,20,NIT Surathkal,B.E.,CSE,2026,6.1,19,93,54,68,62,45,60,43,78,81,52,77,73,54,90,99,89,57,52,0,1,Mumbai,Noida,9.7,30 Days
+S0279,Vivaan Verma,vivaan279@gmail.com,9523509129,Male,23,VTU,B.E.,CSE,2027,7.41,4,85,94,67,63,64,63,40,58,62,62,59,68,95,75,45,53,86,96,3,6,Noida,Chennai,7.3,30 Days
+S0280,Aisha Naik,aisha280@gmail.com,9882334208,Female,21,MSRIT,B.E.,CSE,2025,6.81,15,95,73,61,44,99,77,88,64,45,40,66,80,98,57,66,51,75,69,5,2,Hyderabad,Hyderabad,15.5,15 Days
+S0281,Rohit Joshi,rohit281@gmail.com,9145347243,Female,26,RVCE,B.E.,AI&ML,2026,8.18,14,54,41,90,40,49,56,59,80,93,80,70,47,81,82,97,58,66,51,3,3,Bengaluru,Bengaluru,14.5,15 Days
+S0282,Vivaan Devagiri,vivaan282@gmail.com,9900544937,Female,24,BMSCE,B.E.,ECE,2026,8.45,15,84,92,47,63,72,86,76,41,94,56,50,77,43,49,60,69,96,84,1,5,Hyderabad,Bengaluru,7.1,15 Days
+S0283,Meera Gupta,meera283@gmail.com,9152307230,Female,22,RVCE,B.E.,CSE,2027,6.76,20,51,88,46,78,88,50,74,60,95,60,92,94,83,91,59,57,83,84,5,5,Bengaluru,Mumbai,11.7,Immediate
+S0284,Aarav Reddy,aarav284@gmail.com,9656381604,Female,22,MSRIT,B.E.,ECE,2026,7.33,5,46,53,49,72,54,93,52,90,97,75,79,84,93,100,73,94,74,85,4,1,Chennai,Chennai,16.7,Immediate
+S0285,Pooja Reddy,pooja285@gmail.com,9118660989,Female,22,VTU,B.E.,AI&ML,2025,9.19,19,73,88,61,51,85,59,41,87,92,47,54,48,94,84,49,84,54,59,1,3,Hyderabad,Bengaluru,9.4,Immediate
+S0286,Vivaan Sharma,vivaan286@gmail.com,9931819535,Female,26,BMSCE,B.E.,CSE,2025,6.42,21,72,77,43,70,47,98,56,42,44,59,82,40,88,46,90,47,98,78,1,3,Hyderabad,Delhi,8.3,Immediate
+S0287,Aditya Singh,aditya287@gmail.com,9722503273,Female,22,NIT Surathkal,B.E.,ISE,2027,8.22,3,92,77,88,40,73,53,85,52,58,50,97,88,74,40,86,46,99,53,4,7,Pune,Delhi,11.8,15 Days
+S0288,Meera Patel,meera288@gmail.com,9294184632,Female,23,BMSCE,B.E.,ISE,2027,6.89,3,88,60,47,69,47,73,48,71,88,63,85,58,75,86,42,45,60,71,0,6,Pune,Chennai,12.0,15 Days
+S0289,Meera Joshi,meera289@gmail.com,9342529746,Female,22,MSRIT,B.E.,ECE,2025,9.34,15,100,83,63,51,40,83,71,83,46,65,68,73,82,83,45,47,49,65,3,1,Delhi,Hyderabad,4.0,Immediate
+S0290,Rahul Kumar,rahul290@gmail.com,9738834325,Female,20,NIT Surathkal,B.E.,ECE,2027,7.95,24,85,89,77,77,57,88,90,91,81,100,65,62,70,82,78,100,65,71,4,4,Hyderabad,Noida,9.8,Immediate
+S0291,Priya Joshi,priya291@gmail.com,9633943662,Male,25,NIT Surathkal,B.E.,CSE,2025,8.88,2,71,83,41,51,64,78,83,60,49,59,79,79,46,88,44,82,88,73,3,7,Hyderabad,Pune,12.9,15 Days
+S0292,Rohit Singh,rohit292@gmail.com,9682438493,Female,26,MSRIT,B.E.,CSE,2025,9.86,3,64,68,60,94,64,68,69,42,42,51,75,82,95,89,59,96,85,50,3,6,Hyderabad,Pune,13.7,15 Days
+S0293,Nisha Patel,nisha293@gmail.com,9710803644,Female,25,RVCE,B.E.,ECE,2026,8.19,5,72,43,65,56,71,77,64,79,83,62,89,58,60,43,41,77,42,48,2,5,Noida,Delhi,11.8,30 Days
+S0294,Rahul Naik,rahul294@gmail.com,9204528821,Female,22,VTU,B.E.,ECE,2026,6.22,7,55,55,81,59,77,45,98,84,44,95,59,47,61,50,41,74,60,42,3,6,Mumbai,Mumbai,16.5,15 Days
+S0295,Aarav Joshi,aarav295@gmail.com,9731348637,Male,22,BMSCE,B.E.,ECE,2026,8.23,15,46,84,83,53,61,71,72,91,88,82,61,50,79,59,63,67,52,71,5,1,Noida,Noida,11.0,15 Days
+S0296,Priya Sharma,priya296@gmail.com,9419245200,Female,26,NIT Surathkal,B.E.,CSE,2027,9.29,3,77,61,57,44,76,91,73,70,67,53,62,90,44,81,92,59,72,91,2,6,Delhi,Mumbai,7.7,15 Days
+S0297,Sneha Singh,sneha297@gmail.com,9771049849,Female,25,MSRIT,B.E.,ISE,2025,8.45,16,95,51,76,71,53,82,92,87,100,69,57,99,80,74,91,79,94,89,3,0,Mumbai,Hyderabad,8.5,Immediate
+S0298,Ananya Reddy,ananya298@gmail.com,9901476885,Female,26,BMSCE,B.E.,ECE,2026,9.35,2,80,53,94,66,57,92,58,81,50,56,83,78,55,65,55,47,49,52,0,3,Noida,Noida,7.7,15 Days
+S0299,Rohit Naik,rohit299@gmail.com,9553139585,Male,21,NIT Surathkal,B.E.,AI&ML,2025,6.11,8,82,75,51,81,94,42,86,71,90,41,43,95,97,45,60,78,59,95,0,6,Pune,Delhi,12.9,Immediate
+S0300,Sneha Reddy,sneha300@gmail.com,9353447260,Male,24,PES University,B.E.,CSE,2027,8.59,18,100,89,99,73,56,71,96,45,55,78,47,89,91,60,61,93,77,87,3,3,Chennai,Hyderabad,5.2,Immediate
+S0301,Ananya Singh,ananya301@gmail.com,9571883135,Female,22,MSRIT,B.E.,CSE,2026,8.08,22,100,47,60,74,67,70,83,55,57,96,90,99,49,63,70,85,63,92,2,0,Delhi,Mumbai,3.5,30 Days
+S0302,Meera Sharma,meera302@gmail.com,9841614639,Male,22,RVCE,B.E.,ECE,2026,8.49,22,63,97,91,83,47,74,95,55,94,68,64,40,98,65,99,98,56,59,0,3,Pune,Hyderabad,15.9,Immediate
+S0303,Aisha Joshi,aisha303@gmail.com,9777909802,Female,26,MSRIT,B.E.,ECE,2025,7.07,2,92,89,100,71,70,87,66,99,93,61,85,67,96,98,92,46,92,50,5,4,Mumbai,Bengaluru,8.3,30 Days
+S0304,Arjun Verma,arjun304@gmail.com,9892191168,Female,23,PES University,B.E.,CSE,2025,8.5,5,80,68,90,81,48,40,65,52,80,59,60,76,45,47,50,55,73,85,5,2,Noida,Mumbai,13.3,15 Days
+S0305,Kiran Joshi,kiran305@gmail.com,9889385047,Male,22,NIT Surathkal,B.E.,AI&ML,2026,6.77,13,63,51,65,96,64,100,93,96,76,54,41,100,41,99,75,81,79,80,1,1,Chennai,Hyderabad,6.9,Immediate
+S0306,Aarav Naik,aarav306@gmail.com,9763576795,Female,24,VTU,B.E.,ISE,2025,9.74,5,100,76,47,40,85,73,67,89,98,99,69,92,83,71,47,54,85,53,1,4,Pune,Delhi,10.4,Immediate
+S0307,Sneha Kumar,sneha307@gmail.com,9744333988,Male,26,VTU,B.E.,ISE,2026,6.7,4,41,58,56,55,79,68,98,55,63,77,83,81,69,45,40,70,48,95,2,6,Delhi,Hyderabad,13.7,30 Days
+S0308,Sneha Devagiri,sneha308@gmail.com,9375120138,Male,20,RVCE,B.E.,CSE,2025,7.3,7,70,98,62,78,100,82,91,78,85,87,91,42,40,56,72,79,64,59,3,5,Hyderabad,Mumbai,3.6,Immediate
+S0309,Priya Reddy,priya309@gmail.com,9640893920,Female,22,BMSCE,B.E.,ISE,2025,7.24,16,67,49,56,47,60,42,48,71,95,93,57,87,63,99,67,58,97,96,2,4,Mumbai,Pune,9.5,Immediate
+S0310,Rahul Joshi,rahul310@gmail.com,9919990226,Male,24,MSRIT,B.E.,ECE,2025,6.74,1,54,51,42,70,56,50,85,69,67,47,97,99,71,42,68,62,85,75,3,7,Chennai,Bengaluru,15.7,Immediate
+S0311,Vivaan Gupta,vivaan311@gmail.com,9200478487,Male,26,VTU,B.E.,ISE,2025,8.92,8,76,97,82,77,53,77,40,73,89,76,51,66,98,44,55,89,71,83,0,5,Bengaluru,Pune,13.2,30 Days
+S0312,Vivaan Naik,vivaan312@gmail.com,9501105178,Male,26,VTU,B.E.,ISE,2025,6.32,22,82,70,69,80,57,78,82,40,61,42,81,79,100,68,60,100,86,86,4,2,Hyderabad,Noida,3.7,30 Days
+S0313,Priya Gupta,priya313@gmail.com,9957003791,Male,25,IIT Delhi,B.E.,ECE,2025,7.56,5,55,89,95,65,45,41,94,53,50,64,89,65,58,81,88,81,49,47,2,7,Noida,Chennai,14.0,15 Days
+S0314,Aisha Devagiri,aisha314@gmail.com,9240967986,Female,25,IIT Delhi,B.E.,AI&ML,2027,6.78,14,96,64,70,57,76,78,67,45,88,67,91,63,79,51,67,80,67,45,0,8,Pune,Chennai,13.1,30 Days
+S0315,Meera Reddy,meera315@gmail.com,9631848216,Male,22,BMSCE,B.E.,ECE,2025,9.54,15,59,49,48,83,97,59,93,55,73,67,58,76,43,75,44,98,42,72,0,8,Chennai,Chennai,4.4,30 Days
+S0316,Arjun Devagiri,arjun316@gmail.com,9972763942,Female,22,VTU,B.E.,CSE,2027,6.06,23,82,69,51,90,51,93,65,42,45,66,96,85,59,60,77,86,69,88,5,7,Mumbai,Noida,7.0,Immediate
+S0317,Ananya Reddy,ananya317@gmail.com,9183988650,Female,26,PES University,B.E.,CSE,2026,8.08,0,65,47,40,50,81,70,69,84,65,95,82,87,78,86,71,59,79,92,4,5,Delhi,Delhi,17.4,30 Days
+S0318,Sneha Singh,sneha318@gmail.com,9194097510,Male,21,IIT Delhi,B.E.,ISE,2025,9.18,22,52,94,41,53,70,81,49,81,55,67,93,80,94,90,74,52,45,59,3,2,Chennai,Chennai,3.3,Immediate
+S0319,Aisha Reddy,aisha319@gmail.com,9893260250,Female,23,BMSCE,B.E.,CSE,2026,8.28,6,58,76,93,93,65,43,61,40,46,80,94,85,67,66,94,71,87,77,4,8,Pune,Bengaluru,10.3,15 Days
+S0320,Rohit Devagiri,rohit320@gmail.com,9878048553,Female,21,PES University,B.E.,CSE,2027,6.07,18,60,75,44,57,97,81,66,96,70,47,71,79,100,81,62,68,84,67,0,2,Pune,Delhi,5.9,15 Days
+S0321,Kiran Kumar,kiran321@gmail.com,9645069951,Male,24,PES University,B.E.,AI&ML,2027,9.33,22,82,69,48,96,58,86,85,64,66,93,100,83,81,87,63,90,70,91,1,3,Pune,Delhi,14.2,30 Days
+S0322,Kiran Reddy,kiran322@gmail.com,9286069909,Male,21,RVCE,B.E.,ECE,2025,9.09,15,59,55,53,75,43,41,62,96,56,62,83,50,51,92,95,97,72,42,0,5,Chennai,Bengaluru,12.3,Immediate
+S0323,Rohit Kumar,rohit323@gmail.com,9622230767,Female,22,MSRIT,B.E.,AI&ML,2025,9.0,17,57,97,49,94,84,95,72,78,82,46,85,43,99,100,68,91,69,93,0,1,Noida,Mumbai,12.1,Immediate
+S0324,Pooja Verma,pooja324@gmail.com,9145064341,Male,21,PES University,B.E.,CSE,2025,9.55,5,86,58,85,68,88,72,71,86,95,46,49,81,63,61,92,48,47,94,1,7,Chennai,Noida,14.5,Immediate
+S0325,Pooja Joshi,pooja325@gmail.com,9466489637,Female,24,NIT Surathkal,B.E.,CSE,2026,7.45,24,66,63,80,82,55,49,88,88,73,66,90,54,48,91,67,66,98,66,3,8,Noida,Delhi,8.4,Immediate
+S0326,Kiran Reddy,kiran326@gmail.com,9926944269,Male,25,MSRIT,B.E.,CSE,2025,7.32,12,89,50,67,43,65,88,42,82,99,81,49,97,76,43,80,85,91,82,4,4,Chennai,Chennai,16.3,30 Days
+S0327,Rohit Singh,rohit327@gmail.com,9874759532,Female,22,IIT Delhi,B.E.,AI&ML,2027,8.38,4,84,65,68,81,53,96,74,79,90,79,81,68,84,62,96,91,90,81,3,3,Pune,Bengaluru,3.6,15 Days
+S0328,Sneha Reddy,sneha328@gmail.com,9658850084,Female,21,IIT Delhi,B.E.,AI&ML,2027,7.33,20,50,41,41,96,90,74,77,56,55,93,89,59,86,67,72,47,86,43,2,4,Delhi,Mumbai,8.3,Immediate
+S0329,Nisha Patel,nisha329@gmail.com,9581827565,Female,24,PES University,B.E.,CSE,2026,7.32,7,91,87,77,76,85,97,100,80,82,74,94,78,54,62,59,58,82,90,5,2,Delhi,Chennai,10.8,Immediate
+S0330,Vivaan Gupta,vivaan330@gmail.com,9654535921,Male,26,MSRIT,B.E.,AI&ML,2026,6.38,22,67,93,66,45,45,43,67,96,48,70,53,68,44,63,83,73,65,77,4,8,Noida,Chennai,16.1,30 Days
+S0331,Kiran Naik,kiran331@gmail.com,9572532253,Female,25,BMSCE,B.E.,ISE,2025,7.97,15,85,69,48,85,72,95,73,47,84,53,69,70,42,87,50,100,75,63,0,6,Bengaluru,Bengaluru,8.5,15 Days
+S0332,Aarav Verma,aarav332@gmail.com,9264609469,Male,22,VTU,B.E.,AI&ML,2026,7.15,0,90,49,49,90,77,66,43,99,97,59,96,58,53,51,92,87,71,40,0,8,Pune,Bengaluru,16.1,15 Days
+S0333,Kiran Devagiri,kiran333@gmail.com,9432539857,Female,22,MSRIT,B.E.,ECE,2026,9.25,19,48,88,48,72,80,69,88,68,82,68,49,95,86,60,45,91,79,82,4,6,Chennai,Hyderabad,16.5,15 Days
+S0334,Rohit Sharma,rohit334@gmail.com,9819883588,Female,25,VTU,B.E.,CSE,2025,8.76,18,80,90,89,85,59,75,81,47,81,75,45,52,79,74,76,88,43,76,4,3,Noida,Chennai,10.5,Immediate
+S0335,Vivaan Verma,vivaan335@gmail.com,9292998003,Male,22,MSRIT,B.E.,ISE,2025,9.24,18,68,45,91,74,78,60,65,77,42,71,95,99,41,61,67,51,66,41,4,5,Chennai,Pune,4.4,Immediate
+S0336,Rohit Reddy,rohit336@gmail.com,9406394085,Male,21,VTU,B.E.,CSE,2025,7.2,13,83,50,43,79,60,51,41,85,43,59,64,46,60,49,66,97,60,56,3,1,Bengaluru,Hyderabad,6.6,30 Days
+S0337,Lalita Kumar,lalita337@gmail.com,9629332643,Female,20,VTU,B.E.,CSE,2026,7.81,13,44,70,41,66,80,54,98,96,41,57,75,77,83,46,55,88,75,81,1,4,Mumbai,Chennai,9.7,30 Days
+S0338,Rohit Kumar,rohit338@gmail.com,9940612700,Male,22,RVCE,B.E.,ISE,2025,8.1,13,98,75,68,42,40,92,69,93,79,58,81,50,40,43,99,98,70,57,4,4,Noida,Delhi,8.7,15 Days
+S0339,Pooja Kumar,pooja339@gmail.com,9728309864,Female,20,NIT Surathkal,B.E.,CSE,2026,6.35,22,47,93,48,86,75,57,96,67,53,79,72,91,60,96,83,100,61,80,2,7,Pune,Hyderabad,12.9,15 Days
+S0340,Rahul Kumar,rahul340@gmail.com,9593705781,Female,20,PES University,B.E.,ISE,2027,9.6,19,70,40,97,40,83,51,66,75,97,84,85,71,88,65,74,45,90,96,5,1,Mumbai,Bengaluru,16.4,30 Days
+S0341,Kiran Patel,kiran341@gmail.com,9479025201,Female,26,RVCE,B.E.,AI&ML,2026,6.69,24,91,84,40,47,69,63,99,52,68,40,54,87,41,88,57,83,98,85,2,3,Bengaluru,Noida,12.2,15 Days
+S0342,Nisha Kumar,nisha342@gmail.com,9351532545,Female,22,IIT Delhi,B.E.,AI&ML,2026,9.53,22,78,53,40,52,92,80,65,47,95,57,76,72,71,50,75,52,82,87,4,2,Bengaluru,Mumbai,4.9,Immediate
+S0343,Aditya Singh,aditya343@gmail.com,9711928993,Male,24,PES University,B.E.,AI&ML,2025,9.31,0,84,83,74,79,56,83,75,96,69,40,100,67,81,83,100,81,43,94,2,6,Noida,Chennai,7.1,30 Days
+S0344,Rohit Joshi,rohit344@gmail.com,9632119301,Female,24,MSRIT,B.E.,CSE,2027,6.88,8,98,66,74,68,60,40,65,52,61,45,96,76,91,41,87,54,84,67,0,3,Hyderabad,Hyderabad,7.9,Immediate
+S0345,Meera Patel,meera345@gmail.com,9129928143,Female,23,MSRIT,B.E.,CSE,2027,9.11,10,93,56,55,46,70,55,61,93,43,92,61,73,90,55,100,44,89,78,4,7,Noida,Bengaluru,12.4,30 Days
+S0346,Vivaan Patel,vivaan346@gmail.com,9165162109,Male,23,VTU,B.E.,CSE,2025,6.24,14,43,59,79,80,67,44,46,83,43,75,43,58,94,64,65,46,79,88,3,3,Noida,Mumbai,14.8,30 Days
+S0347,Aarav Joshi,aarav347@gmail.com,9512230991,Female,26,BMSCE,B.E.,CSE,2026,8.54,21,90,41,69,73,61,77,52,46,46,40,78,85,44,77,90,93,52,97,4,2,Delhi,Mumbai,6.8,15 Days
+S0348,Kiran Devagiri,kiran348@gmail.com,9577411727,Male,21,NIT Surathkal,B.E.,CSE,2025,6.5,18,67,72,81,88,62,59,77,96,74,89,49,49,70,59,78,61,58,63,0,8,Mumbai,Delhi,13.2,Immediate
+S0349,Ananya Verma,ananya349@gmail.com,9979591893,Male,23,VTU,B.E.,ISE,2025,8.5,6,90,44,61,52,82,70,84,84,69,78,84,61,94,77,76,61,79,59,3,5,Hyderabad,Bengaluru,9.8,Immediate
+S0350,Kiran Kumar,kiran350@gmail.com,9103969701,Male,25,NIT Surathkal,B.E.,ECE,2027,6.83,15,87,89,100,92,61,91,87,64,53,65,51,92,40,63,40,44,62,41,4,1,Hyderabad,Pune,9.6,30 Days
+S0351,Lalita Gupta,lalita351@gmail.com,9147142443,Male,21,NIT Surathkal,B.E.,AI&ML,2025,6.85,8,86,51,61,94,75,55,51,52,41,51,93,56,98,46,41,93,83,48,3,1,Pune,Hyderabad,7.6,Immediate
+S0352,Rahul Gupta,rahul352@gmail.com,9809645329,Male,24,MSRIT,B.E.,ECE,2027,6.25,4,96,99,48,90,52,52,74,64,84,63,60,78,67,80,55,98,42,88,4,3,Noida,Mumbai,7.4,Immediate
+S0353,Rahul Kumar,rahul353@gmail.com,9157186389,Female,26,NIT Surathkal,B.E.,ECE,2025,8.84,15,90,82,79,44,50,72,64,88,96,81,88,72,63,71,73,69,51,60,5,5,Mumbai,Delhi,10.2,15 Days
+S0354,Kiran Singh,kiran354@gmail.com,9724044455,Female,25,MSRIT,B.E.,CSE,2025,6.86,6,68,95,55,65,53,59,67,96,64,76,50,99,93,63,56,75,45,48,0,4,Chennai,Mumbai,8.3,30 Days
+S0355,Aarav Joshi,aarav355@gmail.com,9650037226,Female,23,BMSCE,B.E.,ECE,2026,7.59,15,60,57,64,41,51,68,54,56,81,44,62,97,45,58,93,72,72,74,5,1,Noida,Pune,16.9,Immediate
+S0356,Vivaan Patel,vivaan356@gmail.com,9486801418,Male,24,NIT Surathkal,B.E.,AI&ML,2025,8.63,8,59,87,92,89,83,94,57,52,85,78,48,94,88,85,87,74,98,56,0,4,Pune,Noida,8.2,15 Days
+S0357,Sneha Devagiri,sneha357@gmail.com,9913688073,Male,23,PES University,B.E.,ISE,2026,6.89,23,87,53,70,54,73,77,90,75,88,69,86,92,69,61,90,45,60,94,1,6,Noida,Delhi,9.3,15 Days
+S0358,Kiran Verma,kiran358@gmail.com,9132324001,Female,21,RVCE,B.E.,ISE,2026,9.68,0,71,91,82,93,62,61,54,66,67,83,88,65,88,89,84,74,59,60,4,0,Mumbai,Noida,3.5,Immediate
+S0359,Aditya Gupta,aditya359@gmail.com,9710090318,Female,23,NIT Surathkal,B.E.,ECE,2025,8.08,6,70,46,61,76,68,80,97,59,45,50,46,83,75,51,42,92,84,78,3,0,Hyderabad,Hyderabad,4.0,15 Days
+S0360,Priya Kumar,priya360@gmail.com,9350224182,Female,25,RVCE,B.E.,CSE,2026,6.22,16,40,50,60,95,98,66,65,50,47,48,74,66,70,87,44,64,97,95,1,2,Noida,Hyderabad,7.6,30 Days
+S0361,Meera Joshi,meera361@gmail.com,9270490067,Female,24,NIT Surathkal,B.E.,ECE,2026,6.79,4,68,44,92,65,78,91,55,73,61,98,76,96,71,69,69,76,42,87,0,4,Delhi,Chennai,8.2,30 Days
+S0362,Nisha Singh,nisha362@gmail.com,9519930083,Male,23,NIT Surathkal,B.E.,ISE,2027,8.86,14,64,98,82,51,84,76,46,65,84,100,42,55,96,95,50,57,96,80,4,4,Delhi,Bengaluru,13.5,30 Days
+S0363,Aisha Kumar,aisha363@gmail.com,9629878254,Female,26,RVCE,B.E.,CSE,2026,6.3,3,72,89,89,60,66,68,50,56,53,72,42,69,41,44,80,84,83,87,3,6,Pune,Delhi,9.0,Immediate
+S0364,Sneha Sharma,sneha364@gmail.com,9111529159,Female,20,PES University,B.E.,ISE,2026,8.61,14,71,69,44,45,75,82,55,85,100,68,48,70,92,57,93,50,50,93,0,1,Hyderabad,Pune,4.9,30 Days
+S0365,Sneha Reddy,sneha365@gmail.com,9183306581,Male,25,VTU,B.E.,ISE,2026,7.4,6,85,42,97,83,74,53,68,84,43,93,80,91,73,81,82,85,82,97,0,6,Delhi,Pune,9.7,30 Days
+S0366,Aarav Sharma,aarav366@gmail.com,9929368594,Female,26,NIT Surathkal,B.E.,ISE,2026,9.54,6,45,41,66,41,40,61,92,52,83,82,44,54,96,46,91,93,93,82,1,2,Bengaluru,Chennai,10.7,15 Days
+S0367,Rahul Verma,rahul367@gmail.com,9773006812,Male,24,NIT Surathkal,B.E.,ECE,2026,6.47,6,46,62,60,51,40,65,81,60,40,64,53,69,54,44,82,92,57,81,4,5,Bengaluru,Bengaluru,16.3,15 Days
+S0368,Priya Devagiri,priya368@gmail.com,9636415668,Male,25,RVCE,B.E.,ISE,2026,9.74,19,60,80,84,64,83,99,89,84,48,61,51,80,88,96,84,60,94,82,3,1,Pune,Bengaluru,12.1,30 Days
+S0369,Kiran Naik,kiran369@gmail.com,9648710142,Male,24,RVCE,B.E.,CSE,2025,6.08,24,97,47,59,55,87,67,88,55,79,45,43,48,63,71,58,52,49,64,1,0,Hyderabad,Delhi,12.0,15 Days
+S0370,Arjun Gupta,arjun370@gmail.com,9244168106,Female,22,PES University,B.E.,CSE,2027,9.09,13,81,92,58,88,41,54,94,86,61,61,55,53,74,43,98,98,82,55,5,3,Mumbai,Noida,8.7,15 Days
+S0371,Aditya Joshi,aditya371@gmail.com,9776223826,Male,20,MSRIT,B.E.,ECE,2025,9.72,1,80,49,100,53,48,45,51,77,75,93,90,99,53,55,72,45,67,86,3,4,Hyderabad,Delhi,6.0,15 Days
+S0372,Aditya Devagiri,aditya372@gmail.com,9367328888,Female,22,RVCE,B.E.,ECE,2027,6.79,15,45,100,63,65,64,50,70,68,67,72,79,87,67,88,49,92,90,70,0,6,Chennai,Noida,4.2,15 Days
+S0373,Lalita Verma,lalita373@gmail.com,9264066364,Male,22,BMSCE,B.E.,ECE,2026,7.77,12,75,78,70,44,61,48,85,70,52,49,98,52,40,40,95,72,86,86,2,7,Chennai,Chennai,17.1,30 Days
+S0374,Rahul Naik,rahul374@gmail.com,9625651506,Female,25,RVCE,B.E.,CSE,2026,9.45,3,64,99,76,50,52,88,67,56,89,98,88,86,62,72,85,71,80,84,2,0,Delhi,Chennai,16.9,30 Days
+S0375,Ananya Kumar,ananya375@gmail.com,9612953915,Male,26,VTU,B.E.,CSE,2027,8.6,4,56,78,69,100,83,49,56,55,78,77,100,82,93,50,40,47,89,45,5,6,Chennai,Delhi,11.8,Immediate
+S0376,Rohit Kumar,rohit376@gmail.com,9554133586,Male,26,BMSCE,B.E.,AI&ML,2027,7.18,17,82,96,64,77,59,86,66,88,96,99,86,95,45,46,80,76,89,91,2,2,Pune,Delhi,6.1,30 Days
+S0377,Sneha Singh,sneha377@gmail.com,9106893748,Male,26,BMSCE,B.E.,CSE,2025,6.27,22,66,73,66,81,58,86,67,50,51,63,51,85,48,52,71,51,72,100,0,7,Mumbai,Noida,6.2,Immediate
+S0378,Aarav Reddy,aarav378@gmail.com,9968848930,Male,22,MSRIT,B.E.,ECE,2026,8.44,19,46,95,80,50,45,58,45,64,47,57,44,61,41,77,55,70,71,83,0,0,Bengaluru,Pune,14.3,Immediate
+S0379,Meera Devagiri,meera379@gmail.com,9947404741,Male,20,NIT Surathkal,B.E.,CSE,2026,8.35,24,57,99,71,70,88,61,78,67,61,63,83,96,61,60,92,55,100,63,5,6,Chennai,Mumbai,3.9,15 Days
+S0380,Pooja Gupta,pooja380@gmail.com,9965726040,Male,20,BMSCE,B.E.,ECE,2027,9.26,4,41,78,47,95,73,57,100,84,88,92,55,63,68,79,83,82,95,70,4,6,Delhi,Hyderabad,3.0,30 Days
+S0381,Pooja Gupta,pooja381@gmail.com,9117856651,Female,26,IIT Delhi,B.E.,AI&ML,2027,7.73,19,71,65,87,79,90,45,62,67,100,99,100,99,70,82,94,84,97,46,5,6,Pune,Mumbai,5.9,Immediate
+S0382,Pooja Verma,pooja382@gmail.com,9714065028,Male,21,BMSCE,B.E.,CSE,2026,9.25,17,95,69,50,97,68,47,70,82,74,55,55,53,50,88,100,82,84,45,0,6,Delhi,Bengaluru,5.4,15 Days
+S0383,Aisha Naik,aisha383@gmail.com,9922817838,Female,21,PES University,B.E.,AI&ML,2027,7.86,21,47,82,48,99,74,80,86,71,45,90,84,61,95,54,99,76,89,99,4,1,Delhi,Pune,8.7,30 Days
+S0384,Arjun Naik,arjun384@gmail.com,9802140873,Female,26,NIT Surathkal,B.E.,ISE,2026,6.45,2,47,45,61,87,77,99,52,87,100,47,76,63,48,94,60,64,76,87,0,4,Bengaluru,Mumbai,11.0,15 Days
+S0385,Sneha Gupta,sneha385@gmail.com,9928156566,Female,26,PES University,B.E.,ISE,2027,8.59,18,54,46,65,40,74,94,69,60,49,92,100,58,93,54,71,83,69,49,4,4,Hyderabad,Delhi,13.0,30 Days
+S0386,Aarav Devagiri,aarav386@gmail.com,9443747017,Female,24,PES University,B.E.,CSE,2026,9.89,22,76,70,80,93,53,71,58,85,64,43,91,61,49,92,85,53,94,86,1,0,Noida,Noida,5.7,15 Days
+S0387,Arjun Naik,arjun387@gmail.com,9421158083,Male,20,RVCE,B.E.,ECE,2026,7.65,15,62,88,65,65,44,73,86,58,58,84,99,52,84,94,75,65,46,48,2,0,Noida,Delhi,7.6,30 Days
+S0388,Aditya Devagiri,aditya388@gmail.com,9247704952,Female,25,BMSCE,B.E.,AI&ML,2025,6.82,23,52,87,81,40,63,86,94,76,46,83,90,94,49,64,100,67,83,93,1,0,Bengaluru,Pune,17.6,Immediate
+S0389,Aarav Patel,aarav389@gmail.com,9653444307,Female,24,BMSCE,B.E.,ISE,2027,8.82,7,42,47,55,65,71,59,84,78,51,81,87,64,89,84,90,82,82,45,3,6,Pune,Delhi,12.8,15 Days
+S0390,Aarav Patel,aarav390@gmail.com,9225227973,Male,20,BMSCE,B.E.,ISE,2025,8.29,18,70,57,84,87,46,90,77,51,64,70,81,84,67,59,76,48,46,60,0,8,Hyderabad,Chennai,15.2,Immediate
+S0391,Sneha Verma,sneha391@gmail.com,9977744045,Female,20,RVCE,B.E.,CSE,2025,9.77,3,51,95,78,84,51,40,75,68,91,60,47,42,48,76,53,81,50,45,4,4,Noida,Noida,3.5,Immediate
+S0392,Rohit Singh,rohit392@gmail.com,9490369190,Male,23,PES University,B.E.,CSE,2025,7.17,16,97,90,58,82,74,68,48,76,71,84,60,73,98,62,78,74,72,53,5,1,Delhi,Noida,3.7,Immediate
+S0393,Ananya Reddy,ananya393@gmail.com,9421810334,Male,21,RVCE,B.E.,ISE,2027,7.4,4,86,79,67,44,75,56,56,64,81,97,50,65,69,45,100,56,83,67,5,2,Mumbai,Hyderabad,4.1,30 Days
+S0394,Priya Kumar,priya394@gmail.com,9867129446,Female,24,PES University,B.E.,ISE,2026,9.2,10,90,67,64,41,78,55,44,57,47,74,47,83,75,66,44,61,80,45,2,5,Noida,Pune,5.2,Immediate
+S0395,Priya Sharma,priya395@gmail.com,9205169636,Female,21,BMSCE,B.E.,CSE,2025,6.69,23,96,59,77,92,91,71,46,73,62,84,76,95,58,75,57,78,46,97,0,2,Pune,Noida,8.8,15 Days
+S0396,Nisha Verma,nisha396@gmail.com,9692352971,Female,23,RVCE,B.E.,ISE,2026,6.04,16,85,49,82,48,49,64,76,87,57,43,98,86,80,63,85,89,55,83,4,6,Delhi,Chennai,5.7,15 Days
+S0397,Nisha Joshi,nisha397@gmail.com,9639264550,Female,22,BMSCE,B.E.,ISE,2026,8.48,2,100,59,66,89,60,94,45,80,45,44,86,55,100,45,50,76,43,45,5,4,Mumbai,Chennai,15.1,Immediate
+S0398,Sneha Verma,sneha398@gmail.com,9884687698,Male,23,BMSCE,B.E.,CSE,2026,6.05,6,98,93,87,40,85,67,84,74,87,62,55,87,82,100,98,92,96,100,4,0,Mumbai,Chennai,17.5,30 Days
+S0399,Aisha Verma,aisha399@gmail.com,9341665544,Male,20,VTU,B.E.,ISE,2027,7.38,1,67,71,64,50,63,47,61,98,83,55,93,74,94,89,94,47,58,59,3,4,Pune,Hyderabad,3.0,30 Days
+S0400,Lalita Naik,lalita400@gmail.com,9333499326,Female,25,RVCE,B.E.,CSE,2026,9.48,15,43,62,40,79,69,61,59,62,46,40,62,96,86,51,65,62,40,46,3,7,Hyderabad,Bengaluru,10.9,Immediate
+S0401,Sneha Patel,sneha401@gmail.com,9623354821,Male,21,MSRIT,B.E.,AI&ML,2025,7.84,11,59,63,67,97,51,74,91,57,46,68,82,93,68,50,48,62,87,67,0,5,Noida,Delhi,6.0,Immediate
+S0402,Priya Sharma,priya402@gmail.com,9243538161,Female,23,PES University,B.E.,AI&ML,2025,6.63,6,100,70,82,57,47,66,71,75,71,91,83,85,48,60,88,88,89,96,3,8,Delhi,Delhi,15.6,15 Days
+S0403,Aditya Patel,aditya403@gmail.com,9215834822,Male,21,NIT Surathkal,B.E.,AI&ML,2027,6.05,21,55,43,83,93,61,67,78,87,40,67,70,58,58,71,45,88,67,55,4,2,Delhi,Mumbai,5.8,15 Days
+S0404,Nisha Patel,nisha404@gmail.com,9382963966,Male,25,MSRIT,B.E.,ECE,2025,7.85,3,84,86,72,79,51,52,94,77,80,80,49,54,47,48,65,42,57,52,1,6,Bengaluru,Mumbai,6.0,Immediate
+S0405,Sneha Naik,sneha405@gmail.com,9663683515,Female,25,PES University,B.E.,ISE,2025,7.31,15,43,72,67,81,43,59,47,57,63,57,100,62,85,66,55,60,97,43,1,0,Bengaluru,Bengaluru,12.9,15 Days
+S0406,Ananya Singh,ananya406@gmail.com,9606868597,Female,24,IIT Delhi,B.E.,ECE,2025,6.98,15,63,61,59,47,46,82,40,83,75,89,95,48,61,63,87,91,63,87,4,8,Mumbai,Pune,6.6,15 Days
+S0407,Ananya Devagiri,ananya407@gmail.com,9512369856,Male,20,NIT Surathkal,B.E.,CSE,2025,8.29,20,92,52,52,85,68,99,46,44,100,74,79,61,59,86,70,88,52,74,5,2,Bengaluru,Hyderabad,5.9,30 Days
+S0408,Arjun Singh,arjun408@gmail.com,9915351389,Female,22,BMSCE,B.E.,CSE,2026,6.26,13,73,99,100,72,90,41,50,78,57,84,48,58,42,76,43,90,84,52,5,6,Chennai,Delhi,11.0,30 Days
+S0409,Vivaan Reddy,vivaan409@gmail.com,9570025055,Female,24,MSRIT,B.E.,ECE,2026,8.37,6,51,40,50,76,53,77,84,40,96,99,90,72,69,72,85,86,73,56,2,3,Pune,Delhi,7.0,Immediate
+S0410,Aditya Kumar,aditya410@gmail.com,9148976013,Male,22,IIT Delhi,B.E.,ISE,2026,9.62,8,95,90,43,81,55,92,53,74,47,40,81,62,80,78,63,60,45,100,5,8,Pune,Delhi,5.0,30 Days
+S0411,Priya Gupta,priya411@gmail.com,9161486139,Male,26,VTU,B.E.,ISE,2027,9.76,5,56,41,74,82,95,89,100,89,77,46,86,87,84,64,100,81,56,95,5,8,Hyderabad,Noida,9.6,15 Days
+S0412,Priya Kumar,priya412@gmail.com,9724556746,Female,21,BMSCE,B.E.,ISE,2027,8.83,11,49,97,70,45,71,51,69,51,92,95,51,52,76,71,100,86,51,81,2,0,Pune,Hyderabad,16.3,15 Days
+S0413,Meera Devagiri,meera413@gmail.com,9301700275,Male,21,IIT Delhi,B.E.,ECE,2025,7.77,20,65,46,86,73,48,86,88,91,40,78,46,64,64,41,47,92,40,88,5,0,Hyderabad,Hyderabad,14.6,15 Days
+S0414,Aditya Devagiri,aditya414@gmail.com,9114492185,Male,26,IIT Delhi,B.E.,AI&ML,2027,6.33,4,70,88,76,97,68,92,50,59,61,70,49,55,43,74,84,57,80,74,0,0,Noida,Bengaluru,4.5,15 Days
+S0415,Vivaan Verma,vivaan415@gmail.com,9998167196,Female,21,IIT Delhi,B.E.,ISE,2025,6.88,12,49,62,81,58,54,98,96,83,64,83,96,85,92,97,47,71,50,47,1,1,Pune,Pune,4.1,15 Days
+S0416,Vivaan Gupta,vivaan416@gmail.com,9191057929,Male,24,NIT Surathkal,B.E.,ISE,2026,8.07,19,51,83,67,49,97,82,83,59,79,92,58,62,96,46,57,98,71,82,2,4,Noida,Delhi,15.0,Immediate
+S0417,Pooja Reddy,pooja417@gmail.com,9935139248,Male,22,NIT Surathkal,B.E.,ECE,2026,8.81,15,92,44,47,76,67,86,57,49,45,60,48,51,89,64,62,60,71,67,3,6,Mumbai,Noida,12.5,Immediate
+S0418,Nisha Kumar,nisha418@gmail.com,9511441988,Female,24,BMSCE,B.E.,ECE,2027,8.09,7,64,45,77,85,66,73,76,89,84,91,87,54,84,45,55,63,40,53,0,5,Mumbai,Chennai,17.4,Immediate
+S0419,Aarav Gupta,aarav419@gmail.com,9487468897,Male,22,BMSCE,B.E.,ISE,2027,9.79,13,55,53,92,54,43,87,48,47,84,85,49,64,86,41,84,67,63,43,5,1,Delhi,Mumbai,4.1,30 Days
+S0420,Pooja Reddy,pooja420@gmail.com,9132411682,Male,22,NIT Surathkal,B.E.,CSE,2025,6.3,18,93,92,66,49,88,51,70,87,48,87,73,84,100,59,70,66,86,61,3,0,Pune,Bengaluru,5.3,30 Days
+S0421,Aarav Devagiri,aarav421@gmail.com,9906522842,Male,24,NIT Surathkal,B.E.,CSE,2026,9.25,21,100,96,69,75,85,93,56,98,76,72,59,85,54,67,99,50,57,45,4,6,Hyderabad,Delhi,6.2,30 Days
+S0422,Aarav Kumar,aarav422@gmail.com,9521219212,Male,26,PES University,B.E.,CSE,2027,7.83,10,81,81,65,92,64,50,43,91,63,81,67,52,57,46,46,44,63,78,2,0,Hyderabad,Pune,5.4,Immediate
+S0423,Vivaan Kumar,vivaan423@gmail.com,9741142796,Male,26,VTU,B.E.,ISE,2027,6.79,1,55,57,45,76,76,42,76,90,70,42,43,60,45,100,59,40,62,88,2,6,Mumbai,Hyderabad,7.7,15 Days
+S0424,Arjun Gupta,arjun424@gmail.com,9239067697,Male,22,BMSCE,B.E.,CSE,2027,9.15,4,41,77,90,64,70,77,95,94,42,58,50,49,83,69,45,96,80,45,5,3,Hyderabad,Noida,13.2,Immediate
+S0425,Nisha Reddy,nisha425@gmail.com,9638610283,Female,23,MSRIT,B.E.,ISE,2026,7.13,19,94,100,67,42,97,85,89,83,64,55,53,79,78,44,49,76,80,71,0,0,Hyderabad,Noida,16.1,30 Days
+S0426,Pooja Patel,pooja426@gmail.com,9635702961,Male,23,VTU,B.E.,ISE,2026,6.63,8,76,63,62,45,44,51,85,89,69,56,70,56,88,96,68,81,99,48,0,7,Bengaluru,Pune,15.9,15 Days
+S0427,Sneha Devagiri,sneha427@gmail.com,9830772348,Male,23,VTU,B.E.,AI&ML,2026,6.33,13,72,68,56,96,96,83,42,79,81,43,87,90,55,84,92,75,40,49,0,4,Chennai,Hyderabad,11.6,Immediate
+S0428,Ananya Naik,ananya428@gmail.com,9596367839,Male,22,BMSCE,B.E.,ECE,2027,8.09,14,46,45,51,86,46,98,99,65,89,67,52,65,61,44,60,61,78,71,1,7,Bengaluru,Pune,9.8,30 Days
+S0429,Aditya Joshi,aditya429@gmail.com,9256244254,Male,22,RVCE,B.E.,CSE,2027,9.02,1,99,91,63,90,67,70,53,43,53,95,41,100,88,83,67,57,56,80,1,1,Hyderabad,Bengaluru,7.1,Immediate
+S0430,Priya Joshi,priya430@gmail.com,9550672916,Male,25,VTU,B.E.,ISE,2025,6.36,13,61,88,59,50,52,62,100,66,70,70,74,84,90,50,84,67,62,98,5,6,Noida,Bengaluru,11.4,30 Days
+S0431,Ananya Patel,ananya431@gmail.com,9876018644,Male,22,PES University,B.E.,AI&ML,2025,6.59,14,99,49,71,95,60,47,90,83,66,56,73,86,40,68,100,93,94,48,5,7,Delhi,Mumbai,4.5,Immediate
+S0432,Arjun Kumar,arjun432@gmail.com,9551160662,Male,24,BMSCE,B.E.,ISE,2026,6.82,6,83,76,40,63,92,63,41,59,97,59,72,92,95,47,84,71,81,69,3,6,Pune,Pune,15.4,15 Days
+S0433,Rohit Gupta,rohit433@gmail.com,9221740845,Male,23,BMSCE,B.E.,AI&ML,2025,8.16,5,74,67,64,58,94,82,84,83,67,80,58,84,79,100,99,97,94,46,0,1,Bengaluru,Delhi,3.2,15 Days
+S0434,Vivaan Joshi,vivaan434@gmail.com,9905245890,Male,25,BMSCE,B.E.,CSE,2027,7.13,13,53,54,89,69,75,64,47,52,94,70,100,47,62,90,98,69,66,98,5,6,Bengaluru,Pune,14.7,30 Days
+S0435,Priya Singh,priya435@gmail.com,9807254247,Female,22,MSRIT,B.E.,ECE,2027,6.94,13,42,40,41,49,90,63,93,92,73,92,87,78,60,61,50,76,67,55,4,6,Hyderabad,Mumbai,12.7,Immediate
+S0436,Nisha Devagiri,nisha436@gmail.com,9560745246,Male,25,BMSCE,B.E.,ISE,2026,9.53,16,50,67,54,46,85,91,48,72,47,80,76,90,65,93,88,80,98,56,4,2,Pune,Hyderabad,4.4,Immediate
+S0437,Sneha Sharma,sneha437@gmail.com,9775269926,Male,20,RVCE,B.E.,CSE,2027,7.49,23,86,48,69,80,80,89,62,51,55,81,97,54,59,52,74,93,55,86,3,4,Delhi,Bengaluru,7.1,Immediate
+S0438,Meera Sharma,meera438@gmail.com,9785462357,Male,20,BMSCE,B.E.,CSE,2025,6.55,8,97,51,45,44,71,94,63,98,93,53,65,46,71,90,41,66,44,71,5,1,Hyderabad,Delhi,9.3,15 Days
+S0439,Meera Joshi,meera439@gmail.com,9968172937,Male,21,VTU,B.E.,CSE,2025,8.57,20,78,94,42,47,61,62,70,79,78,74,40,50,73,87,56,99,47,52,4,0,Mumbai,Bengaluru,10.8,Immediate
+S0440,Ananya Gupta,ananya440@gmail.com,9223253165,Male,20,VTU,B.E.,ISE,2025,6.33,22,100,48,57,57,70,52,45,62,85,75,81,58,69,87,91,71,67,72,3,3,Pune,Hyderabad,6.0,30 Days
+S0441,Priya Naik,priya441@gmail.com,9210482235,Female,21,MSRIT,B.E.,ISE,2027,7.9,14,67,78,87,57,92,60,79,46,78,64,67,52,76,62,63,97,80,92,0,7,Hyderabad,Bengaluru,17.4,15 Days
+S0442,Lalita Naik,lalita442@gmail.com,9415114820,Female,23,IIT Delhi,B.E.,CSE,2025,9.16,13,90,51,62,55,44,53,82,63,63,49,89,60,47,40,60,84,40,85,2,3,Chennai,Mumbai,14.9,Immediate
+S0443,Rohit Patel,rohit443@gmail.com,9514025061,Female,24,NIT Surathkal,B.E.,ISE,2025,8.19,22,78,100,96,91,95,82,44,76,97,81,66,83,88,67,60,92,60,52,1,0,Noida,Chennai,10.5,15 Days
+S0444,Sneha Patel,sneha444@gmail.com,9233243500,Female,21,RVCE,B.E.,AI&ML,2027,7.49,18,41,58,41,81,90,94,76,40,98,69,58,48,93,65,42,97,74,98,4,0,Pune,Delhi,3.2,15 Days
+S0445,Vivaan Naik,vivaan445@gmail.com,9876587717,Female,22,VTU,B.E.,AI&ML,2026,6.31,24,60,71,79,43,65,59,84,69,71,94,81,98,47,93,63,100,79,46,0,3,Bengaluru,Noida,3.2,Immediate
+S0446,Rahul Naik,rahul446@gmail.com,9343032073,Male,20,NIT Surathkal,B.E.,AI&ML,2027,9.86,22,95,43,56,96,90,42,47,43,100,59,44,56,61,84,79,90,91,64,2,2,Hyderabad,Mumbai,9.9,Immediate
+S0447,Rahul Reddy,rahul447@gmail.com,9908564991,Female,25,BMSCE,B.E.,CSE,2027,8.06,18,70,82,71,57,60,89,86,70,54,45,56,89,58,85,45,62,75,93,1,3,Delhi,Bengaluru,4.1,15 Days
+S0448,Aarav Kumar,aarav448@gmail.com,9114096192,Male,23,MSRIT,B.E.,ECE,2025,7.9,10,53,92,77,88,73,72,94,60,88,100,59,85,69,81,49,94,72,46,1,3,Pune,Chennai,17.6,30 Days
+S0449,Rohit Kumar,rohit449@gmail.com,9937541239,Female,21,IIT Delhi,B.E.,AI&ML,2026,6.64,9,100,95,76,81,46,49,69,96,46,87,47,55,41,97,69,51,57,41,3,8,Chennai,Pune,7.0,30 Days
+S0450,Vivaan Gupta,vivaan450@gmail.com,9563291294,Male,21,BMSCE,B.E.,ECE,2027,7.3,14,57,63,46,43,81,64,86,99,67,52,58,52,65,51,78,57,73,78,3,8,Chennai,Bengaluru,13.2,30 Days
+S0451,Ananya Patel,ananya451@gmail.com,9335771983,Male,20,IIT Delhi,B.E.,AI&ML,2025,6.26,3,57,54,96,79,84,85,65,65,65,46,54,86,92,96,84,57,71,53,1,3,Pune,Delhi,7.3,30 Days
+S0452,Priya Sharma,priya452@gmail.com,9201192189,Male,24,PES University,B.E.,ECE,2027,7.19,22,55,50,60,83,44,50,51,61,97,69,49,40,82,70,67,61,41,51,2,1,Hyderabad,Delhi,14.4,Immediate
+S0453,Lalita Gupta,lalita453@gmail.com,9608771260,Male,23,MSRIT,B.E.,ISE,2026,6.43,0,76,83,58,93,54,73,72,50,88,49,89,46,46,59,91,87,61,68,3,5,Mumbai,Pune,13.0,15 Days
+S0454,Rahul Joshi,rahul454@gmail.com,9114561069,Female,22,PES University,B.E.,AI&ML,2027,9.02,19,70,47,57,83,73,86,80,41,49,66,94,54,82,49,62,71,41,55,4,6,Pune,Hyderabad,14.2,Immediate
+S0455,Aisha Naik,aisha455@gmail.com,9785835146,Male,22,PES University,B.E.,ECE,2027,6.68,21,62,96,61,65,77,66,100,57,59,52,42,77,73,84,61,93,79,47,3,7,Mumbai,Noida,14.9,15 Days
+S0456,Vivaan Sharma,vivaan456@gmail.com,9635718802,Male,23,PES University,B.E.,ISE,2027,9.77,19,75,82,50,59,71,58,44,91,58,40,69,42,53,58,92,77,47,43,3,4,Bengaluru,Chennai,8.3,Immediate
+S0457,Aarav Singh,aarav457@gmail.com,9247874417,Female,22,MSRIT,B.E.,ISE,2025,8.78,4,86,52,67,77,98,45,58,54,42,70,99,62,55,91,83,80,64,67,3,1,Pune,Pune,12.0,Immediate
+S0458,Lalita Naik,lalita458@gmail.com,9828988247,Female,26,RVCE,B.E.,ISE,2027,8.99,8,48,66,75,52,59,59,45,59,76,99,80,69,74,51,64,90,96,93,3,1,Hyderabad,Mumbai,9.6,15 Days
+S0459,Rohit Gupta,rohit459@gmail.com,9602917984,Female,23,BMSCE,B.E.,ECE,2026,7.8,17,41,89,66,45,88,48,79,98,59,90,55,77,72,63,48,79,74,97,4,4,Bengaluru,Noida,15.7,Immediate
+S0460,Sneha Sharma,sneha460@gmail.com,9596936109,Female,26,IIT Delhi,B.E.,CSE,2025,7.05,20,46,61,78,46,92,58,76,70,84,61,95,43,47,87,77,83,72,87,5,0,Delhi,Hyderabad,10.7,30 Days
+S0461,Arjun Joshi,arjun461@gmail.com,9246461343,Male,25,PES University,B.E.,ISE,2026,8.45,23,99,40,91,71,79,84,52,47,44,40,49,78,96,47,73,46,55,53,0,7,Bengaluru,Noida,10.6,15 Days
+S0462,Aarav Patel,aarav462@gmail.com,9422040680,Female,23,NIT Surathkal,B.E.,ISE,2027,7.02,19,83,68,94,82,79,47,67,49,80,41,51,49,92,87,82,55,50,72,5,8,Hyderabad,Chennai,10.2,15 Days
+S0463,Meera Patel,meera463@gmail.com,9732180317,Female,22,PES University,B.E.,AI&ML,2026,7.5,3,69,66,92,67,49,41,58,69,47,76,64,40,77,59,42,81,81,97,5,7,Bengaluru,Pune,17.4,15 Days
+S0464,Aisha Joshi,aisha464@gmail.com,9397323455,Male,21,VTU,B.E.,ISE,2026,9.52,16,64,72,44,51,81,49,62,81,86,76,61,69,85,94,90,48,57,90,5,4,Chennai,Bengaluru,16.7,30 Days
+S0465,Kiran Naik,kiran465@gmail.com,9606540191,Male,24,PES University,B.E.,AI&ML,2025,8.72,18,77,62,77,79,93,65,44,42,41,94,86,50,54,46,82,46,71,99,5,7,Pune,Noida,6.5,30 Days
+S0466,Nisha Kumar,nisha466@gmail.com,9213206543,Male,25,BMSCE,B.E.,ECE,2025,6.24,8,47,42,94,87,44,68,88,63,78,80,93,41,99,51,60,46,84,68,3,2,Delhi,Mumbai,11.3,Immediate
+S0467,Priya Joshi,priya467@gmail.com,9569777998,Female,21,NIT Surathkal,B.E.,ISE,2026,9.17,6,45,77,41,80,82,46,53,42,91,48,97,40,63,89,66,76,74,95,0,5,Hyderabad,Delhi,13.9,30 Days
+S0468,Meera Verma,meera468@gmail.com,9632764356,Male,26,NIT Surathkal,B.E.,ECE,2027,7.37,19,97,75,94,48,91,44,68,67,80,64,95,44,76,45,48,90,73,59,0,1,Chennai,Hyderabad,3.8,30 Days
+S0469,Rahul Sharma,rahul469@gmail.com,9340540953,Female,26,VTU,B.E.,ECE,2027,7.4,5,58,44,74,76,55,94,73,99,79,72,59,65,79,43,74,84,97,47,4,7,Pune,Delhi,3.4,15 Days
+S0470,Sneha Singh,sneha470@gmail.com,9315297327,Female,26,IIT Delhi,B.E.,ISE,2025,8.13,23,61,99,88,82,98,96,43,55,71,44,91,100,76,97,79,84,93,88,0,5,Bengaluru,Chennai,12.0,30 Days
+S0471,Aisha Patel,aisha471@gmail.com,9692088353,Female,21,VTU,B.E.,CSE,2025,6.14,16,54,81,62,67,70,59,90,94,96,54,41,99,43,41,89,90,91,52,4,6,Delhi,Delhi,14.1,30 Days
+S0472,Kiran Sharma,kiran472@gmail.com,9515672079,Female,25,NIT Surathkal,B.E.,ECE,2027,7.66,4,47,68,47,97,79,97,63,62,52,61,67,98,43,55,54,45,77,40,1,6,Delhi,Noida,16.3,30 Days
+S0473,Lalita Sharma,lalita473@gmail.com,9960890866,Male,26,PES University,B.E.,ISE,2025,6.3,4,68,51,58,42,60,62,78,81,96,55,58,48,78,65,70,82,47,82,0,1,Pune,Mumbai,6.1,30 Days
+S0474,Arjun Gupta,arjun474@gmail.com,9336531677,Female,25,VTU,B.E.,AI&ML,2027,7.14,20,55,73,97,57,60,84,74,72,46,43,62,97,66,85,100,79,71,57,0,3,Hyderabad,Noida,17.6,Immediate
+S0475,Priya Verma,priya475@gmail.com,9326312174,Male,22,PES University,B.E.,ISE,2025,9.81,22,68,81,88,69,100,47,41,71,93,42,57,57,77,64,59,92,45,43,2,6,Chennai,Bengaluru,15.9,15 Days
+S0476,Kiran Sharma,kiran476@gmail.com,9340999692,Male,23,NIT Surathkal,B.E.,ECE,2027,6.2,9,42,74,88,62,99,41,98,78,88,97,61,99,93,98,56,91,88,77,1,0,Pune,Delhi,15.4,15 Days
+S0477,Pooja Naik,pooja477@gmail.com,9940323966,Male,26,IIT Delhi,B.E.,ECE,2027,9.64,9,94,100,74,69,67,76,86,76,89,73,56,50,64,69,87,99,55,48,0,4,Noida,Delhi,17.3,Immediate
+S0478,Ananya Verma,ananya478@gmail.com,9417639590,Female,24,BMSCE,B.E.,CSE,2027,7.07,8,82,56,90,81,91,89,78,40,47,59,76,82,60,93,56,94,51,68,3,0,Chennai,Bengaluru,10.0,15 Days
+S0479,Kiran Verma,kiran479@gmail.com,9333906600,Female,20,RVCE,B.E.,CSE,2026,9.5,17,60,44,68,51,56,89,90,57,56,95,71,48,54,80,51,49,95,79,5,0,Hyderabad,Bengaluru,12.8,Immediate
+S0480,Meera Verma,meera480@gmail.com,9572778060,Female,20,RVCE,B.E.,ISE,2025,9.71,8,56,41,83,94,94,94,62,74,85,42,78,55,62,46,44,72,68,47,4,1,Hyderabad,Hyderabad,7.9,15 Days
+S0481,Pooja Naik,pooja481@gmail.com,9176657833,Female,22,NIT Surathkal,B.E.,CSE,2026,8.37,11,61,66,97,81,63,70,100,58,79,41,50,63,42,58,99,49,98,77,0,1,Mumbai,Hyderabad,15.1,30 Days
+S0482,Arjun Verma,arjun482@gmail.com,9941241446,Female,21,BMSCE,B.E.,CSE,2027,8.83,12,88,81,45,44,99,54,76,72,76,80,75,86,66,74,86,47,94,96,4,0,Mumbai,Chennai,12.9,30 Days
+S0483,Kiran Gupta,kiran483@gmail.com,9389032747,Male,26,RVCE,B.E.,AI&ML,2025,7.28,24,63,54,69,60,87,47,84,55,68,86,96,66,63,45,62,75,72,44,2,7,Mumbai,Hyderabad,9.7,15 Days
+S0484,Ananya Devagiri,ananya484@gmail.com,9988866136,Male,24,NIT Surathkal,B.E.,ECE,2027,8.28,4,78,56,90,58,61,60,47,45,66,66,72,49,76,71,80,96,89,52,1,7,Bengaluru,Hyderabad,4.8,15 Days
+S0485,Nisha Verma,nisha485@gmail.com,9863840464,Female,25,IIT Delhi,B.E.,ISE,2025,9.25,0,84,50,44,48,72,95,73,98,64,97,67,62,48,65,84,75,55,85,2,1,Pune,Noida,16.5,30 Days
+S0486,Lalita Devagiri,lalita486@gmail.com,9215719072,Male,20,PES University,B.E.,AI&ML,2026,9.55,20,68,87,93,67,58,88,70,84,48,86,51,86,89,77,98,92,99,72,0,2,Bengaluru,Mumbai,11.9,30 Days
+S0487,Meera Joshi,meera487@gmail.com,9507350359,Female,23,NIT Surathkal,B.E.,AI&ML,2025,6.91,15,61,43,76,73,97,73,77,72,94,99,67,58,60,64,60,88,51,49,0,3,Chennai,Mumbai,7.2,30 Days
+S0488,Rahul Patel,rahul488@gmail.com,9472959512,Female,21,IIT Delhi,B.E.,AI&ML,2026,7.9,7,96,50,58,100,98,56,78,88,46,99,54,82,57,49,46,53,75,93,4,2,Bengaluru,Mumbai,16.5,30 Days
+S0489,Rohit Kumar,rohit489@gmail.com,9107156607,Female,26,MSRIT,B.E.,CSE,2026,6.79,18,67,86,68,73,48,93,69,58,98,47,85,85,98,94,47,68,96,67,3,4,Bengaluru,Noida,5.1,15 Days
+S0490,Arjun Patel,arjun490@gmail.com,9479805207,Male,25,MSRIT,B.E.,ISE,2027,6.29,5,72,61,57,69,80,87,72,83,89,44,85,84,60,97,99,42,67,46,5,8,Pune,Hyderabad,15.6,30 Days
+S0491,Pooja Sharma,pooja491@gmail.com,9781286134,Male,21,NIT Surathkal,B.E.,ECE,2025,8.63,8,70,49,71,92,51,86,71,58,48,52,80,96,45,100,73,94,86,87,1,0,Chennai,Bengaluru,10.4,30 Days
+S0492,Ananya Reddy,ananya492@gmail.com,9141674854,Female,25,VTU,B.E.,ECE,2027,8.28,20,62,70,73,82,51,96,59,93,54,96,58,82,71,71,90,80,65,78,2,8,Chennai,Pune,4.4,Immediate
+S0493,Aisha Singh,aisha493@gmail.com,9550535651,Female,22,NIT Surathkal,B.E.,ECE,2025,6.69,10,82,47,62,84,65,85,48,89,96,70,93,91,95,71,78,66,83,55,0,4,Pune,Mumbai,6.2,15 Days
+S0494,Aarav Verma,aarav494@gmail.com,9928712497,Female,22,PES University,B.E.,AI&ML,2026,7.53,14,67,65,56,98,43,57,71,86,54,61,80,92,42,59,68,66,54,76,1,8,Hyderabad,Noida,12.4,30 Days
+S0495,Lalita Gupta,lalita495@gmail.com,9238743910,Male,25,IIT Delhi,B.E.,ECE,2025,9.04,10,98,62,89,89,75,44,81,43,73,53,63,74,52,50,93,74,65,95,5,3,Pune,Noida,5.4,15 Days
+S0496,Rahul Naik,rahul496@gmail.com,9331514949,Male,20,IIT Delhi,B.E.,CSE,2027,6.4,12,90,71,42,50,58,59,41,54,80,89,84,55,42,57,87,47,92,90,3,6,Hyderabad,Noida,14.1,15 Days
+S0497,Pooja Patel,pooja497@gmail.com,9182170332,Male,24,PES University,B.E.,ECE,2025,6.06,17,78,98,49,46,87,77,90,65,52,93,78,94,59,90,60,67,72,87,0,4,Pune,Chennai,6.0,15 Days
+S0498,Meera Devagiri,meera498@gmail.com,9606162272,Female,22,BMSCE,B.E.,CSE,2025,9.77,17,57,70,58,98,84,74,72,55,64,41,71,86,65,100,63,88,74,85,0,7,Hyderabad,Mumbai,17.6,15 Days
+S0499,Nisha Kumar,nisha499@gmail.com,9580054173,Female,23,RVCE,B.E.,CSE,2027,7.21,4,91,80,45,46,75,50,53,95,100,71,77,55,45,49,65,79,93,70,4,3,Bengaluru,Noida,10.4,15 Days
+S0500,Priya Gupta,priya500@gmail.com,9995847952,Male,20,VTU,B.E.,ECE,2025,7.05,6,88,75,90,71,74,71,60,81,55,60,69,85,70,72,75,94,87,86,0,1,Chennai,Delhi,4.2,Immediate
+S0501,Nisha Sharma,nisha501@gmail.com,9274046155,Male,21,NIT Surathkal,B.E.,ECE,2025,6.15,13,71,50,80,91,73,71,48,87,95,75,66,65,40,58,47,67,58,86,5,4,Mumbai,Pune,12.2,15 Days
+S0502,Lalita Reddy,lalita502@gmail.com,9251953364,Female,24,PES University,B.E.,ISE,2027,9.71,11,73,78,56,70,69,53,99,61,99,87,86,94,99,48,50,73,85,93,3,0,Pune,Chennai,5.7,15 Days
+S0503,Vivaan Sharma,vivaan503@gmail.com,9434836196,Male,21,PES University,B.E.,CSE,2027,7.79,3,43,79,69,78,50,44,62,80,75,96,54,62,80,40,99,52,57,58,3,4,Pune,Mumbai,14.5,15 Days
+S0504,Rohit Verma,rohit504@gmail.com,9788912060,Male,20,RVCE,B.E.,ISE,2025,8.85,8,51,56,76,46,48,91,73,77,81,89,64,61,76,89,94,77,78,57,5,7,Hyderabad,Hyderabad,3.0,Immediate
+S0505,Ananya Patel,ananya505@gmail.com,9962594605,Male,21,NIT Surathkal,B.E.,ECE,2025,7.26,1,48,72,91,68,67,82,70,60,59,72,88,47,55,75,65,64,89,64,5,7,Pune,Pune,15.6,15 Days
+S0506,Rohit Patel,rohit506@gmail.com,9750022893,Male,21,PES University,B.E.,AI&ML,2027,6.56,13,75,68,71,84,90,56,83,47,75,97,67,81,62,51,41,95,63,94,3,5,Delhi,Chennai,6.2,30 Days
+S0507,Aisha Kumar,aisha507@gmail.com,9510660521,Female,21,PES University,B.E.,CSE,2025,7.72,16,52,40,77,59,61,46,98,63,98,56,72,98,40,78,57,42,81,57,5,7,Chennai,Bengaluru,17.9,30 Days
+S0508,Priya Singh,priya508@gmail.com,9771378998,Male,24,MSRIT,B.E.,CSE,2027,9.62,19,80,69,71,51,70,87,95,81,88,74,91,46,42,63,41,79,97,85,1,2,Noida,Noida,5.0,15 Days
+S0509,Pooja Patel,pooja509@gmail.com,9160181074,Female,25,PES University,B.E.,CSE,2026,6.38,17,57,94,52,81,79,87,41,61,93,83,94,97,60,97,85,50,97,77,5,5,Mumbai,Bengaluru,17.1,15 Days
+S0510,Sneha Sharma,sneha510@gmail.com,9169744792,Male,26,MSRIT,B.E.,ISE,2027,7.04,5,68,42,57,78,52,84,72,66,51,80,87,93,93,100,40,59,57,75,2,1,Pune,Chennai,11.5,30 Days
+S0511,Vivaan Devagiri,vivaan511@gmail.com,9597148239,Male,20,IIT Delhi,B.E.,ISE,2027,6.34,10,77,80,41,89,50,90,40,53,80,63,69,45,96,86,100,55,59,93,5,3,Delhi,Noida,14.1,15 Days
+S0512,Aarav Naik,aarav512@gmail.com,9857969344,Female,21,VTU,B.E.,ISE,2027,7.23,7,93,52,57,96,52,51,58,56,84,68,56,45,71,62,77,63,62,89,5,8,Chennai,Noida,12.5,Immediate
+S0513,Aarav Devagiri,aarav513@gmail.com,9514121491,Male,24,RVCE,B.E.,ISE,2027,7.69,20,91,83,90,58,53,61,84,72,75,93,87,90,57,45,72,89,53,56,1,7,Pune,Bengaluru,16.8,30 Days
+S0514,Meera Reddy,meera514@gmail.com,9610252663,Male,23,RVCE,B.E.,AI&ML,2026,8.2,21,77,97,42,60,84,46,80,62,95,97,40,50,66,70,61,61,81,97,0,2,Pune,Pune,5.4,30 Days
+S0515,Aditya Sharma,aditya515@gmail.com,9571382013,Female,24,RVCE,B.E.,ECE,2027,7.56,7,56,86,63,78,61,70,83,65,59,42,99,96,54,88,99,97,99,72,0,6,Chennai,Noida,7.0,30 Days
+S0516,Sneha Devagiri,sneha516@gmail.com,9130660886,Male,24,NIT Surathkal,B.E.,AI&ML,2027,9.76,16,52,100,76,88,48,48,82,61,90,43,45,59,90,89,49,91,62,69,3,2,Chennai,Bengaluru,12.9,Immediate
+S0517,Aisha Reddy,aisha517@gmail.com,9423499443,Female,20,NIT Surathkal,B.E.,ISE,2025,7.7,23,55,49,83,75,94,89,63,40,70,50,62,46,70,75,83,65,84,53,3,6,Noida,Chennai,13.6,Immediate
+S0518,Sneha Reddy,sneha518@gmail.com,9441832901,Male,23,MSRIT,B.E.,AI&ML,2026,9.2,23,95,67,78,65,74,44,62,71,82,87,77,41,54,96,78,51,89,55,2,5,Pune,Mumbai,15.3,30 Days
+S0519,Lalita Naik,lalita519@gmail.com,9182967632,Male,21,BMSCE,B.E.,ISE,2025,6.82,13,45,61,64,81,51,67,49,58,59,64,83,92,70,42,56,66,51,50,3,8,Noida,Bengaluru,10.0,Immediate
+S0520,Rahul Patel,rahul520@gmail.com,9804233550,Female,26,MSRIT,B.E.,CSE,2025,7.24,18,72,64,83,69,40,71,81,82,65,67,89,43,59,67,56,87,80,47,4,7,Mumbai,Pune,14.7,30 Days
+S0521,Rahul Verma,rahul521@gmail.com,9491767365,Male,26,NIT Surathkal,B.E.,ECE,2027,8.96,21,45,49,40,61,100,99,85,77,56,52,72,92,79,86,95,69,67,43,3,4,Bengaluru,Bengaluru,16.0,15 Days
+S0522,Rahul Sharma,rahul522@gmail.com,9743523776,Female,22,BMSCE,B.E.,AI&ML,2027,7.15,0,74,57,51,58,62,66,41,68,60,59,80,42,78,47,62,86,42,74,5,6,Hyderabad,Hyderabad,4.3,Immediate
+S0523,Aditya Reddy,aditya523@gmail.com,9779592700,Female,23,VTU,B.E.,AI&ML,2026,8.69,7,98,92,97,93,99,86,92,73,76,69,42,44,60,63,42,49,78,86,5,1,Chennai,Mumbai,17.7,Immediate
+S0524,Rahul Singh,rahul524@gmail.com,9553688034,Female,20,NIT Surathkal,B.E.,AI&ML,2027,8.55,2,93,98,67,47,90,52,76,56,59,79,72,74,94,90,55,84,91,43,2,7,Hyderabad,Noida,17.0,15 Days
+S0525,Arjun Reddy,arjun525@gmail.com,9397269519,Male,24,BMSCE,B.E.,ISE,2027,7.11,0,66,53,41,90,66,82,48,57,57,69,78,90,80,60,46,54,54,41,5,5,Hyderabad,Bengaluru,12.2,30 Days
+S0526,Arjun Devagiri,arjun526@gmail.com,9987957620,Female,24,BMSCE,B.E.,AI&ML,2027,7.52,17,40,61,61,60,62,92,68,49,69,94,87,71,53,74,84,50,83,64,2,6,Bengaluru,Delhi,15.8,Immediate
+S0527,Meera Joshi,meera527@gmail.com,9702718913,Female,20,NIT Surathkal,B.E.,AI&ML,2026,7.14,10,68,83,69,41,49,79,77,50,79,62,76,67,66,88,41,88,58,75,5,7,Hyderabad,Chennai,16.8,Immediate
+S0528,Sneha Devagiri,sneha528@gmail.com,9232600684,Male,23,NIT Surathkal,B.E.,ISE,2025,8.23,5,95,50,89,89,87,65,75,66,62,88,53,66,97,78,57,60,89,63,5,1,Delhi,Delhi,17.4,30 Days
+S0529,Rahul Verma,rahul529@gmail.com,9675125160,Female,21,MSRIT,B.E.,ECE,2026,8.95,9,92,99,68,50,99,95,51,65,58,40,74,93,61,88,69,81,51,83,0,6,Mumbai,Delhi,9.3,15 Days
+S0530,Sneha Kumar,sneha530@gmail.com,9783347422,Male,24,NIT Surathkal,B.E.,ISE,2027,8.42,2,78,76,86,66,100,41,60,79,55,50,76,80,70,83,45,100,63,41,5,6,Mumbai,Mumbai,16.0,Immediate
+S0531,Kiran Gupta,kiran531@gmail.com,9876379876,Male,21,BMSCE,B.E.,ISE,2026,6.52,2,97,41,53,76,69,69,55,83,78,68,55,90,51,69,72,81,47,91,4,5,Noida,Hyderabad,6.7,30 Days
+S0532,Vivaan Sharma,vivaan532@gmail.com,9903812343,Male,25,PES University,B.E.,ECE,2027,9.88,12,44,90,66,56,96,85,74,47,85,89,78,81,74,85,41,68,70,92,5,0,Pune,Noida,9.0,30 Days
+S0533,Nisha Sharma,nisha533@gmail.com,9490169075,Female,25,RVCE,B.E.,ECE,2026,9.07,3,49,94,56,88,92,77,88,90,47,86,50,63,66,82,61,49,98,55,3,3,Pune,Bengaluru,8.0,30 Days
+S0534,Vivaan Joshi,vivaan534@gmail.com,9861371949,Female,26,NIT Surathkal,B.E.,AI&ML,2026,7.15,14,61,90,68,84,56,76,57,78,42,88,48,49,73,58,41,54,96,63,4,5,Delhi,Pune,7.6,30 Days
+S0535,Aditya Devagiri,aditya535@gmail.com,9780639124,Female,23,PES University,B.E.,ECE,2027,7.15,23,91,84,48,49,78,58,94,64,56,80,54,41,94,53,77,59,49,77,0,4,Pune,Delhi,10.6,30 Days
+S0536,Sneha Joshi,sneha536@gmail.com,9764066359,Male,22,PES University,B.E.,ISE,2027,9.33,10,73,63,64,95,99,71,81,50,95,73,70,51,70,97,64,40,82,100,0,5,Hyderabad,Pune,6.1,Immediate
+S0537,Priya Devagiri,priya537@gmail.com,9935386554,Male,25,NIT Surathkal,B.E.,AI&ML,2026,7.79,20,98,40,93,87,94,92,90,90,73,97,54,87,52,63,82,42,65,80,0,5,Mumbai,Bengaluru,7.1,30 Days
+S0538,Pooja Verma,pooja538@gmail.com,9185305878,Male,23,RVCE,B.E.,ISE,2025,7.0,23,51,84,99,81,94,55,54,84,85,69,51,42,78,57,75,57,45,87,1,1,Hyderabad,Mumbai,7.5,Immediate
+S0539,Ananya Kumar,ananya539@gmail.com,9728866304,Female,23,IIT Delhi,B.E.,CSE,2026,9.08,2,52,70,47,68,45,70,52,46,74,77,53,78,71,59,76,40,77,67,0,7,Noida,Delhi,5.9,30 Days
+S0540,Lalita Joshi,lalita540@gmail.com,9100531633,Female,26,BMSCE,B.E.,AI&ML,2026,8.46,10,72,70,72,58,100,81,59,56,95,74,55,61,57,83,75,72,59,80,3,1,Noida,Hyderabad,10.3,15 Days
+S0541,Aisha Verma,aisha541@gmail.com,9605202323,Female,21,NIT Surathkal,B.E.,CSE,2026,8.62,3,99,95,68,61,80,83,74,92,51,52,89,46,88,54,53,59,72,59,2,8,Chennai,Bengaluru,13.3,30 Days
+S0542,Ananya Devagiri,ananya542@gmail.com,9821433431,Male,22,NIT Surathkal,B.E.,ISE,2026,9.06,5,79,82,50,60,73,70,81,78,90,66,89,86,57,54,99,56,70,99,2,5,Hyderabad,Pune,8.0,15 Days
+S0543,Pooja Gupta,pooja543@gmail.com,9582870156,Female,23,RVCE,B.E.,ECE,2026,6.02,12,43,66,62,81,91,48,69,89,57,41,92,85,52,53,82,85,56,58,2,0,Pune,Chennai,14.9,15 Days
+S0544,Rohit Verma,rohit544@gmail.com,9893513422,Male,26,NIT Surathkal,B.E.,ECE,2026,6.42,7,50,60,86,70,100,86,77,70,100,100,42,89,82,64,84,98,85,71,1,4,Mumbai,Mumbai,8.6,Immediate
+S0545,Aarav Gupta,aarav545@gmail.com,9396402373,Female,23,VTU,B.E.,CSE,2026,6.52,23,44,60,89,86,66,92,49,95,49,77,59,76,52,75,45,68,55,60,4,8,Noida,Delhi,6.9,30 Days
+S0546,Pooja Singh,pooja546@gmail.com,9840420291,Male,21,MSRIT,B.E.,CSE,2027,8.77,10,94,63,97,89,68,87,96,53,51,60,69,54,69,63,61,52,83,85,2,4,Mumbai,Delhi,17.0,Immediate
+S0547,Vivaan Naik,vivaan547@gmail.com,9558843089,Female,26,BMSCE,B.E.,CSE,2027,6.24,16,63,41,76,67,42,72,95,91,60,90,74,71,58,76,61,80,44,87,0,1,Mumbai,Noida,4.7,Immediate
+S0548,Nisha Verma,nisha548@gmail.com,9194199647,Female,24,PES University,B.E.,ISE,2025,8.99,13,92,57,69,68,96,96,87,49,81,61,44,51,81,76,61,69,73,89,5,6,Bengaluru,Chennai,11.6,Immediate
+S0549,Lalita Naik,lalita549@gmail.com,9120263286,Male,21,VTU,B.E.,ECE,2025,7.01,7,77,83,89,60,74,69,81,82,52,89,92,76,99,62,97,96,85,95,4,2,Hyderabad,Noida,5.2,15 Days
+S0550,Aditya Patel,aditya550@gmail.com,9128158333,Male,26,NIT Surathkal,B.E.,AI&ML,2025,7.28,10,99,54,82,53,52,59,50,67,57,54,99,98,53,89,62,41,48,96,3,1,Noida,Chennai,3.4,30 Days
+S0551,Pooja Kumar,pooja551@gmail.com,9508469182,Male,23,BMSCE,B.E.,ECE,2025,6.8,12,77,92,47,45,51,72,98,77,86,73,47,50,88,53,47,100,71,87,4,5,Delhi,Pune,9.2,Immediate
+S0552,Vivaan Verma,vivaan552@gmail.com,9486395102,Female,22,RVCE,B.E.,CSE,2026,6.06,12,91,66,65,94,46,62,63,100,59,93,44,67,100,94,81,59,54,84,0,6,Chennai,Bengaluru,17.3,15 Days
+S0553,Arjun Gupta,arjun553@gmail.com,9148715123,Male,26,NIT Surathkal,B.E.,ISE,2027,6.04,16,49,48,84,70,88,42,43,78,91,53,95,87,82,58,63,79,66,92,1,6,Hyderabad,Hyderabad,17.0,Immediate
+S0554,Arjun Reddy,arjun554@gmail.com,9491988789,Male,26,NIT Surathkal,B.E.,CSE,2026,6.8,12,80,63,98,93,56,79,60,41,90,41,61,41,96,70,42,87,95,49,3,0,Mumbai,Chennai,14.4,30 Days
+S0555,Rohit Reddy,rohit555@gmail.com,9269836515,Male,20,VTU,B.E.,ISE,2025,7.64,2,47,70,69,66,94,97,74,68,48,94,78,91,80,40,59,70,70,97,2,2,Pune,Delhi,11.1,30 Days
+S0556,Meera Patel,meera556@gmail.com,9613022936,Female,25,MSRIT,B.E.,ISE,2025,6.86,4,91,100,49,54,82,45,87,46,85,65,58,96,79,46,55,54,56,51,5,4,Pune,Delhi,17.6,30 Days
+S0557,Lalita Verma,lalita557@gmail.com,9655021824,Female,26,NIT Surathkal,B.E.,AI&ML,2026,7.46,4,77,87,99,94,42,87,97,91,64,80,43,90,52,51,40,49,80,42,1,2,Chennai,Pune,3.2,15 Days
+S0558,Kiran Gupta,kiran558@gmail.com,9301593161,Female,23,NIT Surathkal,B.E.,ECE,2027,7.02,14,47,87,57,81,89,72,99,61,61,97,51,56,61,91,95,71,89,75,3,1,Delhi,Noida,8.1,30 Days
+S0559,Priya Patel,priya559@gmail.com,9939617000,Female,23,PES University,B.E.,CSE,2027,6.49,7,69,93,47,47,75,85,58,48,95,62,59,68,67,75,100,45,95,72,1,6,Noida,Mumbai,5.9,30 Days
+S0560,Ananya Sharma,ananya560@gmail.com,9313327931,Female,24,RVCE,B.E.,ISE,2027,9.35,16,43,91,74,63,74,54,84,100,73,50,63,50,46,83,50,80,80,94,4,3,Noida,Noida,13.7,30 Days
+S0561,Lalita Naik,lalita561@gmail.com,9317106437,Female,20,BMSCE,B.E.,AI&ML,2026,9.51,13,97,70,69,60,48,86,100,59,40,44,56,85,75,82,59,53,99,86,4,1,Bengaluru,Noida,9.2,Immediate
+S0562,Kiran Reddy,kiran562@gmail.com,9920975401,Male,23,MSRIT,B.E.,ISE,2027,7.63,18,52,55,93,62,44,54,100,57,48,97,65,47,86,87,77,100,83,49,1,7,Hyderabad,Delhi,7.1,15 Days
+S0563,Aarav Patel,aarav563@gmail.com,9659011768,Female,24,IIT Delhi,B.E.,ECE,2025,8.58,9,92,47,74,87,79,69,49,44,96,88,98,86,61,96,57,100,42,64,2,1,Delhi,Chennai,9.4,Immediate
+S0564,Aisha Joshi,aisha564@gmail.com,9914389724,Female,21,RVCE,B.E.,CSE,2025,9.89,19,78,95,63,55,95,94,82,71,93,84,67,66,43,80,46,95,89,57,5,4,Pune,Delhi,10.6,15 Days
+S0565,Meera Singh,meera565@gmail.com,9482962150,Male,20,IIT Delhi,B.E.,ECE,2025,8.28,7,77,67,82,57,46,89,92,85,71,75,78,93,76,64,78,73,95,99,5,6,Bengaluru,Mumbai,4.6,30 Days
+S0566,Vivaan Devagiri,vivaan566@gmail.com,9201912670,Male,26,NIT Surathkal,B.E.,AI&ML,2027,8.62,19,66,92,65,85,87,42,62,81,90,68,94,69,76,95,73,42,100,65,5,6,Delhi,Bengaluru,6.2,Immediate
+S0567,Aarav Gupta,aarav567@gmail.com,9206090203,Female,23,MSRIT,B.E.,CSE,2027,7.78,8,62,92,83,62,62,55,57,68,90,43,60,69,84,80,56,89,90,50,1,8,Noida,Noida,11.2,15 Days
+S0568,Arjun Naik,arjun568@gmail.com,9908870287,Female,26,MSRIT,B.E.,ISE,2026,9.34,10,62,79,74,87,91,93,54,60,93,59,46,98,86,45,80,65,60,79,3,2,Noida,Chennai,6.0,30 Days
+S0569,Kiran Gupta,kiran569@gmail.com,9461852334,Female,22,MSRIT,B.E.,ISE,2025,7.26,3,52,77,59,98,72,84,81,75,58,88,75,74,51,65,79,84,44,52,0,1,Delhi,Mumbai,16.7,30 Days
+S0570,Sneha Singh,sneha570@gmail.com,9256514450,Female,24,VTU,B.E.,ECE,2025,9.59,3,94,87,92,96,96,91,58,79,76,45,60,54,68,92,42,55,75,49,5,4,Bengaluru,Chennai,6.4,30 Days
+S0571,Ananya Kumar,ananya571@gmail.com,9342485962,Female,25,MSRIT,B.E.,ISE,2025,6.05,7,41,94,79,70,93,68,66,75,75,76,52,66,51,94,73,77,65,80,4,6,Delhi,Pune,13.6,15 Days
+S0572,Nisha Singh,nisha572@gmail.com,9563120635,Female,22,NIT Surathkal,B.E.,AI&ML,2027,7.39,22,48,60,95,92,84,55,90,74,77,48,46,98,90,72,85,70,74,60,0,3,Delhi,Pune,13.8,30 Days
+S0573,Rohit Kumar,rohit573@gmail.com,9599597507,Female,24,MSRIT,B.E.,CSE,2026,8.41,15,77,67,44,50,41,75,68,75,81,43,97,62,70,95,85,49,44,83,2,1,Delhi,Pune,11.5,30 Days
+S0574,Aarav Devagiri,aarav574@gmail.com,9627003026,Female,25,MSRIT,B.E.,ISE,2026,6.84,14,59,74,84,83,59,61,54,76,91,96,72,100,66,49,89,74,83,77,2,0,Mumbai,Bengaluru,13.7,15 Days
+S0575,Lalita Patel,lalita575@gmail.com,9931742876,Male,24,IIT Delhi,B.E.,ECE,2027,6.63,6,55,78,89,88,51,93,51,41,81,99,71,86,47,61,45,46,100,65,4,6,Noida,Chennai,8.7,15 Days
+S0576,Aditya Gupta,aditya576@gmail.com,9296483585,Male,22,VTU,B.E.,ISE,2027,7.68,8,71,45,51,56,65,52,54,62,81,80,45,61,68,88,46,73,56,41,4,0,Mumbai,Bengaluru,13.2,Immediate
+S0577,Aditya Sharma,aditya577@gmail.com,9668139316,Male,20,VTU,B.E.,ECE,2026,6.11,18,76,63,94,44,51,52,80,79,71,51,74,53,62,46,95,83,98,49,4,5,Mumbai,Hyderabad,16.4,30 Days
+S0578,Pooja Reddy,pooja578@gmail.com,9644740074,Male,26,MSRIT,B.E.,ECE,2025,8.43,17,96,90,100,47,91,99,59,99,58,46,62,83,51,77,73,50,97,46,3,3,Mumbai,Hyderabad,18.0,15 Days
+S0579,Kiran Verma,kiran579@gmail.com,9993106372,Female,26,BMSCE,B.E.,CSE,2027,8.16,10,55,63,49,55,92,71,52,90,65,42,62,43,98,98,70,91,93,98,5,1,Noida,Mumbai,4.4,30 Days
+S0580,Rahul Verma,rahul580@gmail.com,9704513096,Female,26,RVCE,B.E.,ISE,2026,7.25,14,88,52,58,100,80,67,65,67,64,45,71,41,71,46,60,75,70,79,3,4,Chennai,Noida,14.6,30 Days
+S0581,Arjun Sharma,arjun581@gmail.com,9666452632,Male,21,IIT Delhi,B.E.,AI&ML,2027,8.92,18,74,51,81,60,87,43,74,41,43,59,64,52,62,74,43,92,92,83,3,8,Mumbai,Noida,5.7,15 Days
+S0582,Meera Sharma,meera582@gmail.com,9330310285,Male,23,NIT Surathkal,B.E.,ISE,2027,7.25,22,53,71,53,76,80,79,40,42,99,64,53,97,84,47,99,58,40,97,1,5,Hyderabad,Chennai,15.4,15 Days
+S0583,Aisha Naik,aisha583@gmail.com,9148057234,Male,21,RVCE,B.E.,ISE,2027,8.61,13,83,76,85,95,97,80,59,53,100,96,81,87,98,57,66,84,40,66,3,6,Pune,Noida,16.5,15 Days
+S0584,Priya Devagiri,priya584@gmail.com,9111198809,Female,20,PES University,B.E.,ECE,2025,8.59,7,44,80,47,47,50,97,90,71,44,51,74,60,50,100,87,56,83,85,5,6,Pune,Mumbai,7.3,30 Days
+S0585,Priya Patel,priya585@gmail.com,9917106027,Male,23,MSRIT,B.E.,ISE,2025,8.16,15,52,48,73,42,70,70,46,47,54,42,93,64,51,45,88,84,91,44,1,6,Mumbai,Pune,9.6,Immediate
+S0586,Kiran Devagiri,kiran586@gmail.com,9925843364,Male,25,RVCE,B.E.,ISE,2025,8.83,1,76,40,100,49,61,95,100,56,98,51,62,69,52,97,81,43,65,64,1,4,Mumbai,Bengaluru,6.4,30 Days
+S0587,Ananya Gupta,ananya587@gmail.com,9806535237,Female,20,MSRIT,B.E.,ECE,2025,9.29,19,73,58,75,50,49,75,60,43,47,83,44,66,73,74,41,79,86,50,5,5,Pune,Bengaluru,5.2,Immediate
+S0588,Meera Kumar,meera588@gmail.com,9106336800,Female,20,RVCE,B.E.,CSE,2026,9.0,3,94,54,88,80,42,76,74,44,41,81,92,98,70,99,76,81,64,58,5,6,Chennai,Delhi,6.6,15 Days
+S0589,Lalita Singh,lalita589@gmail.com,9470597962,Female,23,NIT Surathkal,B.E.,ECE,2027,9.43,7,49,58,80,86,51,64,56,96,50,63,87,41,67,91,59,49,42,69,3,8,Noida,Hyderabad,17.8,Immediate
+S0590,Pooja Gupta,pooja590@gmail.com,9323446663,Female,23,BMSCE,B.E.,ECE,2027,7.76,12,69,63,61,60,82,65,48,86,73,53,55,53,85,52,76,52,100,95,5,5,Chennai,Mumbai,15.9,15 Days
+S0591,Rahul Singh,rahul591@gmail.com,9329258575,Female,21,BMSCE,B.E.,CSE,2027,8.54,9,97,93,89,95,79,66,43,52,53,61,75,96,50,82,64,99,73,67,1,7,Bengaluru,Delhi,6.1,30 Days
+S0592,Meera Reddy,meera592@gmail.com,9393475095,Male,25,BMSCE,B.E.,ISE,2025,7.6,14,55,95,87,48,88,99,71,60,79,99,88,79,73,87,80,96,42,83,0,1,Bengaluru,Bengaluru,3.1,Immediate
+S0593,Rahul Patel,rahul593@gmail.com,9436396741,Female,21,PES University,B.E.,ISE,2025,7.2,2,63,79,98,60,77,97,93,68,70,61,85,51,58,59,46,91,75,50,1,2,Chennai,Bengaluru,11.0,30 Days
+S0594,Sneha Reddy,sneha594@gmail.com,9703082206,Female,25,VTU,B.E.,ISE,2025,8.59,4,98,68,46,88,42,48,96,64,70,64,70,50,89,41,77,84,92,63,3,2,Chennai,Bengaluru,17.6,30 Days
+S0595,Lalita Gupta,lalita595@gmail.com,9464832392,Male,22,IIT Delhi,B.E.,ISE,2025,8.43,21,65,98,49,47,99,90,82,52,80,60,58,85,90,100,90,45,62,78,3,0,Mumbai,Mumbai,9.3,Immediate
+S0596,Rahul Singh,rahul596@gmail.com,9306183282,Female,24,IIT Delhi,B.E.,ECE,2026,9.53,1,81,55,84,59,56,68,67,61,42,57,87,88,82,69,82,45,61,75,0,2,Noida,Mumbai,3.2,30 Days
+S0597,Aarav Singh,aarav597@gmail.com,9508742503,Male,23,BMSCE,B.E.,ECE,2025,8.71,8,84,64,61,63,91,72,94,90,67,66,85,61,48,100,62,86,56,75,1,7,Pune,Pune,4.2,15 Days
+S0598,Aisha Patel,aisha598@gmail.com,9964872376,Female,26,RVCE,B.E.,CSE,2025,9.16,24,46,55,44,51,63,44,49,76,91,55,89,45,95,44,40,86,40,87,2,1,Hyderabad,Mumbai,12.4,15 Days
+S0599,Meera Gupta,meera599@gmail.com,9944102411,Male,24,IIT Delhi,B.E.,CSE,2027,6.54,23,99,45,51,45,85,100,45,40,67,90,83,54,53,43,85,45,64,60,5,8,Hyderabad,Chennai,15.3,30 Days
+S0600,Kiran Devagiri,kiran600@gmail.com,9858355916,Male,23,VTU,B.E.,CSE,2026,6.72,0,45,51,52,56,49,96,74,76,52,84,47,84,88,44,52,51,94,60,1,2,Chennai,Delhi,15.5,15 Days
+S0601,Lalita Naik,lalita601@gmail.com,9644016077,Female,21,BMSCE,B.E.,AI&ML,2026,8.87,16,40,81,96,83,56,58,88,50,44,43,44,71,62,97,86,43,79,88,3,1,Delhi,Noida,16.5,15 Days
+S0602,Aarav Patel,aarav602@gmail.com,9441877303,Female,25,PES University,B.E.,CSE,2027,7.02,10,68,62,87,91,70,63,71,59,88,71,60,74,87,52,54,77,50,42,5,5,Chennai,Chennai,16.2,15 Days
+S0603,Aisha Naik,aisha603@gmail.com,9597812327,Female,23,NIT Surathkal,B.E.,ISE,2027,8.93,13,100,41,95,48,90,60,64,95,80,49,65,63,40,67,90,92,82,97,1,2,Mumbai,Hyderabad,6.3,Immediate
+S0604,Sneha Joshi,sneha604@gmail.com,9260953712,Female,22,NIT Surathkal,B.E.,CSE,2026,7.53,9,93,94,75,57,54,52,71,78,86,71,67,67,100,94,50,71,82,43,2,1,Bengaluru,Pune,13.6,30 Days
+S0605,Priya Reddy,priya605@gmail.com,9352492987,Female,26,NIT Surathkal,B.E.,ECE,2026,6.05,9,80,50,61,80,59,83,79,67,79,47,78,48,73,58,61,86,63,91,5,2,Pune,Mumbai,17.6,Immediate
+S0606,Aarav Joshi,aarav606@gmail.com,9497293622,Female,21,NIT Surathkal,B.E.,AI&ML,2027,6.91,10,80,98,97,70,90,57,75,61,76,90,61,84,52,97,48,60,90,80,4,3,Delhi,Mumbai,12.1,Immediate
+S0607,Kiran Devagiri,kiran607@gmail.com,9604392951,Male,22,RVCE,B.E.,CSE,2026,8.93,19,60,45,73,71,69,78,97,97,100,86,57,44,68,64,89,52,90,89,2,2,Pune,Noida,14.7,15 Days
+S0608,Ananya Kumar,ananya608@gmail.com,9779753545,Male,22,VTU,B.E.,ECE,2027,6.57,8,60,71,60,78,96,74,52,92,91,81,52,99,78,78,47,58,86,43,5,3,Mumbai,Noida,10.6,Immediate
+S0609,Nisha Naik,nisha609@gmail.com,9554183477,Male,22,VTU,B.E.,ISE,2025,7.15,0,81,81,88,66,45,63,69,89,98,49,68,80,64,75,50,78,68,88,2,1,Pune,Chennai,7.1,30 Days
+S0610,Lalita Joshi,lalita610@gmail.com,9405761709,Male,24,NIT Surathkal,B.E.,AI&ML,2025,6.48,10,75,70,63,49,60,93,86,64,75,41,80,67,81,60,65,51,60,79,0,4,Pune,Mumbai,14.3,Immediate
+S0611,Aisha Verma,aisha611@gmail.com,9159978336,Male,23,IIT Delhi,B.E.,CSE,2025,6.59,16,50,100,85,55,45,88,63,62,61,45,66,61,88,44,71,65,74,43,4,6,Delhi,Noida,8.9,Immediate
+S0612,Rohit Patel,rohit612@gmail.com,9974416854,Male,23,NIT Surathkal,B.E.,CSE,2026,6.89,1,81,83,75,41,43,81,93,84,54,70,42,42,54,88,54,100,49,95,1,8,Pune,Pune,8.8,30 Days
+S0613,Meera Naik,meera613@gmail.com,9120675681,Female,23,IIT Delhi,B.E.,ECE,2027,6.27,6,77,42,53,54,77,71,40,62,84,45,77,96,63,72,97,93,50,65,1,2,Mumbai,Bengaluru,16.7,30 Days
+S0614,Lalita Singh,lalita614@gmail.com,9385235995,Female,24,BMSCE,B.E.,ISE,2025,8.94,8,61,52,60,97,56,65,47,81,58,68,41,68,78,81,82,72,89,65,1,2,Bengaluru,Bengaluru,8.8,Immediate
+S0615,Arjun Kumar,arjun615@gmail.com,9314901516,Female,26,PES University,B.E.,ISE,2027,9.19,11,69,43,81,80,54,76,96,96,93,56,53,72,41,59,40,53,93,51,2,3,Chennai,Delhi,8.8,15 Days
+S0616,Kiran Naik,kiran616@gmail.com,9746191764,Male,23,BMSCE,B.E.,AI&ML,2027,9.34,7,44,79,46,96,40,94,41,79,43,94,40,100,57,99,40,59,68,64,5,2,Bengaluru,Bengaluru,8.5,30 Days
+S0617,Ananya Naik,ananya617@gmail.com,9896551594,Female,20,VTU,B.E.,ECE,2027,6.09,24,42,97,47,59,49,56,69,99,99,96,91,98,53,47,98,80,87,100,5,0,Chennai,Hyderabad,3.2,Immediate
+S0618,Arjun Kumar,arjun618@gmail.com,9588815143,Female,22,IIT Delhi,B.E.,ECE,2025,8.85,4,53,44,65,83,64,41,42,71,67,93,69,66,51,40,76,97,42,82,0,4,Delhi,Pune,13.8,Immediate
+S0619,Nisha Singh,nisha619@gmail.com,9126213124,Female,26,NIT Surathkal,B.E.,ISE,2027,7.75,0,81,42,95,76,93,94,67,75,100,84,71,90,54,85,94,87,43,58,2,1,Mumbai,Pune,9.8,15 Days
+S0620,Rohit Reddy,rohit620@gmail.com,9500792887,Female,25,RVCE,B.E.,ISE,2026,8.87,11,66,51,77,65,63,69,62,89,58,49,92,83,88,96,71,83,74,66,2,6,Bengaluru,Mumbai,6.8,Immediate
+S0621,Rahul Gupta,rahul621@gmail.com,9793061844,Female,23,MSRIT,B.E.,ISE,2025,7.34,20,49,78,61,74,80,93,87,50,94,91,76,48,92,90,53,92,84,65,0,6,Bengaluru,Mumbai,11.2,30 Days
+S0622,Vivaan Devagiri,vivaan622@gmail.com,9104338455,Female,24,PES University,B.E.,ISE,2027,6.88,22,90,61,71,47,60,86,93,91,63,75,99,65,73,82,92,65,54,76,2,6,Delhi,Noida,17.8,Immediate
+S0623,Meera Joshi,meera623@gmail.com,9267182869,Male,25,IIT Delhi,B.E.,CSE,2026,6.56,2,84,100,59,55,88,65,59,92,53,74,80,46,100,92,52,41,41,41,2,1,Hyderabad,Hyderabad,15.4,30 Days
+S0624,Vivaan Patel,vivaan624@gmail.com,9372122580,Female,20,BMSCE,B.E.,AI&ML,2027,7.57,22,78,59,61,64,63,53,59,67,79,77,98,70,80,79,77,42,83,71,0,7,Pune,Pune,3.5,30 Days
+S0625,Kiran Naik,kiran625@gmail.com,9908439501,Male,23,PES University,B.E.,AI&ML,2027,7.91,0,64,42,71,88,97,45,70,56,74,45,45,55,86,93,85,80,99,46,3,6,Delhi,Pune,6.6,15 Days
+S0626,Aarav Gupta,aarav626@gmail.com,9432659793,Female,21,RVCE,B.E.,ECE,2025,6.04,4,77,95,83,89,41,99,72,68,44,72,51,69,57,84,76,64,91,99,4,0,Pune,Mumbai,4.8,30 Days
+S0627,Kiran Reddy,kiran627@gmail.com,9585037029,Female,26,NIT Surathkal,B.E.,CSE,2026,8.34,13,47,83,49,93,44,52,70,71,55,40,64,89,87,91,81,97,51,89,3,0,Pune,Hyderabad,6.4,30 Days
+S0628,Lalita Joshi,lalita628@gmail.com,9345599679,Female,26,PES University,B.E.,CSE,2025,6.64,4,87,100,78,76,41,68,71,63,90,84,67,41,85,73,97,84,63,80,4,1,Chennai,Chennai,3.5,15 Days
+S0629,Rohit Naik,rohit629@gmail.com,9171874723,Male,20,VTU,B.E.,AI&ML,2026,7.57,7,98,99,96,48,47,41,50,45,76,51,82,52,68,82,74,63,75,56,3,1,Noida,Delhi,5.8,15 Days
+S0630,Vivaan Verma,vivaan630@gmail.com,9142687424,Male,21,NIT Surathkal,B.E.,AI&ML,2025,8.91,12,40,63,43,72,90,40,47,73,82,57,77,73,40,59,96,91,48,60,1,7,Noida,Hyderabad,5.8,15 Days
+S0631,Kiran Joshi,kiran631@gmail.com,9329912272,Male,21,BMSCE,B.E.,CSE,2025,8.6,16,49,95,88,44,70,72,44,76,50,55,80,88,66,93,80,63,100,54,2,6,Bengaluru,Noida,9.5,15 Days
+S0632,Nisha Naik,nisha632@gmail.com,9129705325,Male,25,PES University,B.E.,AI&ML,2026,7.75,7,87,98,48,70,79,100,90,72,96,66,81,95,88,80,50,55,78,73,2,7,Noida,Bengaluru,9.5,Immediate
+S0633,Sneha Patel,sneha633@gmail.com,9703106474,Male,25,MSRIT,B.E.,ISE,2027,6.16,8,65,57,69,81,91,98,61,59,93,74,78,60,98,59,94,100,70,72,3,6,Noida,Noida,15.6,30 Days
+S0634,Arjun Verma,arjun634@gmail.com,9832489265,Male,23,VTU,B.E.,CSE,2027,7.91,10,74,73,79,80,44,56,80,57,99,57,95,58,78,72,54,60,99,97,2,3,Mumbai,Hyderabad,8.2,15 Days
+S0635,Ananya Gupta,ananya635@gmail.com,9655845816,Female,22,VTU,B.E.,ECE,2027,8.57,24,79,96,90,48,91,89,84,58,52,83,83,63,85,74,75,60,53,91,3,8,Hyderabad,Bengaluru,13.9,15 Days
+S0636,Meera Kumar,meera636@gmail.com,9320905013,Female,21,PES University,B.E.,ECE,2026,6.96,15,85,57,99,76,69,74,61,49,56,78,44,56,47,64,92,75,65,40,0,3,Noida,Pune,16.9,15 Days
+S0637,Aisha Verma,aisha637@gmail.com,9726618123,Female,24,RVCE,B.E.,ECE,2025,7.04,13,80,71,78,46,70,67,64,60,47,48,51,47,63,88,91,43,42,94,0,4,Bengaluru,Mumbai,11.0,Immediate
+S0638,Nisha Patel,nisha638@gmail.com,9897815003,Female,21,IIT Delhi,B.E.,CSE,2025,6.43,19,86,57,58,67,55,54,54,79,78,76,88,57,99,75,62,93,55,49,0,8,Mumbai,Pune,14.4,Immediate
+S0639,Nisha Naik,nisha639@gmail.com,9318121210,Male,21,IIT Delhi,B.E.,AI&ML,2026,6.49,7,94,66,54,55,69,79,50,97,51,98,54,57,46,40,55,82,59,67,4,6,Chennai,Hyderabad,6.5,Immediate
+S0640,Sneha Joshi,sneha640@gmail.com,9575160348,Male,25,BMSCE,B.E.,ECE,2025,8.11,8,53,96,83,71,67,90,96,73,61,60,41,71,72,79,64,93,68,78,1,5,Hyderabad,Delhi,4.2,30 Days
+S0641,Meera Naik,meera641@gmail.com,9280798420,Female,21,NIT Surathkal,B.E.,AI&ML,2026,7.58,7,85,58,97,54,64,78,96,70,41,83,99,76,55,81,84,44,68,85,0,6,Mumbai,Pune,8.4,Immediate
+S0642,Kiran Naik,kiran642@gmail.com,9877580735,Female,23,IIT Delhi,B.E.,ECE,2026,7.36,8,63,98,56,70,50,50,54,94,77,81,73,78,73,91,52,94,42,64,2,0,Noida,Hyderabad,4.3,Immediate
+S0643,Vivaan Devagiri,vivaan643@gmail.com,9846586430,Male,22,IIT Delhi,B.E.,AI&ML,2026,6.58,4,94,67,57,95,98,51,54,66,59,50,73,44,54,95,45,79,43,76,5,2,Pune,Mumbai,10.1,15 Days
+S0644,Aisha Reddy,aisha644@gmail.com,9353666379,Male,26,NIT Surathkal,B.E.,CSE,2025,9.01,8,92,90,51,74,47,89,69,75,88,63,86,51,49,74,99,51,55,90,0,5,Noida,Hyderabad,14.5,30 Days
+S0645,Pooja Sharma,pooja645@gmail.com,9637851330,Male,23,NIT Surathkal,B.E.,ISE,2025,7.83,4,55,95,78,93,63,76,90,57,69,55,69,51,85,47,85,55,50,80,4,0,Bengaluru,Chennai,5.0,15 Days
+S0646,Kiran Verma,kiran646@gmail.com,9957745830,Female,25,MSRIT,B.E.,ECE,2027,8.11,12,96,73,69,81,100,73,62,90,78,76,85,93,87,65,88,56,73,99,3,2,Mumbai,Noida,10.5,Immediate
+S0647,Ananya Patel,ananya647@gmail.com,9744028430,Female,26,VTU,B.E.,CSE,2027,9.53,12,64,59,63,41,60,71,52,88,41,53,67,89,80,88,49,68,95,77,5,2,Delhi,Noida,7.5,Immediate
+S0648,Aditya Sharma,aditya648@gmail.com,9343816148,Female,22,BMSCE,B.E.,ECE,2026,8.78,11,96,53,69,48,66,43,55,100,49,97,80,99,46,58,63,43,62,69,3,6,Bengaluru,Mumbai,7.4,30 Days
+S0649,Rohit Joshi,rohit649@gmail.com,9143512759,Female,20,VTU,B.E.,AI&ML,2025,7.21,16,50,40,46,49,87,85,75,57,43,41,72,53,80,73,63,41,68,65,2,7,Pune,Mumbai,7.9,15 Days
+S0650,Aarav Verma,aarav650@gmail.com,9728805942,Male,23,MSRIT,B.E.,ECE,2026,8.98,1,82,89,75,86,87,76,72,44,49,99,92,64,61,82,85,68,86,86,5,4,Hyderabad,Hyderabad,14.4,Immediate
+S0651,Vivaan Devagiri,vivaan651@gmail.com,9512198254,Female,23,NIT Surathkal,B.E.,CSE,2025,7.18,4,52,66,76,52,66,91,92,96,49,67,75,76,56,98,53,40,44,50,0,4,Delhi,Chennai,14.8,Immediate
+S0652,Kiran Reddy,kiran652@gmail.com,9822211420,Female,20,IIT Delhi,B.E.,ECE,2026,8.41,11,94,70,56,76,75,75,96,97,92,87,61,80,82,60,73,49,82,83,5,8,Delhi,Pune,15.1,Immediate
+S0653,Ananya Sharma,ananya653@gmail.com,9565867976,Female,22,VTU,B.E.,AI&ML,2026,9.79,12,43,100,77,59,91,95,56,46,92,49,75,54,94,90,54,96,55,69,1,1,Delhi,Mumbai,10.6,15 Days
+S0654,Arjun Naik,arjun654@gmail.com,9550210852,Female,22,IIT Delhi,B.E.,ISE,2025,8.43,21,44,89,60,99,96,43,67,65,92,67,49,66,70,41,61,100,63,47,2,3,Chennai,Chennai,16.9,15 Days
+S0655,Lalita Kumar,lalita655@gmail.com,9535206561,Female,26,NIT Surathkal,B.E.,AI&ML,2025,8.38,5,61,50,78,60,77,64,94,45,46,45,45,90,87,40,49,74,67,71,0,2,Bengaluru,Bengaluru,10.1,Immediate
+S0656,Aditya Singh,aditya656@gmail.com,9493813053,Female,25,RVCE,B.E.,CSE,2025,6.64,9,61,46,42,77,45,42,79,40,92,99,52,90,50,97,65,92,71,46,2,4,Mumbai,Noida,10.9,30 Days
+S0657,Priya Reddy,priya657@gmail.com,9169731500,Female,24,MSRIT,B.E.,AI&ML,2025,8.51,22,72,46,71,78,54,84,58,42,65,94,61,82,50,84,70,91,68,62,4,4,Pune,Delhi,13.6,15 Days
+S0658,Sneha Kumar,sneha658@gmail.com,9952827503,Female,25,VTU,B.E.,ISE,2025,7.8,22,49,42,45,43,77,96,47,49,46,68,48,49,86,44,58,89,61,84,2,3,Delhi,Chennai,9.5,Immediate
+S0659,Aisha Verma,aisha659@gmail.com,9883166300,Female,25,NIT Surathkal,B.E.,ECE,2027,6.13,5,65,52,62,44,43,42,93,94,91,56,64,51,92,71,69,82,65,90,5,5,Chennai,Hyderabad,15.2,30 Days
+S0660,Arjun Naik,arjun660@gmail.com,9806956791,Female,26,RVCE,B.E.,ISE,2025,9.39,5,56,66,45,71,96,61,49,42,96,48,55,72,78,71,57,98,52,86,1,6,Bengaluru,Noida,3.1,15 Days
+S0661,Arjun Gupta,arjun661@gmail.com,9959217464,Female,22,IIT Delhi,B.E.,CSE,2026,9.01,16,52,53,49,61,83,82,94,87,87,72,57,73,65,96,73,77,79,99,4,3,Chennai,Noida,17.2,Immediate
+S0662,Kiran Devagiri,kiran662@gmail.com,9687469045,Female,24,MSRIT,B.E.,ECE,2025,7.11,0,66,77,80,90,44,70,93,96,66,99,69,98,96,78,76,54,99,60,4,3,Chennai,Pune,7.5,30 Days
+S0663,Pooja Sharma,pooja663@gmail.com,9976963890,Male,25,RVCE,B.E.,AI&ML,2026,7.03,16,54,42,54,100,92,68,55,65,40,67,43,44,91,91,57,74,92,97,4,6,Bengaluru,Mumbai,16.0,30 Days
+S0664,Nisha Singh,nisha664@gmail.com,9925601009,Male,23,RVCE,B.E.,ISE,2027,8.58,9,89,47,94,55,99,64,75,86,61,51,74,81,52,40,83,67,45,61,5,3,Chennai,Bengaluru,4.5,30 Days
+S0665,Arjun Singh,arjun665@gmail.com,9281486664,Female,25,VTU,B.E.,ECE,2025,9.53,6,86,50,63,46,88,99,58,59,74,84,75,80,44,44,49,95,47,94,0,3,Bengaluru,Noida,14.6,15 Days
+S0666,Aditya Patel,aditya666@gmail.com,9921305438,Female,22,IIT Delhi,B.E.,ECE,2027,6.48,21,79,57,90,45,62,90,45,62,51,64,91,52,74,100,56,86,41,98,4,1,Bengaluru,Hyderabad,5.2,Immediate
+S0667,Rohit Verma,rohit667@gmail.com,9308488923,Female,26,PES University,B.E.,AI&ML,2025,7.33,12,90,88,67,46,91,72,89,91,65,53,50,52,79,80,70,89,77,87,5,1,Delhi,Hyderabad,15.5,15 Days
+S0668,Rohit Joshi,rohit668@gmail.com,9515834008,Female,25,VTU,B.E.,ISE,2025,6.14,6,40,76,62,41,82,99,63,81,61,66,87,93,40,60,95,69,45,48,0,8,Mumbai,Noida,4.7,Immediate
+S0669,Kiran Joshi,kiran669@gmail.com,9694407432,Female,20,RVCE,B.E.,CSE,2027,7.24,9,74,92,67,58,42,94,46,43,100,59,82,48,84,56,92,64,49,57,2,6,Bengaluru,Mumbai,8.5,15 Days
+S0670,Priya Singh,priya670@gmail.com,9536874285,Male,20,VTU,B.E.,AI&ML,2025,8.78,4,99,73,78,78,94,46,63,47,46,56,89,61,60,96,47,51,76,53,4,1,Hyderabad,Bengaluru,7.1,30 Days
+S0671,Nisha Verma,nisha671@gmail.com,9185537642,Female,24,PES University,B.E.,AI&ML,2025,9.49,24,99,42,59,98,96,66,45,82,61,57,87,43,48,44,46,100,100,77,0,1,Chennai,Bengaluru,10.0,15 Days
+S0672,Sneha Verma,sneha672@gmail.com,9214773266,Female,21,RVCE,B.E.,ISE,2025,7.3,5,81,98,76,84,95,46,80,91,41,70,53,86,85,48,50,87,92,95,5,8,Hyderabad,Chennai,3.1,30 Days
+S0673,Aisha Singh,aisha673@gmail.com,9719216978,Male,23,RVCE,B.E.,ISE,2025,7.68,19,82,64,52,92,73,58,62,48,65,77,66,98,77,58,57,55,79,94,0,6,Pune,Delhi,12.1,Immediate
+S0674,Vivaan Naik,vivaan674@gmail.com,9734299414,Male,25,VTU,B.E.,ISE,2027,6.72,20,77,47,82,55,48,85,42,54,55,87,42,86,44,83,65,48,53,57,0,0,Delhi,Hyderabad,13.8,30 Days
+S0675,Aarav Naik,aarav675@gmail.com,9214840611,Female,21,BMSCE,B.E.,ISE,2025,8.82,3,95,63,60,66,64,82,73,83,57,68,82,52,94,80,49,53,64,62,1,3,Chennai,Chennai,17.2,15 Days
+S0676,Aarav Singh,aarav676@gmail.com,9103282854,Female,23,NIT Surathkal,B.E.,CSE,2025,8.92,16,58,53,66,47,96,58,49,58,57,51,67,89,40,70,90,88,73,44,4,7,Pune,Pune,12.7,15 Days
+S0677,Ananya Singh,ananya677@gmail.com,9611997917,Female,22,NIT Surathkal,B.E.,ECE,2025,7.71,4,41,89,55,81,71,64,54,100,75,72,81,99,49,47,57,86,63,73,2,1,Pune,Noida,12.9,15 Days
+S0678,Arjun Naik,arjun678@gmail.com,9121796495,Male,24,IIT Delhi,B.E.,ISE,2026,6.98,7,88,82,99,75,94,79,76,91,99,73,98,51,80,71,73,40,49,41,2,8,Chennai,Mumbai,8.1,15 Days
+S0679,Ananya Reddy,ananya679@gmail.com,9216464728,Female,25,MSRIT,B.E.,ECE,2026,8.71,8,77,52,80,65,82,93,78,76,76,62,46,64,70,79,52,96,55,60,0,5,Pune,Chennai,14.4,30 Days
+S0680,Rahul Joshi,rahul680@gmail.com,9344359676,Female,24,IIT Delhi,B.E.,CSE,2025,8.2,4,54,66,95,42,53,69,66,74,87,44,46,83,75,68,85,48,54,87,1,3,Pune,Bengaluru,3.5,Immediate
+S0681,Aisha Devagiri,aisha681@gmail.com,9539308778,Male,22,PES University,B.E.,ECE,2025,6.36,7,79,47,45,91,56,90,78,74,87,80,100,88,55,42,70,84,57,74,1,0,Noida,Chennai,15.3,Immediate
+S0682,Nisha Naik,nisha682@gmail.com,9455133789,Male,20,RVCE,B.E.,ISE,2027,7.08,13,84,62,99,62,88,68,75,84,50,41,87,46,80,76,41,82,57,52,1,2,Hyderabad,Delhi,3.7,Immediate
+S0683,Ananya Kumar,ananya683@gmail.com,9312219350,Male,22,BMSCE,B.E.,CSE,2027,7.75,19,48,42,47,86,98,86,53,63,80,88,96,88,59,93,83,67,49,84,0,2,Chennai,Chennai,3.1,15 Days
+S0684,Aarav Verma,aarav684@gmail.com,9288007621,Female,20,IIT Delhi,B.E.,ISE,2025,6.29,13,46,67,54,84,92,50,57,85,73,85,75,96,83,73,100,97,99,77,4,5,Chennai,Hyderabad,15.4,30 Days
+S0685,Rohit Devagiri,rohit685@gmail.com,9331485406,Female,23,NIT Surathkal,B.E.,ECE,2026,7.23,19,53,99,86,91,89,93,41,52,65,58,64,89,74,69,99,45,95,77,0,2,Bengaluru,Hyderabad,14.1,30 Days
+S0686,Pooja Patel,pooja686@gmail.com,9701365049,Female,23,PES University,B.E.,ISE,2025,8.02,17,96,54,91,48,55,98,43,72,94,78,74,96,44,55,74,75,45,61,4,8,Bengaluru,Pune,6.9,30 Days
+S0687,Aditya Reddy,aditya687@gmail.com,9147264570,Female,23,MSRIT,B.E.,ISE,2025,9.13,7,84,80,45,73,49,79,68,44,67,86,80,74,45,87,88,60,69,50,5,4,Noida,Pune,3.4,Immediate
+S0688,Nisha Sharma,nisha688@gmail.com,9932476600,Male,26,MSRIT,B.E.,CSE,2025,7.26,24,87,91,80,77,45,45,84,52,70,100,91,46,68,90,97,74,81,63,0,0,Delhi,Hyderabad,17.8,15 Days
+S0689,Sneha Patel,sneha689@gmail.com,9953291422,Female,26,VTU,B.E.,AI&ML,2025,6.33,4,78,82,76,74,70,58,71,73,98,89,44,49,51,92,88,58,72,79,0,5,Chennai,Chennai,3.6,15 Days
+S0690,Kiran Sharma,kiran690@gmail.com,9147401848,Male,20,PES University,B.E.,AI&ML,2025,7.47,20,61,45,63,86,73,57,73,49,65,64,76,47,55,66,49,91,57,72,1,5,Pune,Delhi,3.7,15 Days
+S0691,Pooja Reddy,pooja691@gmail.com,9943037557,Female,25,IIT Delhi,B.E.,CSE,2027,7.83,13,53,55,66,78,94,79,75,69,79,62,90,41,89,79,89,80,100,100,4,2,Hyderabad,Bengaluru,3.9,Immediate
+S0692,Aisha Patel,aisha692@gmail.com,9520559510,Female,26,RVCE,B.E.,CSE,2027,9.57,23,40,56,80,86,56,94,81,51,75,100,70,71,96,99,55,73,52,64,5,3,Mumbai,Delhi,4.0,15 Days
+S0693,Ananya Reddy,ananya693@gmail.com,9822628024,Male,21,PES University,B.E.,ECE,2027,8.64,23,50,73,76,81,82,82,86,59,66,59,50,41,55,96,66,88,85,48,2,8,Chennai,Hyderabad,4.6,15 Days
+S0694,Vivaan Joshi,vivaan694@gmail.com,9143785962,Female,22,PES University,B.E.,ECE,2025,7.38,24,63,88,58,95,95,42,51,65,90,54,86,83,63,61,74,83,51,58,1,0,Delhi,Bengaluru,10.0,15 Days
+S0695,Sneha Singh,sneha695@gmail.com,9412030195,Male,26,NIT Surathkal,B.E.,CSE,2026,6.94,22,72,73,51,93,57,61,86,48,69,79,93,84,43,83,84,61,42,58,5,0,Noida,Pune,6.6,Immediate
+S0696,Ananya Gupta,ananya696@gmail.com,9308659087,Female,24,VTU,B.E.,CSE,2026,8.84,4,91,46,45,46,85,78,69,73,69,86,96,90,47,74,43,78,52,55,4,1,Delhi,Delhi,6.0,Immediate
+S0697,Aditya Naik,aditya697@gmail.com,9791520049,Female,21,IIT Delhi,B.E.,ECE,2025,8.82,2,98,88,79,88,72,71,88,60,64,46,69,72,94,66,89,75,86,95,4,0,Bengaluru,Hyderabad,6.1,Immediate
+S0698,Nisha Sharma,nisha698@gmail.com,9729309655,Male,22,MSRIT,B.E.,ECE,2025,8.14,19,73,99,40,55,84,64,61,70,80,84,71,56,86,58,92,78,47,86,3,0,Mumbai,Delhi,6.2,15 Days
+S0699,Lalita Gupta,lalita699@gmail.com,9243802269,Male,20,VTU,B.E.,CSE,2025,9.4,20,89,76,58,46,74,58,54,54,65,73,70,61,93,41,77,48,88,66,1,2,Noida,Delhi,5.4,Immediate
+S0700,Lalita Devagiri,lalita700@gmail.com,9643155086,Male,20,NIT Surathkal,B.E.,ECE,2026,7.31,13,44,45,56,99,42,84,87,94,86,58,48,73,74,66,100,87,42,93,2,0,Noida,Noida,8.1,15 Days
+S0701,Aisha Naik,aisha701@gmail.com,9560280392,Female,26,PES University,B.E.,CSE,2027,8.71,3,87,48,67,89,94,41,100,42,100,52,95,43,73,96,53,63,64,65,4,1,Noida,Noida,14.4,15 Days
+S0702,Aditya Joshi,aditya702@gmail.com,9178038923,Female,25,NIT Surathkal,B.E.,CSE,2025,8.99,8,97,61,62,43,92,67,72,75,51,67,76,46,71,80,94,71,67,88,4,2,Mumbai,Hyderabad,17.8,15 Days
+S0703,Priya Sharma,priya703@gmail.com,9224369980,Male,22,RVCE,B.E.,CSE,2027,9.84,24,52,61,59,55,70,95,82,98,75,87,97,73,48,66,42,53,54,81,2,1,Bengaluru,Bengaluru,13.0,15 Days
+S0704,Arjun Sharma,arjun704@gmail.com,9750346154,Male,24,VTU,B.E.,CSE,2026,7.11,5,99,41,85,68,56,77,91,50,65,88,78,85,76,79,100,80,66,89,4,6,Noida,Noida,12.9,30 Days
+S0705,Meera Devagiri,meera705@gmail.com,9915501167,Female,20,RVCE,B.E.,AI&ML,2025,8.09,11,77,64,80,100,76,55,49,61,76,46,58,41,89,72,96,59,76,79,1,2,Hyderabad,Bengaluru,5.8,Immediate
+S0706,Priya Reddy,priya706@gmail.com,9933512248,Female,23,RVCE,B.E.,CSE,2026,8.43,0,75,70,49,65,80,47,69,88,66,97,41,81,68,51,87,53,59,75,5,3,Mumbai,Mumbai,6.3,30 Days
+S0707,Meera Devagiri,meera707@gmail.com,9488481638,Male,24,NIT Surathkal,B.E.,CSE,2026,9.23,11,66,96,82,47,49,97,84,76,79,67,61,41,75,91,94,90,49,65,4,5,Mumbai,Delhi,5.2,30 Days
+S0708,Priya Patel,priya708@gmail.com,9941385000,Female,24,BMSCE,B.E.,AI&ML,2026,8.46,6,40,75,70,91,67,46,83,93,83,96,49,89,52,91,73,60,76,61,0,4,Noida,Hyderabad,14.7,15 Days
+S0709,Rohit Reddy,rohit709@gmail.com,9358343141,Female,26,RVCE,B.E.,AI&ML,2027,9.51,0,93,50,70,88,54,40,40,82,94,72,67,78,65,98,96,64,44,43,0,6,Mumbai,Hyderabad,4.1,30 Days
+S0710,Ananya Devagiri,ananya710@gmail.com,9459532761,Male,20,IIT Delhi,B.E.,ECE,2027,6.22,20,57,45,58,80,78,44,94,87,60,43,69,66,89,51,95,80,73,52,4,7,Delhi,Chennai,12.4,Immediate
+S0711,Arjun Gupta,arjun711@gmail.com,9336771632,Female,22,IIT Delhi,B.E.,ECE,2026,7.73,9,65,50,43,85,100,68,96,48,86,65,88,95,66,82,48,78,48,62,0,8,Noida,Bengaluru,14.2,15 Days
+S0712,Arjun Joshi,arjun712@gmail.com,9512824934,Male,21,RVCE,B.E.,CSE,2026,6.09,16,83,74,56,44,52,52,52,69,54,45,99,48,99,60,62,85,99,50,1,5,Chennai,Bengaluru,10.0,Immediate
+S0713,Kiran Sharma,kiran713@gmail.com,9320027996,Male,25,IIT Delhi,B.E.,CSE,2027,6.64,12,47,54,88,67,55,92,72,82,60,48,69,71,74,76,62,64,47,52,1,7,Bengaluru,Delhi,11.2,15 Days
+S0714,Priya Devagiri,priya714@gmail.com,9152811136,Male,26,RVCE,B.E.,AI&ML,2025,6.55,12,58,72,42,92,46,67,57,58,43,55,68,53,83,56,93,46,65,70,4,1,Hyderabad,Chennai,14.1,15 Days
+S0715,Meera Verma,meera715@gmail.com,9282877760,Male,20,IIT Delhi,B.E.,ISE,2027,6.36,15,97,92,77,74,92,51,46,80,52,56,73,99,66,50,76,74,61,87,3,7,Hyderabad,Noida,9.4,Immediate
+S0716,Pooja Verma,pooja716@gmail.com,9360950819,Male,26,RVCE,B.E.,ISE,2027,8.66,10,66,41,61,54,76,88,68,87,41,71,90,84,77,74,86,80,67,65,5,1,Chennai,Chennai,13.5,15 Days
+S0717,Pooja Joshi,pooja717@gmail.com,9353349292,Female,24,MSRIT,B.E.,ISE,2025,7.42,0,64,74,49,45,82,93,50,51,54,80,62,60,83,50,45,65,83,95,5,5,Bengaluru,Noida,8.0,15 Days
+S0718,Aisha Patel,aisha718@gmail.com,9837389510,Female,23,RVCE,B.E.,ISE,2027,6.28,20,89,99,51,44,76,48,60,76,65,69,88,78,42,75,77,74,89,83,2,3,Chennai,Mumbai,12.1,15 Days
+S0719,Nisha Verma,nisha719@gmail.com,9117358415,Male,21,IIT Delhi,B.E.,AI&ML,2025,9.71,22,86,54,82,93,74,67,86,78,85,84,56,72,58,81,48,59,96,78,2,8,Mumbai,Delhi,4.0,Immediate
+S0720,Priya Gupta,priya720@gmail.com,9585184907,Female,26,MSRIT,B.E.,CSE,2027,8.55,2,62,99,51,55,97,74,65,68,64,70,52,74,89,82,51,41,99,79,3,4,Chennai,Noida,4.2,30 Days
+S0721,Vivaan Joshi,vivaan721@gmail.com,9631392957,Female,23,RVCE,B.E.,ISE,2027,8.24,13,72,71,85,94,49,93,93,48,60,73,76,52,71,87,42,90,81,74,2,8,Bengaluru,Chennai,12.7,30 Days
+S0722,Meera Kumar,meera722@gmail.com,9495868120,Male,25,VTU,B.E.,CSE,2027,9.49,11,88,64,64,86,79,61,83,69,76,42,41,83,47,50,57,97,74,51,5,5,Noida,Pune,7.0,Immediate
+S0723,Aisha Verma,aisha723@gmail.com,9522166686,Female,24,BMSCE,B.E.,ISE,2025,7.38,19,58,51,80,55,80,100,48,83,74,87,76,94,57,90,65,93,95,54,1,8,Mumbai,Bengaluru,8.1,Immediate
+S0724,Priya Patel,priya724@gmail.com,9834943269,Female,21,RVCE,B.E.,AI&ML,2027,9.86,15,51,98,100,61,64,50,76,50,65,100,77,54,95,84,54,61,73,78,5,5,Bengaluru,Hyderabad,15.9,30 Days
+S0725,Vivaan Verma,vivaan725@gmail.com,9863017352,Female,22,VTU,B.E.,CSE,2027,7.91,8,64,100,94,75,60,41,79,60,88,71,89,83,58,92,56,54,40,52,2,1,Delhi,Mumbai,15.4,Immediate
+S0726,Aisha Patel,aisha726@gmail.com,9616703189,Female,21,IIT Delhi,B.E.,ISE,2027,9.25,10,77,55,57,90,42,45,93,63,53,65,59,45,60,58,69,46,60,92,2,3,Bengaluru,Hyderabad,13.9,15 Days
+S0727,Lalita Kumar,lalita727@gmail.com,9977825620,Female,23,PES University,B.E.,CSE,2025,9.12,14,94,60,42,41,79,57,100,94,49,84,95,81,91,46,58,100,89,90,0,0,Noida,Pune,5.7,15 Days
+S0728,Lalita Verma,lalita728@gmail.com,9231011214,Female,24,IIT Delhi,B.E.,ISE,2026,6.03,11,48,55,94,72,73,75,94,89,62,65,50,96,48,99,61,75,91,98,3,6,Bengaluru,Pune,16.0,30 Days
+S0729,Rohit Naik,rohit729@gmail.com,9950720916,Female,24,BMSCE,B.E.,AI&ML,2026,9.36,4,71,85,61,72,61,87,97,82,57,74,80,61,86,77,67,63,90,95,2,4,Hyderabad,Mumbai,4.9,30 Days
+S0730,Aisha Patel,aisha730@gmail.com,9189096814,Female,22,IIT Delhi,B.E.,ISE,2025,9.44,1,49,91,59,63,80,54,77,81,96,54,44,55,48,81,96,92,96,92,0,5,Noida,Pune,4.0,Immediate
+S0731,Rahul Gupta,rahul731@gmail.com,9615964294,Male,24,NIT Surathkal,B.E.,ECE,2027,8.88,21,46,58,59,58,94,73,73,79,64,64,77,79,85,71,49,71,94,84,1,6,Chennai,Delhi,14.8,30 Days
+S0732,Priya Naik,priya732@gmail.com,9260744181,Male,21,VTU,B.E.,ISE,2026,7.12,2,73,53,91,92,51,85,74,91,92,46,87,48,52,93,44,48,52,78,1,0,Delhi,Pune,12.4,Immediate
+S0733,Sneha Sharma,sneha733@gmail.com,9196476756,Male,23,VTU,B.E.,ECE,2025,6.8,17,69,62,41,74,50,89,70,65,73,85,45,82,69,51,90,51,97,62,3,7,Pune,Pune,14.2,15 Days
+S0734,Rohit Singh,rohit734@gmail.com,9619512107,Male,23,NIT Surathkal,B.E.,CSE,2026,6.56,2,72,92,89,94,82,87,69,64,97,82,75,55,86,46,65,43,75,95,1,7,Bengaluru,Delhi,10.0,Immediate
+S0735,Kiran Kumar,kiran735@gmail.com,9312945757,Female,26,PES University,B.E.,ISE,2027,8.56,5,93,99,41,60,51,51,49,76,76,98,79,53,87,66,96,50,46,86,3,5,Delhi,Noida,11.8,30 Days
+S0736,Priya Kumar,priya736@gmail.com,9693925686,Male,21,NIT Surathkal,B.E.,AI&ML,2027,7.42,7,90,76,94,97,74,53,60,75,100,59,57,66,47,71,86,81,69,87,5,7,Hyderabad,Hyderabad,15.1,15 Days
+S0737,Ananya Sharma,ananya737@gmail.com,9713153523,Female,22,MSRIT,B.E.,AI&ML,2027,9.16,24,71,79,85,86,47,51,97,68,78,92,94,95,77,68,40,51,76,51,3,1,Hyderabad,Bengaluru,8.0,30 Days
+S0738,Aisha Devagiri,aisha738@gmail.com,9603059869,Female,25,IIT Delhi,B.E.,ISE,2026,8.76,10,48,77,100,75,100,98,73,55,48,49,41,91,83,88,46,48,90,63,3,0,Mumbai,Hyderabad,5.6,Immediate
+S0739,Priya Verma,priya739@gmail.com,9625001157,Female,24,RVCE,B.E.,ECE,2026,8.67,22,87,86,85,96,63,82,72,62,51,55,80,74,65,99,43,91,93,99,0,3,Bengaluru,Pune,17.7,Immediate
+S0740,Aisha Naik,aisha740@gmail.com,9793000324,Male,26,RVCE,B.E.,AI&ML,2025,7.79,11,93,95,50,53,95,86,76,97,99,95,45,41,89,49,81,76,50,89,5,5,Delhi,Bengaluru,4.4,Immediate
+S0741,Kiran Singh,kiran741@gmail.com,9801963760,Male,20,RVCE,B.E.,ISE,2025,8.25,15,45,53,83,77,71,45,78,47,49,65,43,80,49,86,49,47,53,50,0,7,Chennai,Chennai,14.3,Immediate
+S0742,Aarav Patel,aarav742@gmail.com,9750512858,Male,20,IIT Delhi,B.E.,ECE,2026,6.41,5,42,47,79,86,42,68,48,86,61,82,87,99,73,88,68,99,55,52,4,3,Bengaluru,Pune,11.6,15 Days
+S0743,Sneha Gupta,sneha743@gmail.com,9323769841,Male,25,NIT Surathkal,B.E.,ECE,2027,9.42,9,89,73,46,49,88,90,58,51,46,45,58,41,90,75,83,65,80,73,1,5,Noida,Bengaluru,11.6,15 Days
+S0744,Aditya Reddy,aditya744@gmail.com,9740297226,Female,23,NIT Surathkal,B.E.,CSE,2027,6.76,11,62,86,64,93,90,44,91,87,87,81,40,91,99,53,85,82,76,78,2,2,Noida,Delhi,11.8,Immediate
+S0745,Nisha Patel,nisha745@gmail.com,9345740029,Female,20,NIT Surathkal,B.E.,AI&ML,2025,7.65,11,75,60,74,63,64,59,88,99,48,53,94,41,56,100,44,96,87,89,1,0,Hyderabad,Chennai,17.0,15 Days
+S0746,Vivaan Gupta,vivaan746@gmail.com,9759547154,Male,23,NIT Surathkal,B.E.,ECE,2026,6.24,19,79,43,68,86,86,45,67,67,95,77,41,66,54,48,48,95,58,73,5,1,Pune,Pune,6.9,Immediate
+S0747,Pooja Sharma,pooja747@gmail.com,9338195561,Female,20,NIT Surathkal,B.E.,CSE,2025,6.07,11,98,97,65,71,76,98,89,80,68,63,67,97,90,59,79,44,63,68,4,5,Pune,Pune,9.4,Immediate
+S0748,Ananya Singh,ananya748@gmail.com,9614935970,Male,21,MSRIT,B.E.,AI&ML,2026,7.69,3,42,75,43,89,47,91,90,72,47,42,53,41,91,98,87,90,66,75,1,1,Chennai,Chennai,7.1,Immediate
+S0749,Kiran Reddy,kiran749@gmail.com,9555057451,Male,24,IIT Delhi,B.E.,CSE,2027,8.61,14,46,49,77,41,95,86,46,61,85,43,69,45,52,72,42,66,68,46,1,0,Chennai,Delhi,6.4,Immediate
+S0750,Aarav Singh,aarav750@gmail.com,9487750861,Female,23,VTU,B.E.,ISE,2026,6.68,22,52,41,41,76,67,51,62,74,95,73,83,62,68,67,85,67,78,56,3,0,Hyderabad,Bengaluru,11.4,15 Days
+S0751,Ananya Kumar,ananya751@gmail.com,9751721227,Female,21,MSRIT,B.E.,ECE,2026,9.27,12,67,92,49,45,62,77,44,73,55,93,48,84,94,70,41,42,43,57,3,6,Chennai,Bengaluru,7.7,15 Days
+S0752,Meera Devagiri,meera752@gmail.com,9126772013,Male,26,IIT Delhi,B.E.,CSE,2026,8.3,21,69,47,98,56,42,41,87,81,56,77,55,74,89,100,75,44,92,85,4,4,Mumbai,Bengaluru,7.7,30 Days
+S0753,Arjun Patel,arjun753@gmail.com,9440017427,Male,20,VTU,B.E.,CSE,2027,7.16,19,92,71,99,98,65,90,78,73,71,80,54,81,44,52,69,77,68,83,0,6,Chennai,Mumbai,11.3,15 Days
+S0754,Vivaan Naik,vivaan754@gmail.com,9510173692,Male,21,NIT Surathkal,B.E.,ECE,2026,9.71,15,70,76,57,55,54,93,51,88,60,67,51,53,87,84,72,82,77,78,2,1,Mumbai,Chennai,15.1,Immediate
+S0755,Arjun Singh,arjun755@gmail.com,9277320652,Female,26,PES University,B.E.,ISE,2025,6.84,1,72,69,92,97,74,94,50,46,45,66,43,93,50,82,82,82,41,80,5,4,Bengaluru,Noida,17.0,30 Days
+S0756,Nisha Patel,nisha756@gmail.com,9352555606,Female,25,PES University,B.E.,ECE,2025,9.5,2,68,41,86,93,74,72,80,77,58,99,82,72,41,92,92,94,44,74,3,4,Pune,Mumbai,5.1,Immediate
+S0757,Kiran Gupta,kiran757@gmail.com,9660435567,Male,24,BMSCE,B.E.,AI&ML,2026,9.64,17,51,43,91,41,56,74,42,66,70,60,70,82,45,93,93,51,93,52,3,1,Pune,Mumbai,9.0,30 Days
+S0758,Meera Patel,meera758@gmail.com,9269469724,Female,25,MSRIT,B.E.,AI&ML,2025,8.34,13,75,97,72,49,69,86,88,65,77,100,82,99,94,70,82,80,43,57,0,5,Hyderabad,Delhi,4.8,Immediate
+S0759,Nisha Devagiri,nisha759@gmail.com,9554754137,Male,22,BMSCE,B.E.,CSE,2026,9.51,20,55,51,71,58,83,97,91,84,75,75,54,61,86,64,62,46,89,99,3,6,Hyderabad,Pune,12.6,30 Days
+S0760,Aisha Naik,aisha760@gmail.com,9853778605,Female,26,RVCE,B.E.,ECE,2026,8.13,23,56,99,79,67,41,57,68,72,59,49,44,68,40,49,75,61,46,64,1,2,Pune,Mumbai,14.4,30 Days
+S0761,Sneha Singh,sneha761@gmail.com,9682633420,Male,20,RVCE,B.E.,ISE,2026,8.09,17,84,72,54,79,42,96,67,48,56,65,70,49,88,73,68,78,76,44,3,0,Mumbai,Noida,4.0,15 Days
+S0762,Vivaan Kumar,vivaan762@gmail.com,9990879569,Male,24,MSRIT,B.E.,ISE,2026,8.58,19,80,92,50,92,95,53,85,66,46,54,53,70,86,66,97,40,61,51,1,0,Pune,Pune,11.3,Immediate
+S0763,Sneha Gupta,sneha763@gmail.com,9937259691,Male,21,VTU,B.E.,AI&ML,2026,7.93,8,47,79,46,67,60,81,42,95,52,84,58,57,41,90,76,66,65,94,0,7,Noida,Delhi,10.3,30 Days
+S0764,Vivaan Verma,vivaan764@gmail.com,9236126068,Female,24,RVCE,B.E.,CSE,2027,8.11,23,40,95,65,69,93,75,49,46,57,45,68,57,66,73,94,46,90,54,2,2,Chennai,Delhi,8.6,15 Days
+S0765,Rohit Naik,rohit765@gmail.com,9761927655,Male,25,RVCE,B.E.,ECE,2027,8.41,14,59,99,72,64,76,59,84,97,95,45,60,61,77,56,60,91,82,43,0,1,Mumbai,Hyderabad,13.8,30 Days
+S0766,Aditya Sharma,aditya766@gmail.com,9838146636,Female,22,NIT Surathkal,B.E.,ECE,2027,6.17,3,44,70,45,67,83,86,43,54,93,78,74,88,89,75,91,65,53,66,2,3,Chennai,Delhi,12.7,Immediate
+S0767,Rohit Devagiri,rohit767@gmail.com,9379071239,Female,22,RVCE,B.E.,CSE,2026,7.89,1,41,78,81,81,76,59,91,48,59,73,77,56,51,43,58,98,64,64,5,4,Noida,Delhi,15.9,30 Days
+S0768,Sneha Naik,sneha768@gmail.com,9634190259,Female,20,VTU,B.E.,ECE,2026,6.63,9,60,67,95,63,71,88,68,61,74,97,41,76,68,90,100,59,89,60,1,3,Noida,Mumbai,15.1,Immediate
+S0769,Sneha Reddy,sneha769@gmail.com,9360400251,Female,22,MSRIT,B.E.,ECE,2026,9.05,20,51,89,66,61,84,58,43,46,65,80,61,78,78,62,54,99,43,40,5,6,Hyderabad,Noida,5.8,Immediate
+S0770,Aditya Singh,aditya770@gmail.com,9294394462,Female,23,BMSCE,B.E.,ECE,2026,7.56,24,60,79,44,64,41,46,45,51,57,85,46,45,63,98,94,72,92,56,4,8,Delhi,Chennai,17.9,Immediate
+S0771,Nisha Verma,nisha771@gmail.com,9116121174,Male,23,RVCE,B.E.,ECE,2026,8.77,17,48,52,95,45,51,76,78,96,100,62,68,99,90,97,40,99,91,57,3,2,Delhi,Chennai,14.9,Immediate
+S0772,Meera Naik,meera772@gmail.com,9181754369,Male,25,IIT Delhi,B.E.,ISE,2025,6.8,8,54,87,88,96,70,61,54,67,62,84,77,86,64,95,88,74,43,69,4,5,Noida,Delhi,5.5,15 Days
+S0773,Rohit Reddy,rohit773@gmail.com,9432605434,Male,20,PES University,B.E.,ISE,2027,7.26,8,63,91,88,100,57,43,42,83,100,67,56,59,81,63,58,81,69,61,5,2,Noida,Hyderabad,15.7,Immediate
+S0774,Vivaan Reddy,vivaan774@gmail.com,9307821754,Male,25,BMSCE,B.E.,AI&ML,2027,8.4,23,86,71,83,100,79,86,92,45,68,68,97,89,65,88,53,55,82,58,5,2,Chennai,Hyderabad,3.5,30 Days
+S0775,Rohit Naik,rohit775@gmail.com,9835602271,Male,26,IIT Delhi,B.E.,ECE,2026,8.79,20,74,43,91,94,44,78,90,64,55,92,42,56,61,85,80,52,42,64,4,3,Pune,Delhi,11.2,Immediate
+S0776,Priya Devagiri,priya776@gmail.com,9346356379,Female,26,NIT Surathkal,B.E.,AI&ML,2025,6.14,22,90,80,87,46,72,44,85,95,65,68,70,72,58,72,97,44,93,67,2,2,Pune,Pune,6.8,30 Days
+S0777,Rahul Singh,rahul777@gmail.com,9381199637,Female,20,MSRIT,B.E.,ISE,2027,9.43,22,44,70,78,79,53,68,85,90,75,46,40,81,83,81,88,98,91,86,5,5,Hyderabad,Delhi,11.9,Immediate
+S0778,Rohit Joshi,rohit778@gmail.com,9639382632,Female,26,RVCE,B.E.,ECE,2027,8.21,13,77,73,72,89,49,96,96,88,84,78,43,59,60,70,77,84,48,93,3,1,Pune,Noida,9.7,Immediate
+S0779,Priya Naik,priya779@gmail.com,9349699944,Male,26,IIT Delhi,B.E.,ECE,2027,6.99,8,48,97,53,93,75,81,54,77,68,50,73,55,55,76,90,46,49,47,5,8,Chennai,Bengaluru,8.9,Immediate
+S0780,Aisha Devagiri,aisha780@gmail.com,9325582688,Male,24,MSRIT,B.E.,CSE,2027,8.25,6,50,49,47,42,92,47,40,51,54,51,96,40,41,44,84,73,64,69,3,6,Bengaluru,Bengaluru,16.7,30 Days
+S0781,Pooja Devagiri,pooja781@gmail.com,9820988673,Female,25,BMSCE,B.E.,CSE,2025,8.14,9,52,63,64,90,45,58,43,98,86,55,97,75,58,99,60,81,55,81,0,8,Noida,Bengaluru,14.8,15 Days
+S0782,Sneha Verma,sneha782@gmail.com,9788820983,Male,21,VTU,B.E.,AI&ML,2026,9.38,18,60,93,83,90,46,42,40,52,86,89,41,69,93,88,65,98,51,40,2,4,Pune,Delhi,11.8,15 Days
+S0783,Pooja Patel,pooja783@gmail.com,9455846034,Male,25,IIT Delhi,B.E.,ECE,2026,9.79,21,64,67,57,45,44,40,97,81,65,98,63,59,95,45,85,45,85,93,1,4,Bengaluru,Noida,9.7,15 Days
+S0784,Vivaan Naik,vivaan784@gmail.com,9759404712,Female,26,RVCE,B.E.,ECE,2025,8.04,0,63,89,75,88,52,67,66,75,52,58,75,49,64,74,86,76,76,79,3,2,Chennai,Mumbai,9.9,Immediate
+S0785,Rohit Kumar,rohit785@gmail.com,9679751450,Female,24,RVCE,B.E.,CSE,2026,8.06,21,82,81,71,90,79,44,63,41,63,91,77,67,51,63,69,94,44,76,3,6,Bengaluru,Delhi,11.9,Immediate
+S0786,Aarav Patel,aarav786@gmail.com,9242486665,Female,25,MSRIT,B.E.,AI&ML,2026,9.31,20,73,76,75,93,95,51,64,40,59,45,75,94,40,88,100,97,76,63,1,1,Noida,Chennai,8.4,30 Days
+S0787,Rahul Patel,rahul787@gmail.com,9594533964,Female,23,VTU,B.E.,CSE,2027,8.92,15,58,64,78,51,90,44,46,74,83,91,93,81,75,49,57,45,78,85,4,6,Hyderabad,Chennai,7.0,Immediate
+S0788,Aditya Devagiri,aditya788@gmail.com,9612741724,Female,24,RVCE,B.E.,CSE,2026,6.21,22,96,98,96,56,86,86,63,57,98,48,46,92,75,62,83,58,63,71,0,5,Chennai,Noida,10.6,Immediate
+S0789,Pooja Devagiri,pooja789@gmail.com,9251973057,Male,26,MSRIT,B.E.,AI&ML,2026,9.24,22,76,41,100,86,43,44,80,65,54,99,85,97,61,66,57,100,43,69,1,3,Noida,Hyderabad,7.2,15 Days
+S0790,Aditya Verma,aditya790@gmail.com,9274971597,Female,25,MSRIT,B.E.,AI&ML,2025,6.23,15,73,81,100,98,92,73,51,50,84,56,85,68,55,45,48,66,44,64,4,5,Bengaluru,Chennai,4.0,15 Days
+S0791,Rohit Sharma,rohit791@gmail.com,9198211758,Male,24,VTU,B.E.,CSE,2027,6.69,14,96,91,46,92,82,45,60,51,67,45,87,96,42,87,63,54,100,92,3,0,Noida,Mumbai,5.0,Immediate
+S0792,Aarav Joshi,aarav792@gmail.com,9176107007,Female,24,VTU,B.E.,CSE,2025,9.73,8,97,84,93,81,45,96,72,76,90,59,75,85,60,84,58,54,91,81,1,8,Chennai,Chennai,11.9,30 Days
+S0793,Ananya Naik,ananya793@gmail.com,9470026225,Male,24,VTU,B.E.,AI&ML,2026,8.99,13,93,86,45,79,90,86,72,99,49,70,52,91,59,91,74,45,53,97,5,1,Bengaluru,Pune,8.0,Immediate
+S0794,Rahul Verma,rahul794@gmail.com,9812951509,Female,21,PES University,B.E.,ISE,2025,7.83,9,53,96,90,90,86,63,68,56,73,88,96,92,55,61,95,98,49,66,4,0,Chennai,Noida,7.1,30 Days
+S0795,Sneha Sharma,sneha795@gmail.com,9900294049,Female,23,NIT Surathkal,B.E.,ISE,2027,9.89,9,99,74,72,52,75,59,51,60,91,54,64,98,91,98,80,94,59,65,1,8,Bengaluru,Pune,8.0,15 Days
+S0796,Pooja Joshi,pooja796@gmail.com,9397104592,Male,23,VTU,B.E.,ECE,2027,7.31,2,63,65,50,53,76,51,86,92,40,78,42,74,99,61,97,89,60,46,0,7,Delhi,Delhi,7.6,Immediate
+S0797,Meera Devagiri,meera797@gmail.com,9209217468,Male,20,IIT Delhi,B.E.,CSE,2026,9.04,12,46,78,83,41,49,61,91,58,85,100,68,83,64,43,83,84,51,50,5,0,Chennai,Delhi,12.3,Immediate
+S0798,Rahul Singh,rahul798@gmail.com,9850151038,Male,25,NIT Surathkal,B.E.,CSE,2025,8.6,5,68,97,60,90,90,97,76,62,95,43,40,50,95,66,88,91,84,98,0,1,Pune,Bengaluru,8.1,30 Days
+S0799,Aisha Reddy,aisha799@gmail.com,9472614736,Female,23,PES University,B.E.,AI&ML,2025,7.71,1,93,71,46,88,68,85,52,94,48,69,78,75,43,99,62,85,87,77,5,5,Delhi,Bengaluru,16.7,30 Days
+S0800,Nisha Patel,nisha800@gmail.com,9151694764,Male,23,VTU,B.E.,ISE,2026,9.01,0,53,84,97,77,47,40,57,62,48,100,42,96,53,67,42,72,79,84,2,1,Bengaluru,Mumbai,7.5,30 Days
+S0801,Aisha Patel,aisha801@gmail.com,9337706453,Female,24,RVCE,B.E.,ISE,2027,7.4,24,88,55,98,63,83,76,61,49,42,63,64,44,42,43,66,71,76,100,4,0,Delhi,Bengaluru,9.0,15 Days
+S0802,Aisha Verma,aisha802@gmail.com,9163125085,Male,24,BMSCE,B.E.,ECE,2026,7.02,24,84,97,55,70,72,57,84,83,48,85,96,53,82,52,76,94,58,59,4,5,Noida,Hyderabad,3.3,15 Days
+S0803,Kiran Joshi,kiran803@gmail.com,9504775916,Male,22,VTU,B.E.,CSE,2025,6.63,11,93,40,44,71,53,64,60,56,48,97,65,51,58,46,69,74,56,51,4,0,Delhi,Hyderabad,12.9,30 Days
+S0804,Arjun Reddy,arjun804@gmail.com,9334972432,Male,22,VTU,B.E.,CSE,2025,6.06,1,76,42,81,97,97,66,93,83,42,62,55,40,80,88,74,75,98,66,4,4,Hyderabad,Bengaluru,5.3,Immediate
+S0805,Vivaan Naik,vivaan805@gmail.com,9521531792,Female,21,MSRIT,B.E.,ISE,2027,9.62,9,97,83,61,99,98,69,61,88,96,76,75,90,74,68,60,94,76,95,1,1,Hyderabad,Mumbai,14.1,15 Days
+S0806,Priya Reddy,priya806@gmail.com,9524387157,Male,21,MSRIT,B.E.,ISE,2026,8.62,5,91,40,96,84,49,69,63,62,73,51,44,56,69,69,96,41,84,78,1,0,Chennai,Bengaluru,4.4,15 Days
+S0807,Pooja Reddy,pooja807@gmail.com,9342289595,Male,21,NIT Surathkal,B.E.,ECE,2027,9.73,3,81,90,78,86,82,50,44,62,98,98,73,90,47,73,76,98,71,86,0,5,Mumbai,Bengaluru,9.5,Immediate
+S0808,Rohit Naik,rohit808@gmail.com,9327027678,Female,22,RVCE,B.E.,CSE,2027,8.3,10,76,87,69,84,70,50,85,84,46,64,75,73,42,85,43,88,89,61,1,7,Mumbai,Noida,15.1,30 Days
+S0809,Pooja Kumar,pooja809@gmail.com,9172121887,Female,24,NIT Surathkal,B.E.,ECE,2025,9.13,8,61,96,59,95,43,82,46,72,48,50,86,88,70,50,40,43,51,75,1,4,Mumbai,Hyderabad,12.4,Immediate
+S0810,Aditya Reddy,aditya810@gmail.com,9163522122,Female,20,VTU,B.E.,AI&ML,2026,9.85,20,53,86,48,99,87,95,73,87,47,44,66,63,76,78,85,52,84,40,5,2,Delhi,Delhi,14.0,Immediate
+S0811,Aarav Kumar,aarav811@gmail.com,9154446946,Female,25,PES University,B.E.,ISE,2025,9.32,4,85,68,71,62,94,99,48,84,96,46,55,63,85,52,42,97,89,88,1,8,Bengaluru,Chennai,8.0,Immediate
+S0812,Sneha Singh,sneha812@gmail.com,9525065275,Male,20,PES University,B.E.,CSE,2026,8.79,19,54,99,93,68,69,69,62,65,97,77,46,79,74,54,48,89,44,83,0,2,Mumbai,Bengaluru,9.2,30 Days
+S0813,Arjun Patel,arjun813@gmail.com,9604311256,Female,23,MSRIT,B.E.,CSE,2025,8.27,16,53,47,100,90,41,56,55,93,87,74,92,57,44,79,64,65,50,49,4,1,Noida,Noida,6.0,Immediate
+S0814,Sneha Joshi,sneha814@gmail.com,9115023908,Male,22,BMSCE,B.E.,AI&ML,2026,9.28,12,69,88,96,97,42,64,54,84,65,99,49,45,76,72,91,65,63,63,0,4,Mumbai,Pune,14.7,15 Days
+S0815,Priya Sharma,priya815@gmail.com,9573493588,Female,23,NIT Surathkal,B.E.,AI&ML,2027,9.0,22,54,76,66,62,40,59,81,78,64,50,69,52,48,94,50,64,48,67,0,1,Pune,Hyderabad,6.8,15 Days
+S0816,Meera Reddy,meera816@gmail.com,9989862087,Female,25,RVCE,B.E.,AI&ML,2026,8.63,3,83,72,94,72,80,96,42,74,87,71,100,78,100,83,79,46,87,79,3,2,Delhi,Hyderabad,13.9,30 Days
+S0817,Vivaan Devagiri,vivaan817@gmail.com,9712992364,Female,22,NIT Surathkal,B.E.,ISE,2027,7.32,7,96,48,86,58,100,69,51,96,63,82,43,63,74,55,54,55,56,100,1,0,Noida,Delhi,6.6,Immediate
+S0818,Arjun Gupta,arjun818@gmail.com,9817754648,Female,23,IIT Delhi,B.E.,AI&ML,2027,7.04,14,89,86,64,98,84,76,83,57,71,61,90,69,65,77,85,97,86,91,2,5,Hyderabad,Pune,17.5,15 Days
+S0819,Rahul Devagiri,rahul819@gmail.com,9607008144,Female,23,BMSCE,B.E.,ECE,2025,7.68,8,48,45,51,61,58,63,41,74,84,98,40,76,61,99,93,99,79,98,2,8,Bengaluru,Noida,8.1,15 Days
+S0820,Lalita Reddy,lalita820@gmail.com,9446922229,Female,24,BMSCE,B.E.,ECE,2026,9.29,5,47,94,99,55,40,69,95,57,48,55,63,89,85,77,47,57,51,64,0,4,Bengaluru,Delhi,17.3,30 Days
+S0821,Rohit Devagiri,rohit821@gmail.com,9309823464,Male,26,NIT Surathkal,B.E.,ECE,2025,7.17,10,96,59,53,85,91,43,68,76,66,54,82,89,69,54,46,98,83,97,0,0,Mumbai,Delhi,13.3,Immediate
+S0822,Kiran Verma,kiran822@gmail.com,9982563848,Female,21,NIT Surathkal,B.E.,CSE,2025,7.44,17,68,45,98,99,75,57,60,50,53,63,92,82,57,87,97,51,67,96,4,7,Pune,Pune,15.7,30 Days
+S0823,Aisha Joshi,aisha823@gmail.com,9152193976,Male,23,NIT Surathkal,B.E.,ISE,2027,9.64,21,41,84,73,66,90,61,96,87,92,49,54,97,68,69,68,48,76,67,3,5,Chennai,Hyderabad,5.9,Immediate
+S0824,Vivaan Singh,vivaan824@gmail.com,9166513370,Male,26,PES University,B.E.,AI&ML,2025,9.17,17,44,41,99,99,63,60,81,73,82,42,42,41,98,49,70,94,83,51,5,2,Bengaluru,Pune,5.8,15 Days
+S0825,Meera Kumar,meera825@gmail.com,9228757852,Female,20,RVCE,B.E.,AI&ML,2025,9.77,22,90,47,89,98,53,88,65,73,91,80,84,45,71,50,98,42,52,47,1,6,Mumbai,Pune,8.3,Immediate
+S0826,Rohit Naik,rohit826@gmail.com,9288989570,Male,24,PES University,B.E.,ISE,2027,8.83,15,90,55,62,48,86,63,79,62,92,97,95,82,83,53,98,55,49,50,1,7,Hyderabad,Delhi,12.2,30 Days
+S0827,Lalita Devagiri,lalita827@gmail.com,9287160001,Male,22,VTU,B.E.,ECE,2027,8.7,7,90,62,54,48,54,67,67,45,72,62,42,70,65,45,98,43,75,69,0,8,Hyderabad,Chennai,12.1,Immediate
+S0828,Nisha Verma,nisha828@gmail.com,9966429960,Male,26,MSRIT,B.E.,ISE,2026,6.15,0,71,47,49,65,46,62,81,94,100,92,75,54,97,75,83,75,80,51,5,1,Noida,Chennai,13.0,30 Days
+S0829,Sneha Singh,sneha829@gmail.com,9673520256,Female,26,BMSCE,B.E.,ECE,2025,7.26,24,56,48,49,53,53,84,49,49,100,50,98,85,72,41,80,46,88,78,2,4,Hyderabad,Pune,11.4,30 Days
+S0830,Pooja Devagiri,pooja830@gmail.com,9265660105,Male,21,PES University,B.E.,AI&ML,2026,6.22,5,92,96,79,61,53,63,81,43,97,64,55,93,97,80,90,86,70,95,1,1,Noida,Delhi,4.7,Immediate
+S0831,Priya Naik,priya831@gmail.com,9834089588,Female,22,IIT Delhi,B.E.,ISE,2025,7.89,10,54,94,75,100,59,89,47,81,75,60,49,40,96,82,44,54,89,64,1,6,Delhi,Bengaluru,10.6,15 Days
+S0832,Meera Naik,meera832@gmail.com,9346143073,Female,25,VTU,B.E.,ECE,2025,7.22,8,90,70,42,63,60,56,76,44,91,51,99,80,82,44,63,45,67,86,2,1,Bengaluru,Mumbai,14.5,30 Days
+S0833,Rahul Gupta,rahul833@gmail.com,9559846264,Female,20,RVCE,B.E.,CSE,2027,8.81,18,53,77,60,68,75,71,62,91,51,43,70,91,40,91,48,41,56,50,3,2,Delhi,Bengaluru,4.1,30 Days
+S0834,Kiran Patel,kiran834@gmail.com,9245980840,Male,21,VTU,B.E.,CSE,2025,8.23,24,85,67,97,100,79,65,69,74,76,81,69,65,42,76,73,70,53,44,1,6,Chennai,Chennai,6.5,30 Days
+S0835,Nisha Reddy,nisha835@gmail.com,9241574585,Female,25,BMSCE,B.E.,CSE,2026,9.74,22,76,73,74,79,70,81,74,66,62,55,93,80,99,53,100,80,83,76,5,4,Hyderabad,Bengaluru,12.0,30 Days
+S0836,Nisha Naik,nisha836@gmail.com,9453063140,Female,21,IIT Delhi,B.E.,AI&ML,2025,6.91,4,42,50,47,77,44,62,93,41,89,62,71,91,64,57,58,76,80,69,2,7,Bengaluru,Delhi,3.7,Immediate
+S0837,Sneha Verma,sneha837@gmail.com,9598503121,Female,22,VTU,B.E.,ECE,2026,7.56,18,68,77,68,99,59,96,100,45,66,92,52,64,96,62,67,84,42,56,2,0,Bengaluru,Chennai,6.7,15 Days
+S0838,Arjun Kumar,arjun838@gmail.com,9604937587,Male,20,RVCE,B.E.,ECE,2026,8.2,19,51,69,68,45,47,96,80,76,81,62,48,76,84,64,54,60,53,43,5,5,Mumbai,Chennai,13.8,Immediate
+S0839,Rahul Gupta,rahul839@gmail.com,9218242557,Male,24,NIT Surathkal,B.E.,ECE,2026,8.63,13,59,55,45,94,60,79,58,98,73,79,94,75,93,76,88,61,79,65,2,4,Chennai,Delhi,9.5,15 Days
+S0840,Rahul Singh,rahul840@gmail.com,9413704286,Male,22,PES University,B.E.,AI&ML,2025,9.09,9,79,47,65,76,99,78,77,55,88,78,55,93,85,100,94,56,57,77,3,4,Hyderabad,Mumbai,16.2,15 Days
+S0841,Priya Sharma,priya841@gmail.com,9664599799,Male,21,NIT Surathkal,B.E.,CSE,2027,7.28,13,48,78,86,70,86,99,53,76,82,92,74,81,89,96,73,77,94,99,2,1,Hyderabad,Hyderabad,4.6,Immediate
+S0842,Aisha Devagiri,aisha842@gmail.com,9578398223,Male,20,PES University,B.E.,ISE,2025,9.36,24,42,70,60,59,97,94,73,62,52,58,80,85,90,66,63,61,70,91,4,2,Noida,Noida,4.9,Immediate
+S0843,Aarav Sharma,aarav843@gmail.com,9424024403,Female,24,BMSCE,B.E.,AI&ML,2026,9.62,4,86,79,54,76,43,92,41,49,97,87,95,62,46,48,89,47,53,86,3,5,Noida,Chennai,16.0,30 Days
+S0844,Arjun Devagiri,arjun844@gmail.com,9520484091,Male,22,RVCE,B.E.,AI&ML,2027,8.64,15,40,75,100,67,91,45,99,76,79,53,100,44,56,85,63,75,59,52,2,5,Chennai,Chennai,6.3,Immediate
+S0845,Ananya Verma,ananya845@gmail.com,9691341906,Female,20,NIT Surathkal,B.E.,AI&ML,2025,6.74,13,50,99,82,87,48,42,94,55,52,59,69,58,51,56,66,53,81,46,0,4,Hyderabad,Delhi,9.8,30 Days
+S0846,Sneha Verma,sneha846@gmail.com,9896127498,Female,26,MSRIT,B.E.,CSE,2025,8.15,20,60,85,85,97,49,76,95,57,64,88,77,43,49,96,91,81,45,81,5,7,Chennai,Pune,4.0,15 Days
+S0847,Ananya Sharma,ananya847@gmail.com,9424375336,Male,26,VTU,B.E.,CSE,2025,6.89,11,100,43,50,50,92,75,79,100,57,67,65,61,51,68,88,61,86,95,1,3,Hyderabad,Hyderabad,10.8,Immediate
+S0848,Lalita Kumar,lalita848@gmail.com,9110006500,Male,20,NIT Surathkal,B.E.,AI&ML,2026,8.24,3,53,53,96,40,54,41,54,52,56,66,69,68,44,86,84,47,82,97,3,7,Pune,Noida,3.2,15 Days
+S0849,Aditya Joshi,aditya849@gmail.com,9754630876,Female,26,MSRIT,B.E.,AI&ML,2025,9.5,1,51,57,81,63,53,43,45,100,97,51,98,54,87,77,75,89,56,92,3,2,Hyderabad,Bengaluru,6.3,30 Days
+S0850,Aisha Reddy,aisha850@gmail.com,9150108003,Male,24,VTU,B.E.,ECE,2025,9.69,18,91,87,91,98,89,41,45,69,85,50,50,82,91,48,58,43,96,63,0,7,Noida,Delhi,9.2,15 Days
+S0851,Meera Verma,meera851@gmail.com,9596680697,Male,26,BMSCE,B.E.,ECE,2026,9.22,13,46,79,90,93,78,99,95,51,99,56,43,64,63,80,74,54,74,95,3,2,Noida,Delhi,10.0,Immediate
+S0852,Rahul Verma,rahul852@gmail.com,9168815053,Male,21,VTU,B.E.,CSE,2027,9.05,10,64,65,88,74,58,85,56,98,72,86,87,49,100,55,71,55,80,52,3,1,Noida,Hyderabad,4.5,Immediate
+S0853,Vivaan Sharma,vivaan853@gmail.com,9228017741,Female,24,IIT Delhi,B.E.,ISE,2027,7.35,22,75,66,91,98,87,79,43,82,98,97,97,44,69,94,43,95,92,71,2,0,Noida,Delhi,17.0,30 Days
+S0854,Aditya Gupta,aditya854@gmail.com,9211206375,Female,25,VTU,B.E.,ISE,2027,7.24,24,47,71,46,51,51,49,97,71,100,64,87,56,55,54,75,69,51,50,0,5,Noida,Pune,5.2,Immediate
+S0855,Sneha Reddy,sneha855@gmail.com,9504676296,Female,25,MSRIT,B.E.,AI&ML,2027,9.43,12,94,52,98,52,87,87,40,84,74,92,52,52,58,58,59,68,96,97,0,4,Mumbai,Noida,10.8,30 Days
+S0856,Lalita Devagiri,lalita856@gmail.com,9454972201,Male,22,BMSCE,B.E.,CSE,2025,6.04,11,79,83,64,89,72,83,62,44,79,89,95,60,52,90,83,68,71,56,4,2,Chennai,Chennai,12.5,Immediate
+S0857,Aditya Devagiri,aditya857@gmail.com,9895729566,Female,23,NIT Surathkal,B.E.,AI&ML,2025,7.76,15,70,60,90,50,50,98,62,76,49,41,66,45,96,65,62,74,45,49,4,2,Bengaluru,Delhi,8.5,30 Days
+S0858,Aisha Reddy,aisha858@gmail.com,9262037706,Female,20,IIT Delhi,B.E.,AI&ML,2026,6.85,4,77,60,60,88,82,84,77,65,54,67,55,69,82,86,91,49,81,66,1,4,Delhi,Noida,17.3,Immediate
+S0859,Sneha Naik,sneha859@gmail.com,9181602007,Female,25,VTU,B.E.,CSE,2027,8.61,10,46,52,53,86,46,54,81,74,88,94,42,42,57,76,74,94,94,54,5,2,Bengaluru,Noida,12.6,Immediate
+S0860,Pooja Reddy,pooja860@gmail.com,9201319576,Male,26,IIT Delhi,B.E.,AI&ML,2027,7.15,21,98,96,47,85,63,74,49,95,67,74,66,74,71,65,59,97,40,46,4,1,Mumbai,Pune,6.9,30 Days
+S0861,Aarav Naik,aarav861@gmail.com,9432112514,Female,26,NIT Surathkal,B.E.,CSE,2025,9.1,5,76,99,72,98,99,71,68,80,73,70,55,93,60,73,60,89,87,64,5,6,Pune,Noida,9.0,15 Days
+S0862,Nisha Patel,nisha862@gmail.com,9739728228,Female,25,NIT Surathkal,B.E.,ISE,2026,8.57,3,79,49,85,99,67,91,49,51,44,52,51,41,59,84,44,42,58,50,4,4,Mumbai,Hyderabad,14.9,Immediate
+S0863,Priya Joshi,priya863@gmail.com,9648767863,Male,20,BMSCE,B.E.,ECE,2025,9.22,13,77,79,78,79,57,76,84,73,46,81,50,72,84,52,47,87,75,41,0,3,Chennai,Chennai,9.1,30 Days
+S0864,Arjun Reddy,arjun864@gmail.com,9858309093,Male,20,IIT Delhi,B.E.,AI&ML,2025,8.92,17,61,52,74,65,52,95,46,40,60,80,42,60,91,51,57,55,96,73,1,8,Delhi,Bengaluru,17.0,30 Days
+S0865,Arjun Reddy,arjun865@gmail.com,9548748753,Male,25,MSRIT,B.E.,CSE,2025,7.76,17,84,67,50,92,69,88,67,99,55,94,54,51,94,75,96,53,96,95,4,6,Delhi,Noida,16.2,Immediate
+S0866,Ananya Joshi,ananya866@gmail.com,9537559503,Male,24,VTU,B.E.,CSE,2027,9.76,24,92,89,65,51,65,69,46,55,67,75,59,89,46,40,44,52,49,82,4,2,Hyderabad,Hyderabad,13.8,Immediate
+S0867,Vivaan Verma,vivaan867@gmail.com,9645570167,Male,22,NIT Surathkal,B.E.,ECE,2027,8.34,2,73,70,60,85,100,88,87,100,84,41,65,100,97,70,71,64,46,81,0,6,Noida,Delhi,13.9,30 Days
+S0868,Aditya Sharma,aditya868@gmail.com,9781615671,Male,26,PES University,B.E.,AI&ML,2025,9.0,19,48,69,78,68,66,47,69,98,72,84,47,62,77,66,77,94,74,81,1,8,Delhi,Pune,8.2,15 Days
+S0869,Aditya Sharma,aditya869@gmail.com,9869003668,Male,25,BMSCE,B.E.,ECE,2026,8.71,12,74,64,88,50,79,95,62,76,93,46,48,60,68,53,59,79,72,77,4,2,Pune,Pune,6.4,15 Days
+S0870,Meera Naik,meera870@gmail.com,9774604694,Male,26,BMSCE,B.E.,AI&ML,2025,8.26,19,41,68,57,80,70,49,88,79,66,67,77,59,44,88,68,76,79,65,3,0,Mumbai,Bengaluru,11.3,30 Days
+S0871,Kiran Singh,kiran871@gmail.com,9836588668,Female,22,RVCE,B.E.,AI&ML,2027,8.41,18,58,65,57,44,72,52,91,78,91,72,94,59,47,66,69,55,58,93,3,8,Delhi,Pune,6.1,30 Days
+S0872,Lalita Verma,lalita872@gmail.com,9968042162,Male,23,VTU,B.E.,CSE,2026,7.13,0,90,78,50,82,80,72,91,65,96,40,60,50,47,93,96,42,50,65,1,7,Bengaluru,Chennai,9.0,30 Days
+S0873,Lalita Sharma,lalita873@gmail.com,9119411302,Male,22,RVCE,B.E.,AI&ML,2026,8.03,24,54,40,75,96,74,76,75,52,95,82,91,42,61,70,59,82,92,74,4,3,Mumbai,Mumbai,14.1,15 Days
+S0874,Pooja Patel,pooja874@gmail.com,9694135942,Female,23,MSRIT,B.E.,ISE,2025,6.58,14,90,63,98,40,43,40,53,42,83,62,86,64,88,83,65,46,77,96,4,5,Delhi,Hyderabad,3.3,15 Days
+S0875,Sneha Singh,sneha875@gmail.com,9204251102,Female,26,RVCE,B.E.,ISE,2026,9.82,21,94,97,58,67,68,76,43,72,88,70,98,86,98,41,81,47,73,70,1,6,Delhi,Noida,3.5,Immediate
+S0876,Meera Kumar,meera876@gmail.com,9559268147,Female,25,IIT Delhi,B.E.,CSE,2025,7.06,9,59,100,56,48,78,78,100,42,65,70,57,82,61,67,75,97,99,65,2,2,Pune,Bengaluru,8.7,Immediate
+S0877,Vivaan Gupta,vivaan877@gmail.com,9469574408,Female,26,BMSCE,B.E.,ISE,2026,9.64,24,51,51,100,94,51,47,78,40,61,55,53,99,80,81,82,58,68,90,0,4,Chennai,Pune,10.2,15 Days
+S0878,Priya Verma,priya878@gmail.com,9409853650,Female,22,RVCE,B.E.,ISE,2027,7.7,5,46,94,92,92,54,74,54,60,40,71,93,45,48,58,61,86,62,53,0,2,Delhi,Noida,15.9,30 Days
+S0879,Aarav Sharma,aarav879@gmail.com,9895666663,Male,23,NIT Surathkal,B.E.,ISE,2025,9.63,2,99,85,89,70,55,99,89,80,49,80,69,71,50,67,89,57,74,81,4,3,Mumbai,Pune,11.3,30 Days
+S0880,Meera Gupta,meera880@gmail.com,9695007427,Female,21,NIT Surathkal,B.E.,AI&ML,2025,8.66,11,48,85,94,60,46,65,47,72,60,71,63,79,45,68,44,43,61,98,0,8,Noida,Delhi,3.7,15 Days
+S0881,Lalita Patel,lalita881@gmail.com,9377375815,Female,23,VTU,B.E.,AI&ML,2026,6.9,11,80,53,62,89,49,59,68,95,73,86,87,94,86,58,47,93,90,94,3,1,Pune,Mumbai,7.5,30 Days
+S0882,Kiran Kumar,kiran882@gmail.com,9379127209,Female,26,RVCE,B.E.,ISE,2025,7.3,15,72,74,41,54,52,47,73,53,66,45,95,90,44,84,52,55,92,81,4,2,Chennai,Bengaluru,10.7,30 Days
+S0883,Rohit Reddy,rohit883@gmail.com,9971969694,Male,22,MSRIT,B.E.,ISE,2026,8.12,6,40,58,92,75,67,51,60,83,44,60,51,47,68,84,59,66,60,93,5,3,Pune,Delhi,6.4,30 Days
+S0884,Aarav Patel,aarav884@gmail.com,9649631327,Male,22,BMSCE,B.E.,ECE,2025,7.14,12,71,45,87,70,68,87,64,99,50,77,91,65,77,99,44,59,54,53,3,2,Mumbai,Mumbai,11.6,15 Days
+S0885,Meera Naik,meera885@gmail.com,9381312969,Female,20,RVCE,B.E.,CSE,2027,6.14,1,74,78,75,61,70,54,76,41,74,97,54,93,99,83,85,61,50,46,5,1,Mumbai,Mumbai,9.1,30 Days
+S0886,Priya Singh,priya886@gmail.com,9282752130,Female,23,VTU,B.E.,AI&ML,2027,8.93,21,79,86,69,77,63,68,50,75,98,96,63,92,89,96,71,61,80,85,4,5,Noida,Mumbai,4.9,30 Days
+S0887,Arjun Patel,arjun887@gmail.com,9736015682,Male,21,NIT Surathkal,B.E.,CSE,2026,8.91,14,86,74,78,82,97,82,94,80,93,44,92,48,59,73,74,52,80,78,3,1,Chennai,Bengaluru,16.9,30 Days
+S0888,Rohit Singh,rohit888@gmail.com,9382063522,Female,26,IIT Delhi,B.E.,AI&ML,2025,7.66,24,95,50,73,65,73,46,45,51,86,53,80,41,53,73,72,61,88,67,4,1,Noida,Bengaluru,11.7,30 Days
+S0889,Kiran Verma,kiran889@gmail.com,9185669964,Female,22,RVCE,B.E.,CSE,2025,8.88,19,82,98,95,93,86,76,80,94,50,93,46,68,69,76,43,63,60,49,4,6,Chennai,Mumbai,6.1,15 Days
+S0890,Vivaan Gupta,vivaan890@gmail.com,9899415311,Male,26,PES University,B.E.,ECE,2027,6.05,21,60,52,48,83,65,41,87,87,47,47,76,55,90,77,45,40,55,94,4,2,Noida,Mumbai,17.8,15 Days
+S0891,Aditya Gupta,aditya891@gmail.com,9475339059,Male,21,PES University,B.E.,ECE,2025,8.24,22,73,60,92,74,91,46,94,72,85,47,42,58,60,43,96,48,59,53,5,7,Hyderabad,Chennai,4.0,15 Days
+S0892,Aisha Verma,aisha892@gmail.com,9632779258,Male,23,MSRIT,B.E.,ECE,2025,9.57,2,53,84,62,72,86,78,65,76,55,53,62,55,91,79,43,85,40,80,2,8,Pune,Noida,17.6,15 Days
+S0893,Vivaan Gupta,vivaan893@gmail.com,9779538032,Female,23,PES University,B.E.,ISE,2025,8.54,12,92,64,55,77,71,76,51,62,62,90,96,47,46,64,58,55,65,83,4,0,Delhi,Hyderabad,15.6,Immediate
+S0894,Kiran Joshi,kiran894@gmail.com,9295110449,Female,20,MSRIT,B.E.,ISE,2027,8.32,24,81,64,66,40,61,98,55,58,51,73,45,64,91,56,56,44,92,85,5,6,Bengaluru,Bengaluru,16.4,30 Days
+S0895,Arjun Joshi,arjun895@gmail.com,9447172739,Male,22,RVCE,B.E.,AI&ML,2026,9.23,1,63,47,42,52,82,75,74,40,48,71,53,40,56,49,71,66,53,67,1,8,Noida,Bengaluru,6.9,15 Days
+S0896,Meera Singh,meera896@gmail.com,9586713899,Male,24,MSRIT,B.E.,ISE,2027,7.24,6,99,41,76,66,76,91,42,66,71,65,56,84,88,95,98,82,95,78,5,0,Mumbai,Hyderabad,5.6,30 Days
+S0897,Nisha Singh,nisha897@gmail.com,9758918948,Female,26,VTU,B.E.,AI&ML,2026,6.44,22,55,93,93,89,61,74,87,97,69,48,94,71,47,69,57,96,52,41,5,6,Noida,Mumbai,17.4,Immediate
+S0898,Nisha Patel,nisha898@gmail.com,9913422740,Female,26,MSRIT,B.E.,AI&ML,2027,8.99,1,52,59,100,53,77,72,88,73,97,44,72,71,53,75,70,68,81,87,2,8,Hyderabad,Delhi,6.5,15 Days
+S0899,Priya Joshi,priya899@gmail.com,9582654600,Male,26,VTU,B.E.,CSE,2025,8.8,19,40,79,98,47,100,100,62,52,72,92,80,95,66,41,51,74,48,65,1,5,Pune,Noida,5.5,Immediate
+S0900,Aisha Singh,aisha900@gmail.com,9172821248,Male,26,MSRIT,B.E.,ISE,2025,8.38,23,81,62,68,69,48,40,57,88,57,44,41,43,85,84,71,84,77,93,5,4,Bengaluru,Mumbai,6.2,15 Days
+S0901,Rahul Kumar,rahul901@gmail.com,9691458123,Male,20,RVCE,B.E.,ECE,2027,8.4,3,80,99,49,49,88,57,74,100,69,41,77,86,87,75,70,49,87,64,2,6,Hyderabad,Hyderabad,5.7,Immediate
+S0902,Kiran Singh,kiran902@gmail.com,9951961446,Male,21,VTU,B.E.,CSE,2026,9.25,22,81,83,53,51,66,46,46,74,93,79,43,42,52,59,64,73,67,46,5,6,Hyderabad,Bengaluru,10.1,Immediate
+S0903,Rohit Naik,rohit903@gmail.com,9581735140,Male,20,NIT Surathkal,B.E.,CSE,2025,8.32,24,90,55,65,97,91,66,86,48,44,76,63,52,66,74,77,41,40,61,3,7,Mumbai,Pune,3.5,Immediate
+S0904,Kiran Kumar,kiran904@gmail.com,9246631786,Female,26,RVCE,B.E.,CSE,2025,9.11,6,79,69,45,52,88,89,42,81,68,50,50,45,46,53,74,92,64,76,0,8,Chennai,Bengaluru,12.8,15 Days
+S0905,Aditya Reddy,aditya905@gmail.com,9228795650,Male,26,MSRIT,B.E.,AI&ML,2026,9.39,22,89,57,87,66,90,47,71,47,76,50,75,91,44,70,93,40,69,56,2,3,Chennai,Bengaluru,17.7,Immediate
+S0906,Pooja Kumar,pooja906@gmail.com,9915588814,Female,22,MSRIT,B.E.,ISE,2025,7.41,2,81,65,40,49,61,51,53,98,77,57,88,45,49,86,98,99,82,86,0,4,Pune,Delhi,15.3,15 Days
+S0907,Aisha Reddy,aisha907@gmail.com,9503541834,Male,21,PES University,B.E.,ISE,2026,8.5,11,60,46,54,99,48,70,66,45,81,69,78,92,59,86,75,41,83,48,2,5,Noida,Delhi,8.4,30 Days
+S0908,Rahul Patel,rahul908@gmail.com,9510453846,Male,21,IIT Delhi,B.E.,CSE,2027,8.6,10,99,74,77,99,93,45,50,91,67,74,96,65,88,84,58,86,78,91,4,6,Pune,Chennai,11.3,30 Days
+S0909,Meera Naik,meera909@gmail.com,9236259676,Male,23,BMSCE,B.E.,CSE,2025,7.95,8,59,69,56,41,72,87,54,68,92,82,75,45,76,47,76,42,71,58,4,2,Bengaluru,Chennai,7.5,Immediate
+S0910,Sneha Devagiri,sneha910@gmail.com,9891323080,Male,23,RVCE,B.E.,ISE,2025,9.06,7,57,74,57,72,67,57,68,100,100,42,72,50,47,54,76,73,66,60,2,6,Hyderabad,Hyderabad,13.7,Immediate
+S0911,Aditya Patel,aditya911@gmail.com,9278777701,Male,25,PES University,B.E.,ECE,2027,9.66,4,95,40,62,97,61,40,96,53,88,53,40,43,41,41,75,73,64,55,2,6,Chennai,Hyderabad,11.9,30 Days
+S0912,Aarav Sharma,aarav912@gmail.com,9654220401,Male,20,VTU,B.E.,CSE,2026,9.11,0,77,94,94,45,64,76,88,87,80,49,92,55,48,83,71,52,99,69,5,8,Noida,Mumbai,13.9,30 Days
+S0913,Arjun Devagiri,arjun913@gmail.com,9148027855,Female,20,RVCE,B.E.,AI&ML,2026,8.12,2,100,94,95,98,75,67,70,56,64,55,42,43,41,98,78,92,93,77,4,4,Delhi,Hyderabad,6.7,Immediate
+S0914,Aisha Patel,aisha914@gmail.com,9876328776,Male,23,IIT Delhi,B.E.,CSE,2027,9.44,10,45,82,78,75,81,63,84,56,61,72,49,88,76,91,59,49,41,52,5,4,Noida,Noida,13.0,Immediate
+S0915,Rahul Kumar,rahul915@gmail.com,9447830006,Male,22,BMSCE,B.E.,ECE,2025,7.74,12,100,76,78,78,56,58,77,96,85,57,95,65,67,68,49,85,43,46,0,8,Hyderabad,Pune,16.2,30 Days
+S0916,Aarav Reddy,aarav916@gmail.com,9858426762,Male,25,RVCE,B.E.,ISE,2025,8.55,16,68,78,99,89,58,40,49,97,65,49,42,73,62,72,96,44,71,56,5,5,Hyderabad,Chennai,6.4,15 Days
+S0917,Meera Kumar,meera917@gmail.com,9541936923,Female,21,NIT Surathkal,B.E.,AI&ML,2026,6.07,9,45,50,79,46,89,75,100,48,75,84,61,46,75,47,83,66,100,44,5,2,Noida,Delhi,17.6,15 Days
+S0918,Lalita Sharma,lalita918@gmail.com,9408018616,Female,20,IIT Delhi,B.E.,CSE,2026,8.35,7,43,56,67,66,41,43,45,48,75,55,73,49,69,45,41,45,86,96,5,2,Hyderabad,Hyderabad,11.5,30 Days
+S0919,Sneha Patel,sneha919@gmail.com,9476719621,Male,21,IIT Delhi,B.E.,AI&ML,2027,8.79,0,71,87,67,67,88,60,54,92,89,97,86,98,88,56,59,64,86,42,2,2,Hyderabad,Chennai,9.3,Immediate
+S0920,Pooja Singh,pooja920@gmail.com,9511049144,Male,20,RVCE,B.E.,CSE,2026,6.92,11,71,86,87,91,80,53,86,59,71,94,49,56,55,62,75,66,45,71,3,8,Hyderabad,Hyderabad,17.1,Immediate
+S0921,Arjun Reddy,arjun921@gmail.com,9986964603,Female,25,NIT Surathkal,B.E.,ECE,2026,9.85,16,65,94,66,85,91,64,99,62,99,84,90,65,100,49,94,48,57,44,4,7,Chennai,Noida,11.2,30 Days
+S0922,Pooja Singh,pooja922@gmail.com,9948370834,Female,23,BMSCE,B.E.,CSE,2027,6.62,1,80,53,63,40,42,66,99,46,91,72,59,72,76,70,59,49,48,55,2,4,Noida,Hyderabad,7.6,15 Days
+S0923,Arjun Naik,arjun923@gmail.com,9893410057,Female,24,NIT Surathkal,B.E.,CSE,2025,6.34,20,67,93,56,78,87,88,62,50,62,56,76,90,51,41,65,82,84,57,2,1,Noida,Bengaluru,4.5,30 Days
+S0924,Lalita Joshi,lalita924@gmail.com,9931194352,Male,24,RVCE,B.E.,CSE,2027,6.57,7,40,94,82,67,54,59,54,61,83,77,90,58,72,95,95,72,91,51,5,1,Mumbai,Mumbai,7.2,15 Days
+S0925,Rohit Sharma,rohit925@gmail.com,9535028428,Female,22,MSRIT,B.E.,CSE,2026,9.3,3,42,51,45,50,92,96,63,59,52,82,87,57,45,91,86,51,55,95,0,1,Delhi,Chennai,3.8,30 Days
+S0926,Arjun Verma,arjun926@gmail.com,9555141926,Male,26,NIT Surathkal,B.E.,ECE,2025,6.39,23,81,95,72,64,43,43,52,50,43,84,52,46,78,68,75,92,77,79,4,0,Bengaluru,Bengaluru,15.1,Immediate
+S0927,Aarav Kumar,aarav927@gmail.com,9419775373,Female,26,IIT Delhi,B.E.,ISE,2025,8.93,15,87,46,77,92,69,88,81,75,66,42,89,87,46,96,80,88,64,96,1,5,Delhi,Delhi,12.3,Immediate
+S0928,Arjun Verma,arjun928@gmail.com,9377423226,Male,24,PES University,B.E.,AI&ML,2027,7.82,16,61,95,63,98,40,80,47,44,53,68,61,54,61,73,50,85,47,41,3,2,Mumbai,Mumbai,13.1,15 Days
+S0929,Rohit Sharma,rohit929@gmail.com,9606455944,Male,26,BMSCE,B.E.,CSE,2027,6.88,3,100,66,46,67,41,75,84,72,47,89,79,70,93,49,48,97,52,83,4,6,Pune,Chennai,10.4,Immediate
+S0930,Rohit Kumar,rohit930@gmail.com,9620941587,Female,26,NIT Surathkal,B.E.,CSE,2026,9.43,17,95,46,97,97,40,51,91,58,75,40,83,86,85,75,63,90,62,69,4,0,Bengaluru,Hyderabad,12.8,30 Days
+S0931,Pooja Singh,pooja931@gmail.com,9308471970,Male,21,BMSCE,B.E.,ISE,2025,9.78,3,65,77,42,90,64,78,82,88,64,75,62,94,69,56,65,82,70,41,3,7,Delhi,Delhi,8.3,15 Days
+S0932,Lalita Patel,lalita932@gmail.com,9364041505,Female,25,PES University,B.E.,ISE,2025,7.26,23,47,93,66,97,59,92,49,64,44,40,70,99,40,53,52,63,42,100,5,8,Noida,Pune,16.4,Immediate
+S0933,Priya Kumar,priya933@gmail.com,9854643224,Male,24,RVCE,B.E.,ISE,2027,6.53,17,94,58,72,44,54,41,40,59,98,46,87,67,78,91,91,44,92,40,2,3,Bengaluru,Hyderabad,4.5,Immediate
+S0934,Sneha Joshi,sneha934@gmail.com,9872766784,Female,26,MSRIT,B.E.,ECE,2027,7.13,22,90,55,54,82,95,99,79,95,61,54,59,75,45,45,40,60,41,92,0,4,Chennai,Chennai,6.9,Immediate
+S0935,Kiran Verma,kiran935@gmail.com,9980750569,Female,26,IIT Delhi,B.E.,AI&ML,2026,6.96,10,60,87,88,98,95,47,48,74,89,44,97,68,98,71,61,91,46,48,1,5,Noida,Mumbai,10.5,Immediate
+S0936,Rahul Gupta,rahul936@gmail.com,9378740514,Male,23,MSRIT,B.E.,CSE,2027,9.17,14,50,54,86,64,41,49,58,90,58,67,88,87,93,63,89,57,67,89,3,7,Hyderabad,Bengaluru,8.4,15 Days
+S0937,Vivaan Sharma,vivaan937@gmail.com,9594664874,Male,20,MSRIT,B.E.,ECE,2025,7.41,8,88,81,70,74,81,88,54,70,82,86,43,53,46,71,60,59,54,73,0,2,Chennai,Pune,15.3,15 Days
+S0938,Rohit Gupta,rohit938@gmail.com,9857715792,Female,25,NIT Surathkal,B.E.,ECE,2025,6.63,5,61,56,89,88,65,83,73,65,49,97,68,51,75,73,93,59,42,68,3,6,Pune,Hyderabad,3.2,30 Days
+S0939,Aisha Naik,aisha939@gmail.com,9833572515,Male,21,BMSCE,B.E.,CSE,2027,6.81,10,53,86,75,98,65,70,66,84,48,62,78,48,53,97,73,67,86,72,3,0,Chennai,Delhi,13.4,15 Days
+S0940,Rohit Verma,rohit940@gmail.com,9522393200,Male,21,IIT Delhi,B.E.,AI&ML,2026,9.03,8,40,62,90,41,83,73,100,93,78,89,49,70,52,76,66,87,45,97,2,7,Chennai,Pune,14.6,15 Days
+S0941,Ananya Gupta,ananya941@gmail.com,9541838199,Female,20,PES University,B.E.,ECE,2027,8.32,14,71,85,61,62,56,50,67,94,44,77,85,95,41,55,93,90,73,56,1,2,Chennai,Hyderabad,15.9,30 Days
+S0942,Pooja Reddy,pooja942@gmail.com,9589026761,Male,21,IIT Delhi,B.E.,ISE,2025,9.68,4,70,46,46,88,44,93,69,93,63,81,96,71,67,78,47,71,46,67,1,0,Noida,Pune,5.4,30 Days
+S0943,Rahul Patel,rahul943@gmail.com,9410257828,Female,26,RVCE,B.E.,ECE,2027,8.16,1,63,51,100,46,93,67,77,40,53,77,94,91,51,51,41,97,51,87,3,8,Bengaluru,Bengaluru,18.0,15 Days
+S0944,Aditya Naik,aditya944@gmail.com,9388447450,Female,26,IIT Delhi,B.E.,CSE,2026,8.13,2,68,69,96,96,88,41,98,53,91,45,65,99,52,68,96,89,42,96,2,0,Bengaluru,Pune,11.7,Immediate
+S0945,Aditya Naik,aditya945@gmail.com,9996714792,Female,21,VTU,B.E.,AI&ML,2026,8.25,3,95,91,68,50,76,57,90,68,67,55,98,75,40,74,54,76,42,87,3,5,Pune,Bengaluru,5.3,15 Days
+S0946,Lalita Devagiri,lalita946@gmail.com,9977916714,Female,20,PES University,B.E.,ISE,2027,8.36,4,69,84,50,88,71,51,74,95,45,50,97,76,47,92,64,54,62,81,0,4,Noida,Mumbai,15.3,Immediate
+S0947,Aditya Naik,aditya947@gmail.com,9871511738,Female,23,BMSCE,B.E.,AI&ML,2025,7.77,5,75,81,59,62,53,77,71,56,79,87,80,77,63,41,68,86,40,72,4,6,Pune,Noida,3.0,30 Days
+S0948,Kiran Gupta,kiran948@gmail.com,9909104572,Female,26,MSRIT,B.E.,CSE,2025,6.17,0,82,85,99,46,76,93,94,50,78,42,50,51,89,44,97,63,89,92,2,3,Mumbai,Bengaluru,7.2,30 Days
+S0949,Lalita Sharma,lalita949@gmail.com,9727904443,Male,21,NIT Surathkal,B.E.,AI&ML,2025,6.96,5,40,50,55,62,44,42,49,91,63,97,81,91,61,62,94,43,47,79,5,3,Pune,Pune,7.9,30 Days
+S0950,Meera Sharma,meera950@gmail.com,9342704655,Female,24,RVCE,B.E.,AI&ML,2027,9.06,19,52,88,89,55,52,96,50,58,94,55,65,98,50,77,67,48,40,91,4,0,Pune,Mumbai,14.2,30 Days
+S0951,Meera Kumar,meera951@gmail.com,9231478450,Male,26,MSRIT,B.E.,AI&ML,2026,6.35,18,43,68,89,61,88,78,65,60,98,95,79,78,79,48,100,43,47,49,1,7,Chennai,Hyderabad,4.1,15 Days
+S0952,Priya Devagiri,priya952@gmail.com,9499104745,Female,21,IIT Delhi,B.E.,CSE,2026,6.71,24,95,57,81,45,76,53,97,68,61,79,90,46,77,48,51,65,68,44,5,3,Bengaluru,Chennai,8.6,30 Days
+S0953,Sneha Reddy,sneha953@gmail.com,9554785704,Female,23,VTU,B.E.,ISE,2027,9.33,20,98,65,56,64,46,97,97,49,84,41,96,79,67,47,68,91,89,54,0,0,Mumbai,Mumbai,5.4,30 Days
+S0954,Aisha Verma,aisha954@gmail.com,9388385251,Female,26,NIT Surathkal,B.E.,AI&ML,2025,6.75,22,46,44,62,84,54,95,61,62,40,60,46,57,53,86,89,48,46,77,5,1,Pune,Hyderabad,13.0,Immediate
+S0955,Rohit Joshi,rohit955@gmail.com,9620887687,Female,25,NIT Surathkal,B.E.,AI&ML,2026,8.36,4,63,84,87,56,95,48,49,45,72,74,55,85,92,56,80,91,83,60,5,8,Noida,Bengaluru,11.9,30 Days
+S0956,Aisha Sharma,aisha956@gmail.com,9424818833,Female,23,IIT Delhi,B.E.,ECE,2026,8.47,18,52,53,96,55,88,50,77,77,75,67,62,46,62,95,79,100,43,50,2,7,Delhi,Mumbai,13.0,15 Days
+S0957,Priya Sharma,priya957@gmail.com,9658093774,Female,25,RVCE,B.E.,AI&ML,2027,8.06,6,93,87,74,50,89,60,84,67,85,90,70,48,65,90,51,41,87,72,2,6,Chennai,Hyderabad,12.9,Immediate
+S0958,Rahul Singh,rahul958@gmail.com,9332686795,Female,25,VTU,B.E.,CSE,2027,7.53,17,50,51,51,95,62,40,88,46,74,51,62,86,90,82,99,80,65,50,2,7,Hyderabad,Mumbai,9.2,30 Days
+S0959,Nisha Singh,nisha959@gmail.com,9293574280,Male,20,MSRIT,B.E.,ISE,2025,6.96,8,45,58,76,76,51,78,40,90,40,78,84,81,66,65,50,93,84,68,0,2,Chennai,Chennai,3.0,15 Days
+S0960,Pooja Sharma,pooja960@gmail.com,9723535243,Female,23,NIT Surathkal,B.E.,ISE,2025,7.86,9,81,42,41,85,54,79,44,43,87,88,45,76,54,55,63,88,52,74,4,2,Hyderabad,Hyderabad,7.5,15 Days
+S0961,Vivaan Patel,vivaan961@gmail.com,9735533014,Male,23,MSRIT,B.E.,CSE,2027,6.18,0,99,73,49,69,71,82,42,60,65,57,65,47,99,83,87,66,93,93,0,7,Chennai,Noida,4.9,15 Days
+S0962,Ananya Verma,ananya962@gmail.com,9865822970,Female,20,IIT Delhi,B.E.,AI&ML,2025,7.81,6,57,67,45,68,92,67,82,49,94,54,83,47,53,95,96,52,90,66,0,0,Delhi,Noida,12.3,15 Days
+S0963,Arjun Patel,arjun963@gmail.com,9567370643,Female,21,NIT Surathkal,B.E.,CSE,2026,7.36,9,47,98,87,52,69,51,69,70,82,97,64,73,63,70,100,66,97,98,0,6,Noida,Delhi,6.1,15 Days
+S0964,Lalita Singh,lalita964@gmail.com,9293338752,Male,26,VTU,B.E.,ECE,2025,7.85,10,46,72,75,68,41,45,93,94,71,79,79,76,52,51,59,84,51,42,1,4,Mumbai,Hyderabad,9.7,15 Days
+S0965,Nisha Singh,nisha965@gmail.com,9183504266,Female,21,NIT Surathkal,B.E.,AI&ML,2026,7.67,10,90,52,72,92,64,76,56,68,76,88,40,50,62,95,58,89,74,63,5,3,Chennai,Noida,14.4,15 Days
+S0966,Rohit Devagiri,rohit966@gmail.com,9144519955,Female,25,BMSCE,B.E.,ISE,2025,8.01,23,85,57,44,81,40,40,78,61,54,72,95,61,80,96,60,70,87,100,2,2,Bengaluru,Chennai,13.9,Immediate
+S0967,Rahul Devagiri,rahul967@gmail.com,9747902139,Male,26,MSRIT,B.E.,CSE,2027,9.05,15,74,44,56,83,67,43,59,71,94,81,80,66,87,46,58,54,69,72,4,4,Pune,Hyderabad,9.9,15 Days
+S0968,Arjun Naik,arjun968@gmail.com,9188427358,Female,26,PES University,B.E.,AI&ML,2026,7.0,13,94,69,48,83,96,64,88,54,65,75,99,91,97,90,44,63,82,59,5,1,Mumbai,Pune,15.2,30 Days
+S0969,Lalita Devagiri,lalita969@gmail.com,9136032700,Male,21,BMSCE,B.E.,ECE,2027,6.65,3,40,89,73,59,61,42,84,69,81,93,93,75,64,41,58,55,63,66,3,0,Pune,Bengaluru,6.4,Immediate
+S0970,Kiran Singh,kiran970@gmail.com,9556131728,Male,21,IIT Delhi,B.E.,ECE,2026,8.51,21,53,41,92,65,70,84,90,96,97,47,75,99,48,51,87,51,66,66,3,4,Noida,Bengaluru,12.2,30 Days
+S0971,Kiran Verma,kiran971@gmail.com,9794756833,Female,22,NIT Surathkal,B.E.,AI&ML,2027,8.33,1,64,70,88,53,76,66,53,59,83,92,50,84,72,84,79,95,94,72,3,6,Bengaluru,Delhi,15.7,30 Days
+S0972,Rahul Sharma,rahul972@gmail.com,9820207687,Female,24,NIT Surathkal,B.E.,ISE,2025,8.71,1,56,81,94,75,67,88,84,88,44,74,95,65,83,86,68,41,66,65,1,2,Noida,Bengaluru,14.4,15 Days
+S0973,Nisha Reddy,nisha973@gmail.com,9720494385,Male,23,NIT Surathkal,B.E.,ISE,2027,9.27,2,83,76,92,74,99,50,71,47,75,49,66,84,60,96,89,53,89,91,1,7,Bengaluru,Chennai,14.1,Immediate
+S0974,Rohit Naik,rohit974@gmail.com,9983000747,Female,24,VTU,B.E.,ISE,2026,8.29,5,41,53,85,84,77,74,83,82,55,96,45,83,89,55,60,59,83,80,4,0,Bengaluru,Pune,8.4,30 Days
+S0975,Lalita Naik,lalita975@gmail.com,9582798519,Male,23,RVCE,B.E.,ISE,2025,8.41,17,68,52,40,63,56,78,73,50,57,54,75,98,72,87,89,57,82,90,1,0,Delhi,Hyderabad,14.7,30 Days
+S0976,Meera Patel,meera976@gmail.com,9600265347,Male,23,BMSCE,B.E.,CSE,2026,8.47,20,57,82,54,83,47,61,96,81,73,77,95,88,88,97,98,43,46,64,5,4,Noida,Mumbai,16.8,30 Days
+S0977,Aditya Verma,aditya977@gmail.com,9200022937,Female,20,NIT Surathkal,B.E.,ECE,2025,6.45,1,99,78,49,66,80,59,42,68,96,43,53,41,72,80,74,42,73,80,0,7,Hyderabad,Chennai,5.3,Immediate
+S0978,Lalita Naik,lalita978@gmail.com,9690845542,Male,25,MSRIT,B.E.,AI&ML,2026,9.29,10,88,100,41,82,94,41,69,49,73,72,82,77,61,100,76,51,81,81,3,4,Bengaluru,Bengaluru,9.3,Immediate
+S0979,Sneha Devagiri,sneha979@gmail.com,9835967305,Male,25,RVCE,B.E.,ECE,2025,6.67,15,65,65,48,40,75,42,73,48,93,41,55,79,47,69,43,80,88,91,1,6,Hyderabad,Delhi,16.5,15 Days
+S0980,Priya Singh,priya980@gmail.com,9334442969,Female,26,RVCE,B.E.,ECE,2027,8.54,20,56,61,73,83,92,96,71,97,40,45,51,40,87,87,58,91,82,99,5,2,Pune,Hyderabad,12.9,15 Days
+S0981,Ananya Naik,ananya981@gmail.com,9740670351,Male,24,IIT Delhi,B.E.,ISE,2025,7.79,7,40,51,75,98,57,76,68,65,92,92,99,85,43,55,79,64,81,88,3,0,Hyderabad,Noida,7.4,15 Days
+S0982,Rahul Reddy,rahul982@gmail.com,9921256920,Female,20,VTU,B.E.,AI&ML,2025,8.72,13,56,72,88,45,84,74,92,68,90,63,89,100,57,83,41,55,95,65,5,4,Noida,Mumbai,11.2,Immediate
+S0983,Rahul Devagiri,rahul983@gmail.com,9585083741,Female,21,RVCE,B.E.,AI&ML,2026,9.66,12,66,49,52,48,54,67,42,64,65,91,69,78,89,79,73,66,58,77,0,2,Pune,Mumbai,7.7,15 Days
+S0984,Aisha Reddy,aisha984@gmail.com,9244835362,Male,22,NIT Surathkal,B.E.,ECE,2025,6.65,13,76,79,48,40,64,66,65,44,69,100,99,76,77,66,51,52,97,62,3,2,Mumbai,Delhi,12.0,30 Days
+S0985,Rohit Kumar,rohit985@gmail.com,9331215530,Female,26,RVCE,B.E.,ECE,2026,8.17,14,85,71,68,79,51,63,98,89,67,40,59,47,55,56,73,51,43,73,2,3,Bengaluru,Pune,6.0,30 Days
+S0986,Arjun Kumar,arjun986@gmail.com,9920806711,Male,21,NIT Surathkal,B.E.,ECE,2025,6.11,2,58,59,43,81,82,84,69,99,65,49,93,79,86,87,100,44,90,59,5,3,Noida,Bengaluru,16.1,30 Days
+S0987,Aisha Devagiri,aisha987@gmail.com,9175931766,Male,22,IIT Delhi,B.E.,CSE,2025,8.01,18,71,60,49,97,80,93,74,70,48,42,77,79,74,67,81,60,93,82,3,4,Hyderabad,Delhi,14.8,30 Days
+S0988,Aditya Singh,aditya988@gmail.com,9112193978,Female,24,PES University,B.E.,ISE,2025,8.02,7,61,93,54,41,76,99,71,67,67,78,100,91,46,79,100,56,75,97,4,6,Hyderabad,Mumbai,17.1,30 Days
+S0989,Aisha Sharma,aisha989@gmail.com,9796896016,Female,23,RVCE,B.E.,ISE,2025,6.33,21,63,55,80,99,40,68,79,66,66,46,99,73,67,76,61,70,49,88,5,4,Noida,Noida,3.1,Immediate
+S0990,Nisha Singh,nisha990@gmail.com,9626941508,Female,20,PES University,B.E.,ISE,2026,6.88,2,82,52,70,82,79,60,94,65,46,40,43,71,71,71,52,81,50,44,3,5,Bengaluru,Hyderabad,9.3,30 Days
+S0991,Nisha Reddy,nisha991@gmail.com,9148306040,Male,25,VTU,B.E.,CSE,2027,6.77,15,52,53,69,42,52,59,86,51,91,58,94,59,57,94,68,58,75,78,0,4,Chennai,Chennai,3.4,30 Days
+S0992,Rohit Naik,rohit992@gmail.com,9238159208,Male,22,IIT Delhi,B.E.,CSE,2027,9.26,13,60,44,89,88,78,44,90,70,80,42,98,84,75,94,89,62,45,70,5,3,Delhi,Hyderabad,16.0,30 Days
+S0993,Rahul Patel,rahul993@gmail.com,9387746209,Female,23,NIT Surathkal,B.E.,AI&ML,2025,8.36,2,75,90,62,72,40,62,62,74,87,45,86,87,91,46,60,97,93,68,2,4,Delhi,Noida,12.3,30 Days
+S0994,Rahul Kumar,rahul994@gmail.com,9746690369,Male,23,IIT Delhi,B.E.,ECE,2026,6.01,9,40,77,55,97,93,91,40,85,59,60,97,59,47,74,57,41,88,55,4,8,Hyderabad,Hyderabad,4.2,30 Days
+S0995,Aarav Kumar,aarav995@gmail.com,9731968306,Female,23,MSRIT,B.E.,ISE,2027,8.85,7,72,63,98,92,74,75,65,83,100,57,80,84,87,41,82,68,74,74,0,2,Chennai,Pune,5.4,30 Days
+S0996,Rahul Patel,rahul996@gmail.com,9510315979,Female,25,BMSCE,B.E.,ISE,2025,8.82,10,86,66,48,52,43,99,52,78,69,59,56,94,41,72,98,72,97,43,3,7,Bengaluru,Mumbai,13.8,30 Days
+S0997,Rohit Joshi,rohit997@gmail.com,9145698578,Male,20,PES University,B.E.,CSE,2027,8.73,2,74,93,86,92,84,80,96,58,95,54,45,45,52,83,94,98,49,91,3,6,Bengaluru,Bengaluru,8.0,15 Days
+S0998,Rohit Gupta,rohit998@gmail.com,9702237322,Male,22,NIT Surathkal,B.E.,ECE,2025,6.73,3,47,78,81,65,42,58,69,91,83,83,50,49,41,60,54,78,97,70,5,0,Chennai,Chennai,17.3,15 Days
+S0999,Arjun Singh,arjun999@gmail.com,9418113064,Female,25,PES University,B.E.,CSE,2027,8.65,21,89,48,98,80,97,52,45,68,88,44,58,64,87,44,92,79,76,61,5,3,Mumbai,Pune,9.3,15 Days
+S1000,Nisha Naik,nisha1000@gmail.com,9538273567,Male,26,BMSCE,B.E.,ISE,2025,7.27,24,76,64,99,40,63,54,40,48,87,64,44,87,74,59,41,48,63,71,4,7,Bengaluru,Hyderabad,16.6,30 Days

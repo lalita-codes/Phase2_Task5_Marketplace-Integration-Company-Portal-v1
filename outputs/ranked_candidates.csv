@@ -1,0 +1,3 @@
+student_id,job_id,match_score,eligible
+S102,J101,0.95,True
+S103,J101,0.78,False

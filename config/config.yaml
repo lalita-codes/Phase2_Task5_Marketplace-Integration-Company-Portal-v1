@@ -1,0 +1,53 @@
+# =================================================================
+# Student Job Matching Marketplace Integration System Configuration
+# =================================================================
+
+# Input data files
+paths:
+  students: data/students.csv
+  jobs: data/jobs.csv
+  validation: data/validation_matches.csv
+
+# Output files
+outputs:
+  ranked_jobs: outputs/ranked_jobs.csv
+  ranked_candidates: outputs/ranked_candidates.csv
+  search_results: outputs/search_result.csv
+  metrics: outputs/metrics.txt
+  evaluation: outputs/evaluation_report.txt
+  experiment_log: outputs/experiment_log.txt
+
+# Model files
+models:
+  vectorizer: models/vectorizer.pkl 
+
+# Logging
+logging:
+  log_file: logs/execution.log
+  log_level: INFO
+
+# Ranking Configuration
+ranking:
+  top_k: 10
+  sort_order: descending
+
+# Search Configuration
+search:
+  min_match_score: 50
+  case_sensitive: false
+
+# Evaluation Metrics
+evaluation:
+  precision_at_k: 5
+  recall_at_k: 5
+  top_k: 5
+
+
+# Flask API Configuration
+api:
+  host: 0.0.0.0
+  port: 5000
+  debug: true
+
+# Random Seed
+random_state: 42

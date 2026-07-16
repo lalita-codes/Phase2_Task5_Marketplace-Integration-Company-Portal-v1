@@ -1,0 +1,45 @@
+Python
+
+pycache/
+*.py[cod]
+*$py.class
+
+Virtual Environment
+
+.venv/
+venv/
+env/
+
+Environment Variables
+
+.env
+
+IDE Files
+
+.vscode/
+.idea/
+
+Temporary Files
+
+*.tmp
+*.temp
+
+OS Generated Files
+
+.DS_Store
+Thumbs.db
+
+Python Package Files
+
+*.egg-info/
+dist/
+build/
+
+Test Cache
+
+.pytest_cache/
+
+Coverage Reports
+
+.coverage
+htmlcov/
